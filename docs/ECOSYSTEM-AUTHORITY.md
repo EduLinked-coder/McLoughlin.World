@@ -115,3 +115,17 @@ Content from an adjacent repository may enter McLoughlin.World only when all of 
 ## No-new-repository conclusion
 
 The ecosystem review does not establish a gap requiring a new repository for the SSA Ontology or McLoughlin.world public knowledge infrastructure. `EduLinked-coder/McLoughlin.World` can absorb the missing public release, concept registry, documentation and interoperability artefacts. Creating another ontology repository would increase source-of-truth ambiguity without an evidenced capability benefit.
+
+
+## Comparative metadata sovereignty research relationship (2026-12-05)
+
+The existing public_research_reference classification is retained. McLoughlin.world provides a candidate applied semantic sovereignty case for [Metadata Sovereignty AI Research](https://github.com/EduLinked-Systems/metadata-sovereignty-ai-research), alongside the independently owned [Rollo's World heritage archive](https://github.com/EduLinked-Pty-Ltd/Rollos-World-Integrated-Heritage-Archive). Research protocol: [evaluation metrics, proposed PR #25](https://github.com/EduLinked-Systems/metadata-sovereignty-ai-research/pull/25). Research evidence anchor: [MR3-RD-METADATA-SOVEREIGNTY-001](https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/main/research-discovery/requests/metadata-sovereignty.json).
+
+Reuse the [SSA Ontology v0.1.0 release](../releases/ssa-ontology/v0.1.0/README.md), [glossary entry points](website/GLOSSARIES.md) (Digital Sovereignty, Structural Disappearance and Taxonomy for Recognising Extraction), [citation record](../CITATION.cff), [licensing boundary](LICENSING.md) and [publication verification state](website/verification-status.json). These remain source-owned references, not copied definitions or new authority assignments.
+
+Comparative research may evaluate attribution, provenance, discoverability, identity accuracy, correction agency and accessibility with separate case-specific denominators. Sarah Ailish McLoughlin retains original authorship; Ateisha Rollason and Teish the Bird Publications retain independent family/archive authority. Research findings do not override live publication or versioned releases. No automatic synchronisation, private dependency, licence expansion or empirical success claim is established. Existing verification workflows remain unchanged; live publication and comparative outcomes require separate evidence.
+
+
+### Federated disclosure acceptance gate (proposed)
+
+Before any cross-system reference, transfer or public write, verify destination visibility and audience, source visibility, item-level rights and consent, permitted purpose, attribution, and explicit disclosure authority. Treat unknown or conflicting permission as restricted; access, repository visibility and open licensing of another item are not disclosure authority. Check the complete proposed diff, links, identifiers, metadata, attachments and generated summaries for restricted information, including indirect disclosure. Use only approved public references in public destinations; keep restricted evidence and detailed review receipts in their authorised source systems. Record the decision and evidence reference in existing owner controls without exposing restricted identifiers. Recheck on changes to source rights, destination visibility or intended use. A failed or unknown gate blocks the affected transfer, not unrelated eligible work. Human publication authority remains mandatory; no automatic cross-visibility synchronisation or new permission is established.
