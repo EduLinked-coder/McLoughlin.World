@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.1.0",
+  "findingType": "correction",
+  "ontologyRevision": "a156f297b54df17459fab31e079aef4aba841d83",
+  "target": "ssa:consumesKnowledgeFrom",
+  "summary": "The DOKS entry point list omits the merged candidate predicate registry and composed advisory evaluator. Add explicit paths to both and the existing validator so consumers can resolve the interface without guessing.",
+  "sources": [
+    {
+      "url": "https://github.com/EduLinked-coder/McLoughlin.World/blob/a156f297b54df17459fab31e079aef4aba841d83/releases/ssa-ontology/candidate-relationship-extension/doks-discovery-binding.jsonld",
+      "locator": "entryPoints",
+      "qualification": "Repository content inspected via authenticated connector; independent public retrieval not established."
+    },
+    {
+      "url": "https://github.com/EduLinked-coder/McLoughlin.World/pull/20",
+      "locator": "Merged candidate implementation",
+      "qualification": "Existing source-owned candidate interface; not canonical publication."
+    }
+  ],
+  "uncertainty": "Source-side discovery gap only; no claim of independent adoption or runtime outcome.",
+  "counterevidence": [],
+  "disclosure": {
+    "publicOnly": true,
+    "rightsChecked": true,
+    "consentWhereApplicable": true,
+    "containsRestrictedData": false
+  },
+  "status": "candidate"
+}

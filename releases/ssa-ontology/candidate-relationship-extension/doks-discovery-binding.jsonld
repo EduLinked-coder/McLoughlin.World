@@ -90,6 +90,18 @@
     {
       "path": "releases/ssa-ontology/candidate-relationship-extension/doks-concept-discovery.json",
       "role": "authority_and_qid_to_concept_discovery"
+    },
+    {
+      "path": "releases/ssa-ontology/candidate-relationship-extension/harm-recognition-un-sdg.json",
+      "role": "candidate_predicate_registry_and_composed_interface"
+    },
+    {
+      "path": "scripts/assess_candidate_protective_response.py",
+      "role": "candidate_advisory_evaluator"
+    },
+    {
+      "path": "scripts/validate_candidate_relationships.py",
+      "role": "existing_candidate_validation"
     }
   ],
   "admission": {
