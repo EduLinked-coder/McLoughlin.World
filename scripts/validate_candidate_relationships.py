@@ -256,7 +256,8 @@ assert align["decisionBoundary"]["noAffiliationBasedExclusion"] is True
 print("Validated candidate Charter and intervention references.")
 
 # Reciprocal contribution shape and exact duplicate validation.
-from validate_reciprocal_contribution import validate, validate_directory
+from validate_reciprocal_contribution import validate, validate_directory, test_public_source_boundary
+test_public_source_boundary()
 reciprocal = json.loads((base / "reciprocal-contribution.json").read_text(encoding="utf-8"))
 assert reciprocal["status"] == "candidate" and set(reciprocal["relationshipRefs"]) <= ids
 assert reciprocal["destination"]["automaticCanonicalPromotion"] is False
