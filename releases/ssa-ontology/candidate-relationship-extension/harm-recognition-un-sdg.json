@@ -4258,11 +4258,772 @@
       "rule": "Requires procedural access before recording scoped outcome; does not prove supplied facts."
     },
     "typePolicy": {
-      "status": "provisional_local_labels",
+      "status": "candidate_definitions_reconciled",
       "automaticSubclassInference": false,
       "automaticUnionInference": false,
       "automaticEquivalence": false,
-      "rule": "Preserve exact domain and range labels; composite labels and near synonyms require definition-level review before formal entailment."
+      "rule": "Exact local type labels are preserved and defined; family is navigation only, not subclass or equivalence. Formal entailment remains disabled.",
+      "catalog": [
+        {
+          "id": "AccessBarrier",
+          "family": "conditions",
+          "definition": "Barrier impeding access to a specified resource, stage or benefit.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "AccessGap",
+          "family": "outcome",
+          "definition": "Discrepancy between formal or claimed access and realised access.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "AccessProcess",
+          "family": "process",
+          "definition": "Process through which access is sought or obtained.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Action",
+          "family": "process",
+          "definition": "Discrete act taken by an actor.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Adjustment",
+          "family": "process",
+          "definition": "Adaptation to a task or environment intended to enable participation.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "AdoptedContract",
+          "family": "conditions",
+          "definition": "Contract evidenced as adopted by the relevant party within a defined scope.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "AffectedPerson",
+          "family": "actor",
+          "definition": "Person affected by a scoped process or outcome.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Applicant",
+          "family": "actor",
+          "definition": "Person or entity applying in a specified process; not necessarily eligible.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Assertion",
+          "family": "evidence",
+          "definition": "Statement made by an actor; not necessarily verified.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Assessment",
+          "family": "assessment",
+          "definition": "Scoped evaluation of evidence against stated criteria.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "AuthoritativeDetermination",
+          "family": "evidence",
+          "definition": "Decision or finding issued by an applicable competent authority within its scope.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Award",
+          "family": "funding",
+          "definition": "Documented funding award, distinct from disbursement.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Barrier",
+          "family": "conditions",
+          "definition": "Condition impeding a specified activity or outcome.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Baseline",
+          "family": "evidence",
+          "definition": "Reference state for a scoped comparison.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Burden",
+          "family": "outcome",
+          "definition": "Effort, cost, risk or demand borne by a specified party.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Capability",
+          "family": "conditions",
+          "definition": "Task-specific ability or available means, including chosen support.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Case",
+          "family": "assessment",
+          "definition": "Bounded instance or investigation with identifiable context.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Communication",
+          "family": "knowledge",
+          "definition": "Expression or exchange of meaning with provenance and participant context.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Condition",
+          "family": "conditions",
+          "definition": "Circumstance relevant to an observation or outcome; not necessarily a barrier.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Context",
+          "family": "assessment",
+          "definition": "Relevant circumstances, population, time and jurisdiction.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Contribution",
+          "family": "knowledge",
+          "definition": "Submitted or provided material, with provenance and status.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "ContributionState",
+          "family": "knowledge",
+          "definition": "Status of a contribution within a defined workflow.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "CorrectionPathway",
+          "family": "process",
+          "definition": "Route for correcting an error or misunderstanding.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "CorrectiveDecision",
+          "family": "process",
+          "definition": "Decision correcting an earlier determination; not necessarily restoration.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Dataset",
+          "family": "evidence",
+          "definition": "Defined collection of data with coverage and provenance.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Decision",
+          "family": "process",
+          "definition": "Determination made in a specified process.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "DecisionProcess",
+          "family": "process",
+          "definition": "Process by which a decision is prepared or made.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Dependency",
+          "family": "conditions",
+          "definition": "Reliance of one activity or system on another.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Entitlement",
+          "family": "conditions",
+          "definition": "Applicable right or benefit under specified conditions, distinct from receipt.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "EntityCandidate",
+          "family": "identity",
+          "definition": "Proposed entity identity awaiting or undergoing resolution.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Event",
+          "family": "process",
+          "definition": "Occurrence with a scoped time or interval.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Evidence",
+          "family": "evidence",
+          "definition": "Material supporting or challenging a scoped claim.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "EvidenceRecord",
+          "family": "evidence",
+          "definition": "Identifiable record containing or linking evidence.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "EvidenceRequirement",
+          "family": "evidence",
+          "definition": "Specified evidence needed for a process or assessment.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "ExpectedOutcome",
+          "family": "outcome",
+          "definition": "Specified anticipated result or criterion, distinct from actual result.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Finding",
+          "family": "evidence",
+          "definition": "Scoped result of investigation or assessment; may remain provisional.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "FundingOpportunity",
+          "family": "funding",
+          "definition": "Defined funding programme or application opportunity.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "FundingPortfolio",
+          "family": "funding",
+          "definition": "Scoped collection of funding records.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "HarmEpisode",
+          "family": "outcome",
+          "definition": "Bounded occurrence or period of harm, with evidence and scope.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "HarmHypothesis",
+          "family": "assessment",
+          "definition": "Testable proposition concerning potential harm.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "HarmObservation",
+          "family": "evidence",
+          "definition": "Observation concerning possible or evidenced harm; not a causal conclusion.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "HarmPattern",
+          "family": "assessment",
+          "definition": "Recurring or structurally related configuration of harm indicators.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Identifier",
+          "family": "identity",
+          "definition": "Identifier assigned within a specified namespace.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "IdentityChange",
+          "family": "identity",
+          "definition": "Change in recorded or actual identity representation over time.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Inference",
+          "family": "evidence",
+          "definition": "Conclusion derived from specified premises; not direct observation.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "InformationResource",
+          "family": "knowledge",
+          "definition": "Identifiable resource conveying information.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Institution",
+          "family": "actor",
+          "definition": "Organised body with institutional roles or responsibilities.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "InstitutionalChange",
+          "family": "identity",
+          "definition": "Change in institutional structure or arrangements.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "InstitutionalError",
+          "family": "outcome",
+          "definition": "Evidenced error in an institutional process or decision.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "InstitutionalRecord",
+          "family": "evidence",
+          "definition": "Record associated with an institution and a defined time or function.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Intervention",
+          "family": "process",
+          "definition": "Action or programme intended to change a condition or outcome.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "KnowledgeConsumer",
+          "family": "actor",
+          "definition": "Actor or system evidenced as using a knowledge resource.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "KnowledgeRepository",
+          "family": "knowledge",
+          "definition": "Source-owned destination for knowledge records.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "KnowledgeResource",
+          "family": "knowledge",
+          "definition": "Identifiable resource conveying knowledge or evidence.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Label",
+          "family": "identity",
+          "definition": "Name or descriptive string, not itself proof of identity.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "MachineOperation",
+          "family": "process",
+          "definition": "Operation performed by a computational system.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Measurement",
+          "family": "evidence",
+          "definition": "Quantified observation with units and method.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "MeasurementProcess",
+          "family": "process",
+          "definition": "Process for collecting or producing measurements.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Mechanism",
+          "family": "assessment",
+          "definition": "Proposed or evidenced pathway explaining an effect.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Obligation",
+          "family": "conditions",
+          "definition": "Applicable requirement or duty with source, scope and dates.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Observation",
+          "family": "evidence",
+          "definition": "Recorded or reported occurrence or condition with provenance and scope.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Operation",
+          "family": "process",
+          "definition": "Scoped activity performed by an actor or system.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Organisation",
+          "family": "actor",
+          "definition": "Identifiable organised entity; not necessarily an institution with a public duty.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "OrganisationGroup",
+          "family": "actor",
+          "definition": "Scoped grouping of organisations for analysis, not a single legal entity.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Outcome",
+          "family": "outcome",
+          "definition": "Observed or reported result within a defined scope.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Population",
+          "family": "actor",
+          "definition": "Defined set of people or entities within a stated scope.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "PopulationOrOutcome",
+          "family": "composite",
+          "definition": "Provisional endpoint label allowing population or outcome scope; no automatic OWL union.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "PopulationOrSystem",
+          "family": "composite",
+          "definition": "Provisional endpoint label allowing population or system scope; no automatic OWL union.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Process",
+          "family": "process",
+          "definition": "Sequence of activities or requirements within a defined scope.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "ProcessRecord",
+          "family": "evidence",
+          "definition": "Record of a process or stage status, not proof of accessibility.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "ProcessStage",
+          "family": "process",
+          "definition": "Bounded step within a process; not the whole pathway.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "ProtectionMechanism",
+          "family": "process",
+          "definition": "Arrangement intended to provide protection, regardless of realised access.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "ProtectiveAssessment",
+          "family": "assessment",
+          "definition": "Assessment concerning protective needs, risk or response.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "ProtectiveNeed",
+          "family": "outcome",
+          "definition": "Scoped need for protection or mitigation.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Receipt",
+          "family": "evidence",
+          "definition": "Record of a transaction or acknowledgement; not independent outcome proof.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Referral",
+          "family": "process",
+          "definition": "Direction or connection to another service or pathway, not receipt of that service.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Relationship",
+          "family": "identity",
+          "definition": "Scoped association between entities, with provenance.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Remediation",
+          "family": "process",
+          "definition": "Corrective activity or required corrective work addressing a problem.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Remedy",
+          "family": "process",
+          "definition": "Means of correcting or addressing a harm or wrong; availability is not effectiveness.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "ReportingProcess",
+          "family": "process",
+          "definition": "Process for communicating recorded information.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Representation",
+          "family": "knowledge",
+          "definition": "Form in which information is expressed or presented.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "ResourceConstraint",
+          "family": "conditions",
+          "definition": "Limitation of relevant resources, capacity or availability.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "ReviewDecision",
+          "family": "process",
+          "definition": "Decision resulting from a review.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "ReviewPathway",
+          "family": "process",
+          "definition": "Available route for seeking review, distinct from its actual use.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "ReviewProcess",
+          "family": "process",
+          "definition": "Process for reviewing a decision or status.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "Risk",
+          "family": "assessment",
+          "definition": "Scoped possibility of adverse outcome under stated conditions.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "SelectionMethod",
+          "family": "funding",
+          "definition": "Documented method for selecting recipients.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "SupportNeed",
+          "family": "outcome",
+          "definition": "Task-specific need for assistance or adjustment.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "SuspendedOperation",
+          "family": "process",
+          "definition": "Operation subject to an evidenced suspension status.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "TimeLimit",
+          "family": "conditions",
+          "definition": "Applicable temporal constraint with scope and exceptions.",
+          "status": "candidate",
+          "formalEntailment": false
+        },
+        {
+          "id": "ValueReturn",
+          "family": "outcome",
+          "definition": "Actual or proposed return of value, separately assessed for delivery and equity.",
+          "status": "candidate",
+          "formalEntailment": false
+        }
+      ]
     }
+  },
+  "semanticDistinctions": {
+    "status": "candidate",
+    "automaticEntailment": false,
+    "rule": "Neither predicate in a pair entails the other solely by its assertion; independently satisfy each evidence requirement.",
+    "pairs": [
+      {
+        "left": "ssa:existsInPolicyButNotInPractice",
+        "right": "ssa:reportsAvailabilityWithoutMeasuringAccess",
+        "reason": "A measured access gap requires scoped observed failures; missing access metrics alone establish only a reporting gap."
+      },
+      {
+        "left": "ssa:eligibleButDeniedAccessTo",
+        "right": "ssa:incorrectlyDeniesProtectionTo",
+        "reason": "Eligibility and refusal do not alone establish erroneous refusal; an applicable review finding is required."
+      },
+      {
+        "left": "ssa:refersWithoutVerifyingAccessTo",
+        "right": "ssa:independentlyVerifiesRealisedAccess",
+        "reason": "Referral without confirmation cannot establish service receipt or effective protection."
+      },
+      {
+        "left": "ssa:independentlyVerifiesRealisedAccess",
+        "right": "ssa:independentlyVerifiesProceduralAccessibility",
+        "reason": "Delivered benefit and accessible procedure are separate evidence requirements."
+      },
+      {
+        "left": "ssa:providesEffectiveProceduralAdjustment",
+        "right": "ssa:enablesSupportedCompletionOf",
+        "reason": "Adjustment effectiveness is stage-specific; supported completion requires actual chosen assistance and completion evidence."
+      },
+      {
+        "left": "ssa:addressesIdentifiedAccessBarrier",
+        "right": "ssa:demonstratesReductionInProceduralBurden",
+        "reason": "Targeting a barrier does not establish a measured reduction."
+      },
+      {
+        "left": "ssa:reducesMeasuredHarm",
+        "right": "ssa:preventsRecurrenceOf",
+        "reason": "Reduced harm does not establish nonrecurrence over a representative window."
+      },
+      {
+        "left": "ssa:independentlyVerifiesRemediation",
+        "right": "ssa:restoresAccessToRemedy",
+        "reason": "Remediation verification does not establish remedy access unless actual access is evidenced."
+      },
+      {
+        "left": "ssa:correctsDecisionWithoutRestoringLoss",
+        "right": "ssa:compensatesWithoutFullyRestoring",
+        "reason": "Decision correction and financial compensation are different interventions; neither establishes restoration."
+      },
+      {
+        "left": "ssa:hadDocumentedKnowledgeOf",
+        "right": "ssa:hadApplicableResponsibilityFor",
+        "reason": "Knowledge does not establish applicable duty; duty does not prove knowledge."
+      },
+      {
+        "left": "ssa:amalgamatedInto",
+        "right": "ssa:requiresResponsibilityReconciliation",
+        "reason": "Institutional amalgamation triggers investigation, not automatic legal succession."
+      },
+      {
+        "left": "ssa:awardedFundingThrough",
+        "right": "ssa:benefitsFromIncumbentStatus",
+        "reason": "Award evidence does not establish incumbent advantage."
+      },
+      {
+        "left": "ssa:consumesKnowledgeFrom",
+        "right": "ssa:derivesFindingFrom",
+        "reason": "Consumption does not establish derivation of a specific finding."
+      },
+      {
+        "left": "ssa:returnsVerifiedEvidenceTo",
+        "right": "ssa:independentlyVerifiesWritebackTo",
+        "reason": "Receipt of evidence does not establish independent destination readback."
+      },
+      {
+        "left": "ssa:independentlyVerifiesWritebackTo",
+        "right": "ssa:demonstratesReciprocalKnowledgeBenefit",
+        "reason": "Readback does not establish measurable downstream benefit."
+      },
+      {
+        "left": "ssa:requiresProtectiveRestriction",
+        "right": "ssa:requiresProtectiveSuspension",
+        "reason": "Scoped restriction and suspension are distinct advisory options, requiring separate proportionality and authority assessment."
+      },
+      {
+        "left": "ssa:manifestsAfter",
+        "right": "ssa:compoundsEffectOf",
+        "reason": "Temporal sequence does not establish interaction or causation."
+      },
+      {
+        "left": "ssa:reducesVisibilityWithoutReducingHarm",
+        "right": "ssa:masksUnresolvedRisk",
+        "reason": "Reduced reporting and unresolved risk require different evidence; neither implies deliberate concealment."
+      },
+      {
+        "left": "ssa:providesCounterexampleTo",
+        "right": "ssa:invalidatesPreviousInference",
+        "reason": "Counterevidence may limit scope without invalidating an entire inference."
+      },
+      {
+        "left": "ssa:hasUnmetProtectiveNeed",
+        "right": "ssa:leavesPersonWithoutEffectiveRemedy",
+        "reason": "Unmet need does not establish intervention failure without intervention and outcome evidence."
+      },
+      {
+        "left": "ssa:requiresProceduralCapability",
+        "right": "ssa:requiresCapabilityThatHarmHasImpaired",
+        "reason": "Task demand does not establish an impairment or its causal origin."
+      },
+      {
+        "left": "ssa:providesAlternativeCommunicationPathway",
+        "right": "ssa:providesAccessibleRepresentationOf",
+        "reason": "Availability of a communication route does not establish accessible meaning or effective use."
+      },
+      {
+        "left": "ssa:hasHistoricalAlias",
+        "right": "ssa:resolvesThroughIdentifier",
+        "reason": "Name similarity or alias is not native identity resolution."
+      }
+    ]
   }
 }
