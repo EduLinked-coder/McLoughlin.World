@@ -2100,6 +2100,126 @@
           "relation": "potential_relevance_when_context_matches"
         }
       ]
+    },
+    {
+      "id": "ssa:requiresPriorReviewFor",
+      "group": "realisedAccess",
+      "domain": "ReviewPathway",
+      "range": "ReviewDecision",
+      "definition": "Access to a review pathway depends on a specified prior review decision.",
+      "requiredEvidence": "Applicable jurisdiction and prerequisite, exceptions and actual decision status.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "1.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:limitsRetrospectiveEntitlementAfter",
+      "group": "realisedAccess",
+      "domain": "TimeLimit",
+      "range": "Entitlement",
+      "definition": "Delay beyond a specified period may restrict retrospective payment even if review remains available.",
+      "requiredEvidence": "Payment-specific law, notice date, application date and exceptions.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "1.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:providesConditionalInterimProtection",
+      "group": "realisedAccess",
+      "domain": "ProtectionMechanism",
+      "range": "ProtectiveNeed",
+      "definition": "Interim protection is available only under specified conditions.",
+      "requiredEvidence": "Applicable legal criteria, discretion, request and actual delivery; availability is not receipt.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "1.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:lacksInterimProtectionDuring",
+      "group": "realisedAccess",
+      "domain": "ReviewProcess",
+      "range": "ProtectiveNeed",
+      "definition": "An evidenced protective need remains unaddressed during review.",
+      "requiredEvidence": "Actual interim support status, review duration and need; do not infer absence from silence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "1.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:correctsDecisionWithoutRestoringLoss",
+      "group": "realisedAccess",
+      "domain": "CorrectiveDecision",
+      "range": "HarmEpisode",
+      "definition": "A favourable correction leaves independently evidenced intervening losses unresolved.",
+      "requiredEvidence": "Corrected decision, payment receipt, residual loss and causal evidence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "1.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
     }
   ],
   "decisionBoundary": {

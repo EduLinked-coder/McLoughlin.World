@@ -43,6 +43,10 @@
     {
       "id": "PR-10",
       "text": "SHALL NOT close a protective need solely because a referral, eligibility decision or formal remedy exists; retain unresolved status and assess viable alternatives with consent and urgency."
+    },
+    {
+      "id": "PR-11",
+      "text": "SHALL distinguish review rights from interim protection, actual entitlement receipt and residual losses; SHALL NOT treat a pending or favourable review as proof that harm is contained or resolved."
     }
   ],
   "relationshipRefs": [
@@ -57,7 +61,12 @@
     "ssa:hasUnmetProtectiveNeed",
     "ssa:refersWithoutVerifyingAccessTo",
     "ssa:requiresAlternativeProtectionPathway",
-    "ssa:independentlyVerifiesRealisedAccess"
+    "ssa:independentlyVerifiesRealisedAccess",
+    "ssa:requiresPriorReviewFor",
+    "ssa:limitsRetrospectiveEntitlementAfter",
+    "ssa:providesConditionalInterimProtection",
+    "ssa:lacksInterimProtectionDuring",
+    "ssa:correctsDecisionWithoutRestoringLoss"
   ],
   "decisionBoundary": {
     "advisoryOnly": true,
@@ -280,6 +289,28 @@
           "outcomeVerified": false
         },
         "expected": "retain_unresolved_assess_alternatives"
+      },
+      {
+        "id": "CL-T01",
+        "input": {
+          "deliveryVerified": false,
+          "timely": null,
+          "accessible": null,
+          "outcomeVerified": null
+        },
+        "expected": "retain_unresolved_assess_alternatives",
+        "scenario": "Review lodged; interim income not received"
+      },
+      {
+        "id": "CL-T02",
+        "input": {
+          "deliveryVerified": true,
+          "timely": false,
+          "accessible": true,
+          "outcomeVerified": false
+        },
+        "expected": "retain_unresolved_assess_alternatives",
+        "scenario": "Back payment delivered after protective window; residual loss unresolved"
       }
     ]
   }

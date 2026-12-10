@@ -211,3 +211,16 @@ for fixture in protect["realisedAccess"]["examples"]:
     assert assess_realised_access(fixture["input"]) == fixture["expected"], fixture["id"]
 assert assess_realised_access({}) == "retain_unresolved_verify_access"
 print("Validated legal aid case references, denominators and realised-access advisory fixtures.")
+
+# Centrelink: review rights are not realised protection.
+centre = json.loads((base / "centrelink-realised-protection-case.json").read_text(encoding="utf-8"))
+assert centre["status"] == "candidate" and centre["baseline"] == harm["baseline"]
+centre_sources = {s["id"] for s in centre["sources"]}
+assert len(centre_sources) == len(centre["sources"])
+assert len({o["id"] for o in centre["observations"]}) == len(centre["observations"])
+assert all(o["source"] in centre_sources and set(o["predicates"]) <= ids and o["qualification"] and o["requiredEvidence"] for o in centre["observations"])
+assert set(centre["sdgTargets"]) <= set(targets)
+assert all((base / r["file"]).is_file() for r in centre["comparisons"])
+assert len({r["id"] for r in centre["futureChecks"]}) == len(centre["futureChecks"])
+assert centre["decisionBoundary"]["noAutomaticEligibilityDetermination"] is True
+print("Validated Centrelink candidate case references.")

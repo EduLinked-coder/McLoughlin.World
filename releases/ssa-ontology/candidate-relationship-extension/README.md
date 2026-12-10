@@ -14,11 +14,11 @@ Run `python scripts/validate_candidate_relationships.py` for structural and refe
 
 ## Cross-domain harm recognition and UN outcomes
 
-[Candidate relationship and SDG mapping register](harm-recognition-un-sdg.json) extends the investigation vocabulary with 86 proposed typed relationships. UN target links express conditional analytical relevance, not equivalence, endorsement or achieved outcomes. Domain/range labels are provisional local types, not released OWL classes. Existing publication and safeguarding boundaries remain unchanged. Synthetic examples are review fixtures, not empirical findings. Existing validation checks structural integrity; definition-level review and case-specific indicator validation remain necessary.
+[Candidate relationship and SDG mapping register](harm-recognition-un-sdg.json) extends the investigation vocabulary with 91 proposed typed relationships. UN target links express conditional analytical relevance, not equivalence, endorsement or achieved outcomes. Domain/range labels are provisional local types, not released OWL classes. Existing publication and safeguarding boundaries remain unchanged. Synthetic examples are review fixtures, not empirical findings. Existing validation checks structural integrity; definition-level review and case-specific indicator validation remain necessary.
 
 ### Comparative public administration case
 
-[Robodebt comparative case](robodebt-comparative-case.json) connects Australian primary-source observations to candidate SSA relationships, UNESCO AI ethics and UN SDG targets. It records ten required future checks with explicit acceptance criteria. The register now contains 86 candidate predicates and 15 SDG targets. These are analytical mappings, not international endorsement, binding law, runtime authority or measured outcome attainment.
+[Robodebt comparative case](robodebt-comparative-case.json) connects Australian primary-source observations to candidate SSA relationships, UNESCO AI ethics and UN SDG targets. It records ten required future checks with explicit acceptance criteria. The register now contains 91 candidate predicates and 15 SDG targets. These are analytical mappings, not international endorsement, binding law, runtime authority or measured outcome attainment.
 
 ### Comparative water and environmental cases
 
@@ -46,4 +46,8 @@ Run `python scripts/validate_candidate_relationships.py` for structural and refe
 
 ### Realised legal protection
 
-[Australian legal aid case studies](legal-aid-realised-access-case.json) distinguishes formal access, refusal, review, delivery and verified outcomes. Fifteen additional candidate predicates bring the register to 86. Queensland audit evidence and national policy reforms are separately scoped; six advisory access fixtures and ten future checks preserve unknowns and prevent referral-only closure. No legal advice, individual eligibility determination or runtime enforcement is provided.
+[Australian legal aid case studies](legal-aid-realised-access-case.json) distinguishes formal access, refusal, review, delivery and verified outcomes. Fifteen additional candidate predicates bring the register to 86 at that increment. Queensland audit evidence and national policy reforms are separately scoped; six advisory access fixtures and ten future checks preserve unknowns and prevent referral-only closure. No legal advice, individual eligibility determination or runtime enforcement is provided.
+
+### Centrelink review and realised welfare protection
+
+[Centrelink case](centrelink-realised-protection-case.json) adds 16 scoped observations, 13 public source references, five candidate relationships (91 total), ten contributor checks and two advisory fixtures. It separates review prerequisites, deadlines, discretionary interim payments, actual entitlement receipt and residual harm. No individual legal or eligibility determination is asserted.
