@@ -99,7 +99,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:divergesFromExpectedOutcome",
@@ -119,7 +126,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:convergesWithIndependentSignal",
@@ -139,7 +153,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:exceedsContextualBaseline",
@@ -159,7 +180,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:underrepresentedIn",
@@ -179,7 +207,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresReassessmentOf",
@@ -199,7 +234,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:obscuresRecognitionOf",
@@ -219,7 +261,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:accumulatesWith",
@@ -239,7 +288,14 @@
           "target": "8.8",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:compoundsEffectOf",
@@ -259,7 +315,14 @@
           "target": "8.8",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:persistsBeyond",
@@ -279,7 +342,14 @@
           "target": "8.8",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:manifestsAfter",
@@ -299,7 +369,14 @@
           "target": "8.8",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:recursFollowing",
@@ -319,7 +396,14 @@
           "target": "8.8",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:transmitsBurdenTo",
@@ -339,7 +423,14 @@
           "target": "8.8",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:increasesSusceptibilityTo",
@@ -359,7 +450,14 @@
           "target": "8.8",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:extendsDurationOf",
@@ -379,7 +477,14 @@
           "target": "8.8",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:hadDocumentedKnowledgeOf",
@@ -407,7 +512,14 @@
           "target": "16.10",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:hadApplicableResponsibilityFor",
@@ -435,7 +547,14 @@
           "target": "16.10",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:hadCapacityToMitigate",
@@ -463,7 +582,14 @@
           "target": "16.10",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:respondedTo",
@@ -491,7 +617,14 @@
           "target": "16.10",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:remainedUnaddressedAfter",
@@ -519,7 +652,14 @@
           "target": "16.10",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:transfersResponsibilityTo",
@@ -547,7 +687,14 @@
           "target": "16.10",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:transfersBurdenTo",
@@ -575,7 +722,14 @@
           "target": "16.10",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:conflictsWithDocumentedObligation",
@@ -603,7 +757,14 @@
           "target": "16.10",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:preventsAccessToRemedy",
@@ -631,7 +792,14 @@
           "target": "16.10",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:contradictsPublicAccountOf",
@@ -659,7 +827,14 @@
           "target": "16.10",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:limitsIndependentVerificationOf",
@@ -687,7 +862,14 @@
           "target": "16.10",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:createsConflictOfInterestIn",
@@ -715,7 +897,14 @@
           "target": "16.10",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:reducesVisibilityWithoutReducingHarm",
@@ -739,7 +928,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:displacesHarmTo",
@@ -763,7 +959,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:substitutesMetricForOutcome",
@@ -787,7 +990,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:excludesFromMeasurement",
@@ -811,7 +1021,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:masksUnresolvedRisk",
@@ -835,7 +1052,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:dependsOnUnrecognisedContribution",
@@ -859,7 +1083,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:normalisesRepeatedHarm",
@@ -883,7 +1114,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:inhibitsReportingOf",
@@ -907,7 +1145,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:addressesUnderlyingMechanism",
@@ -939,7 +1184,14 @@
           "target": "16.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:reducesMeasuredHarm",
@@ -971,7 +1223,14 @@
           "target": "16.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:restoresLostCapability",
@@ -1003,7 +1262,14 @@
           "target": "16.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:restoresEquitableValue",
@@ -1035,7 +1301,14 @@
           "target": "16.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:preventsRecurrenceOf",
@@ -1067,7 +1340,14 @@
           "target": "16.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:leavesResidualRiskOf",
@@ -1099,7 +1379,14 @@
           "target": "16.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:independentlyVerifiesRemediation",
@@ -1131,7 +1418,16 @@
           "target": "16.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "advisory_binding_partial",
+        "function": "assess",
+        "bindingKind": "supplied_evidence_flag",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:restoresAccessToRemedy",
@@ -1163,7 +1459,14 @@
           "target": "16.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:contributesToHarmThrough",
@@ -1179,7 +1482,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:amplifiesExistingHarm",
@@ -1195,7 +1505,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:perpetuatesThroughDependency",
@@ -1211,7 +1528,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:reproducesRecognisedPattern",
@@ -1227,7 +1551,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:conflictsWithProtectiveObligation",
@@ -1243,7 +1574,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresProtectiveRestriction",
@@ -1259,7 +1597,16 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "advisory_binding_partial",
+        "function": "assess",
+        "bindingKind": "recommendation",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresProtectiveSuspension",
@@ -1275,7 +1622,16 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "advisory_binding_partial",
+        "function": "assess",
+        "bindingKind": "recommendation",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresRemediationBeforeRestoration",
@@ -1291,7 +1647,16 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "advisory_binding_partial",
+        "function": "assess",
+        "bindingKind": "recommendation",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:sharesMechanismWith",
@@ -1311,7 +1676,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:differsMateriallyFrom",
@@ -1331,7 +1703,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:providesCounterexampleTo",
@@ -1351,7 +1730,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:supportsPreventativeTransferTo",
@@ -1371,7 +1757,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresContextualAdaptationFor",
@@ -1391,7 +1784,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:improvesRecognitionOf",
@@ -1411,7 +1811,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:invalidatesPreviousInference",
@@ -1431,7 +1838,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:revealsPreviouslyUnrecognisedMechanism",
@@ -1451,7 +1865,14 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:substitutesProxyForRequiredEvidence",
@@ -1471,7 +1892,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:transfersBurdenOfProofTo",
@@ -1491,7 +1919,14 @@
           "target": "16.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:scalesUnverifiedInference",
@@ -1511,7 +1946,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:continuesDespiteAdverseFinding",
@@ -1527,7 +1969,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:inhibitsEffectiveReviewOf",
@@ -1547,7 +1996,14 @@
           "target": "10.2",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:conflictsWithHumanWellbeing",
@@ -1567,7 +2023,14 @@
           "target": "10.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresAccessibleExplanationOf",
@@ -1587,7 +2050,14 @@
           "target": "10.2",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresIndependentAuditOf",
@@ -1603,7 +2073,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:compensatesWithoutFullyRestoring",
@@ -1623,7 +2100,14 @@
           "target": "16.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresNonrecurrenceEvidence",
@@ -1639,7 +2123,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:amplifiesInstitutionalError",
@@ -1659,7 +2150,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:invalidatesAuthorityToContinue",
@@ -1679,7 +2177,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:existsInPolicyButNotInPractice",
@@ -1707,7 +2212,14 @@
           "target": "10.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:eligibleButDeniedAccessTo",
@@ -1735,7 +2247,14 @@
           "target": "10.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:unableToRealiseEntitlementTo",
@@ -1763,7 +2282,14 @@
           "target": "10.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:hasUnmetProtectiveNeed",
@@ -1791,7 +2317,14 @@
           "target": "10.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:limitedByResourceAvailability",
@@ -1819,7 +2352,14 @@
           "target": "10.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:delayedBeyondEffectiveProtectionWindow",
@@ -1847,7 +2387,14 @@
           "target": "10.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresInaccessibleEvidenceFor",
@@ -1875,7 +2422,14 @@
           "target": "10.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresCapabilityThatHarmHasImpaired",
@@ -1903,7 +2457,14 @@
           "target": "10.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:transfersProtectionBurdenToAffectedPerson",
@@ -1931,7 +2492,14 @@
           "target": "10.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:refersWithoutVerifyingAccessTo",
@@ -1959,7 +2527,14 @@
           "target": "10.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:reportsAvailabilityWithoutMeasuringAccess",
@@ -1987,7 +2562,14 @@
           "target": "10.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:incorrectlyDeniesProtectionTo",
@@ -2015,7 +2597,14 @@
           "target": "10.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresAlternativeProtectionPathway",
@@ -2043,7 +2632,16 @@
           "target": "10.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "advisory_binding_partial",
+        "function": "assess_realised_access",
+        "bindingKind": "recommendation",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:leavesPersonWithoutEffectiveRemedy",
@@ -2071,7 +2669,14 @@
           "target": "10.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:independentlyVerifiesRealisedAccess",
@@ -2099,7 +2704,16 @@
           "target": "10.3",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "advisory_binding_partial",
+        "function": "assess_realised_access",
+        "bindingKind": "supplied_evidence_flag",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresPriorReviewFor",
@@ -2123,7 +2737,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:limitsRetrospectiveEntitlementAfter",
@@ -2147,7 +2768,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:providesConditionalInterimProtection",
@@ -2171,7 +2799,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:lacksInterimProtectionDuring",
@@ -2195,7 +2830,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:correctsDecisionWithoutRestoringLoss",
@@ -2219,7 +2861,14 @@
           "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresProceduralCapability",
@@ -2251,7 +2900,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:hasUnmetCommunicationSupportNeed",
@@ -2283,7 +2939,16 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "advisory_binding_partial",
+        "function": "assess_procedural_access",
+        "bindingKind": "partial_input_proxy",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:providesEffectiveProceduralAdjustment",
@@ -2315,7 +2980,16 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "advisory_binding_partial",
+        "function": "assess_procedural_access",
+        "bindingKind": "partial_input_proxy",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresAssistedCompletionOf",
@@ -2347,7 +3021,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:recordsNoncompletionWithoutExplainingBarrier",
@@ -2379,7 +3060,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:independentlyVerifiesProceduralAccessibility",
@@ -2411,7 +3099,16 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "advisory_binding_partial",
+        "function": "assess_procedural_access",
+        "bindingKind": "supplied_evidence_flag",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresAccessibleCorrectionOpportunity",
@@ -2443,7 +3140,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:accumulatesProceduralBurdenAcross",
@@ -2475,7 +3179,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:amalgamatedInto",
@@ -2503,7 +3214,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:hasHistoricalAlias",
@@ -2531,7 +3249,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:resolvesThroughIdentifier",
@@ -2559,7 +3284,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:reducesDiscoverabilityOf",
@@ -2587,7 +3319,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresResponsibilityReconciliation",
@@ -2615,7 +3354,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:maintainsAccessToHistoricalRemedy",
@@ -2643,7 +3389,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:invitedToApplyFor",
@@ -2671,7 +3424,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:eligibleButNotInvitedTo",
@@ -2699,7 +3459,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:awardedFundingThrough",
@@ -2727,7 +3494,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:hasDocumentedInstitutionalAffiliation",
@@ -2755,7 +3529,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:benefitsFromIncumbentStatus",
@@ -2783,7 +3564,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:concentratesFundingWithin",
@@ -2811,7 +3599,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:differsFromPublishedSelectionMethod",
@@ -2839,7 +3634,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:reducesProceduralComplexityOf",
@@ -2867,7 +3669,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:providesAccessibleRepresentationOf",
@@ -2895,7 +3704,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:enablesSupportedCompletionOf",
@@ -2923,7 +3739,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:preservesHumanVoiceWithin",
@@ -2951,7 +3774,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:reducesRepeatedDisclosureBurden",
@@ -2979,7 +3809,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:providesAlternativeCommunicationPathway",
@@ -3007,7 +3844,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:addressesIdentifiedAccessBarrier",
@@ -3035,7 +3879,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:demonstratesReductionInProceduralBurden",
@@ -3063,7 +3914,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:requiresSystemicCorrectionBeyondIndividualSupport",
@@ -3091,7 +3949,14 @@
           "target": "16.7",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate"
+      }
     },
     {
       "id": "ssa:consumesKnowledgeFrom",
@@ -3111,7 +3976,15 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate",
+        "note": "Contribution validation checks record shape and target membership, not this relationship's truth or destination effect."
+      }
     },
     {
       "id": "ssa:derivesFindingFrom",
@@ -3131,7 +4004,15 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate",
+        "note": "Contribution validation checks record shape and target membership, not this relationship's truth or destination effect."
+      }
     },
     {
       "id": "ssa:requiresReciprocalContributionTo",
@@ -3151,7 +4032,15 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate",
+        "note": "Contribution validation checks record shape and target membership, not this relationship's truth or destination effect."
+      }
     },
     {
       "id": "ssa:returnsVerifiedEvidenceTo",
@@ -3171,7 +4060,15 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate",
+        "note": "Contribution validation checks record shape and target membership, not this relationship's truth or destination effect."
+      }
     },
     {
       "id": "ssa:contributesCounterevidenceTo",
@@ -3191,7 +4088,15 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate",
+        "note": "Contribution validation checks record shape and target membership, not this relationship's truth or destination effect."
+      }
     },
     {
       "id": "ssa:correctsExistingKnowledgeIn",
@@ -3211,7 +4116,15 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate",
+        "note": "Contribution validation checks record shape and target membership, not this relationship's truth or destination effect."
+      }
     },
     {
       "id": "ssa:independentlyVerifiesWritebackTo",
@@ -3231,7 +4144,15 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate",
+        "note": "Contribution validation checks record shape and target membership, not this relationship's truth or destination effect."
+      }
     },
     {
       "id": "ssa:retainsUnresolvedContributionTo",
@@ -3251,7 +4172,15 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate",
+        "note": "Contribution validation checks record shape and target membership, not this relationship's truth or destination effect."
+      }
     },
     {
       "id": "ssa:demonstratesReciprocalKnowledgeBenefit",
@@ -3271,7 +4200,15 @@
           "target": "17.18",
           "relation": "potential_relevance_when_context_matches"
         }
-      ]
+      ],
+      "executionAssessment": {
+        "classification": "descriptive_candidate",
+        "predicateTruthEstablished": false,
+        "externalActionAuthority": false,
+        "semanticReview": "pending",
+        "contributionTargetValidation": "scripts/validate_reciprocal_contribution.py:validate",
+        "note": "Contribution validation checks record shape and target membership, not this relationship's truth or destination effect."
+      }
     }
   ],
   "decisionBoundary": {
@@ -3306,5 +4243,26 @@
       "scenario": "Independent comparable follow-up supports a reduction in the addressed hazard.",
       "expected": "Recognise scoped improvement, not SDG attainment."
     }
-  ]
+  ],
+  "executionAssessmentPolicy": {
+    "status": "candidate",
+    "scope": "All registry predicates",
+    "advisoryModule": "scripts/assess_candidate_protective_response.py",
+    "classificationBasis": "Static inspection of existing function inputs and outputs; partial binding is not a predicate evaluator or verified downstream execution.",
+    "unknownIsNotFalse": true,
+    "automaticPredicateAssertion": false,
+    "automaticEnforcement": false,
+    "canonicalReleasePromotion": false,
+    "composition": {
+      "function": "assess_pathway_outcome",
+      "rule": "Requires procedural access before recording scoped outcome; does not prove supplied facts."
+    },
+    "typePolicy": {
+      "status": "provisional_local_labels",
+      "automaticSubclassInference": false,
+      "automaticUnionInference": false,
+      "automaticEquivalence": false,
+      "rule": "Preserve exact domain and range labels; composite labels and near synonyms require definition-level review before formal entailment."
+    }
+  }
 }
