@@ -106,5 +106,21 @@
     "status": "candidate",
     "role": "Simplified proposal preparation; no contributor GitHub account required to prepare; contact route delivery pending verification",
     "existingCanonicalCandidateValidationRetained": true
+  },
+  "publicDisclosureBoundary": {
+    "visibilityStates": [
+      "public",
+      "internal",
+      "private",
+      "unknown"
+    ],
+    "allowedPublicPayload": "Only public or explicitly release-authorised content; restricted routing and clearance receipts stay in authorised source systems.",
+    "syntacticSourceScreening": "validate_reciprocal_contribution.validate_public_source_url",
+    "syntacticScreeningEstablishesVisibility": false,
+    "requiresItemLevelDisclosureAuthority": true,
+    "requiresCompletePayloadAndDiffReview": true,
+    "privateRoutingAllowed": false,
+    "automaticPublicationAllowed": false,
+    "precedent": "https://github.com/EduLinked-coder/Osteosarcoma-Therapeutic-Hypotheses-Open-Machine-Readable-Research/blob/main/docs/publication-lifecycle.md"
   }
 }

@@ -15,3 +15,7 @@ This candidate procedure has no background agent, automatic upload or external e
 ## Identifier-first option
 
 [Prepare a public evidence proposal](../../../contribute/index.html) with a DOI, public URL or QID. No ontology identifier or revision is needed at intake. The [intake contract](public-evidence-intake.json) describes manual submission through the existing contact page; delivery remains unverified. Maintainers reconcile the proposal into the existing validated contribution format. The fork/PR route remains available for authorised contributors. No open automation is required.
+
+## Public disclosure boundary
+
+Distinguish public, organisation-internal, private and unknown visibility. Keep restricted source routing and clearance records within authorised source systems. Inspect the entire proposed public payload and diff before creating a public branch. Syntactic URL screening rejects local/reserved hosts, literal IPs, credentials, query strings and fragments, but cannot establish actual public access, rights, consent or scientific validity. Independently verify public source visibility and item-level disclosure authority; unknown authority blocks outward transfer. Use the existing maintainer review and digest checks. The public osteosarcoma research publication lifecycle is a comparative precedent, not an imported biomedical schema or a grant of publication authority.
