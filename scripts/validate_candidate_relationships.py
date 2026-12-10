@@ -103,3 +103,23 @@ assert all(c["acceptance"] and c["status"] in {"not_run", "pass", "fail", "unkno
 assert water["decisionBoundary"]["noExternalEnforcementAuthority"] is True
 assert water["decisionBoundary"]["noInferredIndividualExposure"] is True
 print(f"Validated {len(observations)} candidate water observations and {len(water['comparisons'])} comparative links.")
+
+# Offaly safeguarding case: institutional aggregates, not person-level findings.
+safe = json.loads((base / "offaly-safeguarding-case.json").read_text(encoding="utf-8"))
+assert safe["baseline"] == harm["baseline"] and safe["status"] == "candidate"
+safe_sources = {s["id"] for s in safe["sources"]}
+assert len(safe_sources) == len(safe["sources"])
+assert set(safe["sdgTargets"]) <= set(targets)
+assert len({r["id"] for r in safe["schoolRows"]}) == len(safe["schoolRows"])
+for row in safe["schoolRows"]:
+    assert row["source"] in safe_sources and set(row["predicates"]) <= ids
+    assert row["status"] == "reported_allegations_not_adjudicated"
+    assert row["allegations"] >= 0 and row["allegedAbusers"] >= 0
+for row in safe["observations"]:
+    assert row["source"] in safe_sources and set(row["predicates"]) <= ids
+    assert row["mappingStatus"] == "candidate" and row["scope"] and row["requiredEvidence"] and row["competingExplanations"]
+assert len({c["id"] for c in safe["futureChecks"]}) == len(safe["futureChecks"])
+assert all(c["acceptance"] and c["status"] in {"not_run", "pass", "fail", "unknown"} for c in safe["futureChecks"])
+assert safe["decisionBoundary"]["noAutomaticVictimOrOffenderDetermination"] is True
+assert safe["contributorProtocol"]["safeguards"]
+print("Validated Offaly safeguarding candidate references and contributor checks.")

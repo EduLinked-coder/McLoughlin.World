@@ -1,0 +1,299 @@
+{
+  "id": "IE-OFFALY-SAFEGUARDING",
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "jurisdiction": "Ireland",
+  "sources": [
+    {
+      "id": "SCOPING",
+      "url": "https://www.gov.ie/en/education-scoping-inquiry/publications/scoping-inquiry-into-historical-sexual-abuse-in-schools-run-by-religious-orders/",
+      "authority": "Education Scoping Inquiry",
+      "locator": "2024 report, volume 5",
+      "scope": "National scoping inquiry; not adjudication",
+      "reviewStatus": "text_inspected_visual_pending"
+    },
+    {
+      "id": "APP",
+      "url": "https://spiritan.ie/wp-content/uploads/2024/09/Appendices-to-the-Report-of-the-Scoping-Inquiry-released-in-September-2024.pdf",
+      "authority": "Education Scoping Inquiry (copy hosted by Spiritans)",
+      "locator": "School counts table, printed pp. 6, 9, 11, 12; Appendix 6 definitions; Appendix 10 survivor engagement",
+      "scope": "Religious-order reported aggregates; separate survivor dataset",
+      "reviewStatus": "text_inspected_visual_pending"
+    },
+    {
+      "id": "OSF",
+      "url": "https://www.safeguarding.ie/images/Pdfs/Congregations/Franciscan%20Brothers%20.pdf",
+      "authority": "National Board for Safeguarding Children in the Catholic Church in Ireland",
+      "locator": "Review of Third Order of St Francis of Assisi, pp. 3, 7, 20",
+      "scope": "Church-commissioned congregation-level review, not school-specific",
+      "reviewStatus": "text_inspected_visual_pending"
+    },
+    {
+      "id": "MEATH",
+      "url": "https://www.meathsafeguarding.ie/reports",
+      "authority": "Diocese of Meath",
+      "locator": "Published review index and annual reports",
+      "scope": "Diocesan scope; not parish-level evidence",
+      "reviewStatus": "text_inspected_visual_pending"
+    },
+    {
+      "id": "COI",
+      "url": "https://www.commissionofinvestigation.ie/about-the-commission/establishment-of-the-commission/",
+      "authority": "Commission of Investigation",
+      "locator": "Establishment and remit 1927–2013",
+      "scope": "National sample-based inquiry into handling of allegations",
+      "reviewStatus": "text_inspected_visual_pending"
+    },
+    {
+      "id": "UN",
+      "url": "https://sdgs.un.org/goals/goal16",
+      "authority": "United Nations",
+      "locator": "Targets 16.2, 16.3, 16.6, 16.7",
+      "scope": "Contextual alignment only",
+      "reviewStatus": "text_inspected_visual_pending"
+    }
+  ],
+  "schoolRows": [
+    {
+      "id": "CLARA",
+      "school": "St Anthony's College, Clara",
+      "order": "Franciscan Brothers (OSF)",
+      "allegations": 11,
+      "allegedAbusers": 7,
+      "printedPage": 9,
+      "source": "APP",
+      "status": "reported_allegations_not_adjudicated",
+      "predicates": [
+        "ssa:signalsPotentialHarm",
+        "ssa:requiresReassessmentOf"
+      ]
+    },
+    {
+      "id": "FERBANE",
+      "school": "Scoil Mhuire Primary School, Ferbane",
+      "order": "Sisters of St Joseph of Cluny",
+      "allegations": 3,
+      "allegedAbusers": 3,
+      "printedPage": 12,
+      "source": "APP",
+      "status": "reported_allegations_not_adjudicated",
+      "predicates": [
+        "ssa:signalsPotentialHarm",
+        "ssa:requiresReassessmentOf"
+      ]
+    },
+    {
+      "id": "BIRR",
+      "school": "St Brendan's NS, Birr",
+      "order": "Presentation Brothers",
+      "allegations": 3,
+      "allegedAbusers": 3,
+      "printedPage": 11,
+      "source": "APP",
+      "status": "reported_allegations_not_adjudicated",
+      "predicates": [
+        "ssa:signalsPotentialHarm",
+        "ssa:requiresReassessmentOf"
+      ]
+    },
+    {
+      "id": "TULLAMORE-S",
+      "school": "Tullamore CBS Secondary",
+      "order": "Christian Brothers",
+      "allegations": 1,
+      "allegedAbusers": 1,
+      "printedPage": 6,
+      "source": "APP",
+      "status": "reported_allegations_not_adjudicated",
+      "predicates": [
+        "ssa:signalsPotentialHarm",
+        "ssa:requiresReassessmentOf"
+      ]
+    },
+    {
+      "id": "TULLAMORE-P",
+      "school": "Tullamore CBS Junior",
+      "order": "Christian Brothers",
+      "allegations": 1,
+      "allegedAbusers": 1,
+      "printedPage": 6,
+      "source": "APP",
+      "status": "reported_allegations_not_adjudicated",
+      "predicates": [
+        "ssa:signalsPotentialHarm",
+        "ssa:requiresReassessmentOf"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "OSF-01",
+      "source": "OSF",
+      "scope": "congregation_not_school",
+      "fact": "Review identified historically inconsistent notifications to civil authorities and reported significant improvement since 2010.",
+      "predicates": [
+        "ssa:hadDocumentedKnowledgeOf",
+        "ssa:remainedUnaddressedAfter",
+        "ssa:requiresNonrecurrenceEvidence"
+      ],
+      "question": "What dated reporting records establish the scope of deficiencies and subsequent improvements?",
+      "competingExplanations": [
+        "Different records or reporting duties across periods",
+        "Effective subsequent reforms"
+      ],
+      "requiredEvidence": [
+        "Public authoritative findings",
+        "Dated reporting and independent follow-up"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "OSF-02",
+      "source": "OSF",
+      "scope": "congregation_not_school",
+      "fact": "Review recorded historical transfers of members after allegations; the location and circumstances of each are not inferred here.",
+      "predicates": [
+        "ssa:requiresProtectiveRestriction",
+        "ssa:requiresIndependentAuditOf",
+        "ssa:leavesResidualRiskOf"
+      ],
+      "question": "Were risk assessments and protective restrictions adequate and independently reviewed?",
+      "competingExplanations": [
+        "Transfer to restricted adult setting",
+        "Other protective measures"
+      ],
+      "requiredEvidence": [
+        "Public aggregate findings on restrictions and follow-up"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "COI-01",
+      "source": "COI",
+      "scope": "national",
+      "fact": "Commission examines handling of historical school abuse allegations from 1927 to 2013, selecting sample cases for legal investigation.",
+      "predicates": [
+        "ssa:requiresIndependentAuditOf",
+        "ssa:requiresAccessibleExplanationOf"
+      ],
+      "question": "What public findings and remedies emerge for the relevant institutions?",
+      "competingExplanations": [
+        "Institution not selected for formal sample",
+        "Findings remain pending"
+      ],
+      "requiredEvidence": [
+        "Published terms of reference and subsequent reports"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "MEATH-01",
+      "source": "MEATH",
+      "scope": "diocese",
+      "fact": "Diocesan index lists historical and later safeguarding reviews and annual reports.",
+      "predicates": [
+        "ssa:requiresReassessmentOf",
+        "ssa:independentlyVerifiesRemediation"
+      ],
+      "question": "Which final authorised versions and independent follow-up are available?",
+      "competingExplanations": [
+        "Different report versions and geographic coverage"
+      ],
+      "requiredEvidence": [
+        "Final public versions",
+        "Review dates and scope",
+        "Independent outcomes"
+      ],
+      "mappingStatus": "candidate"
+    }
+  ],
+  "sdgTargets": [
+    "16.2",
+    "16.3",
+    "16.6",
+    "16.7",
+    "16.10"
+  ],
+  "futureChecks": [
+    {
+      "id": "S-FC-01",
+      "acceptance": "Verify official government Volume 5 against the hosted copy, visually check exact printed pages and table definitions.",
+      "status": "not_run"
+    },
+    {
+      "id": "S-FC-02",
+      "acceptance": "Resolve historical school names, operating dates, patronage and religious-order versus diocesan responsibilities; do not infer personal culpability.",
+      "status": "not_run"
+    },
+    {
+      "id": "S-FC-03",
+      "acceptance": "Identify final authorised public Meath review versions and reconcile date discrepancy between index and search-discovered draft; exclude confidential draft contents.",
+      "status": "not_run"
+    },
+    {
+      "id": "S-FC-04",
+      "acceptance": "Retrieve Franciscan Brothers safeguarding review and subsequent independent follow-up; distinguish congregation-level findings from Clara-specific findings.",
+      "status": "not_run"
+    },
+    {
+      "id": "S-FC-05",
+      "acceptance": "Review publicly available safeguarding audits for other listed religious orders; trace aggregate reporting chronology and relevant historic obligations.",
+      "status": "not_run"
+    },
+    {
+      "id": "S-FC-06",
+      "acceptance": "Track public Commission findings and scope, without identifying confidential participants or treating selection as proof.",
+      "status": "not_run"
+    },
+    {
+      "id": "S-FC-07",
+      "acceptance": "Assess public aggregate evidence of survivor access to support, redress, actual restoration and residual barriers; avoid direct unsolicited survivor contact.",
+      "status": "not_run"
+    },
+    {
+      "id": "S-FC-08",
+      "acceptance": "Reconcile source datasets without summing survivor engagement, allegations, convictions or alleged-person counts; no prevalence estimate from complaint records.",
+      "status": "not_run"
+    },
+    {
+      "id": "S-FC-09",
+      "acceptance": "Verify SDG 16.2 and relevant indicator definitions; historical school counts are not indicator 16.2.3 prevalence estimates.",
+      "status": "not_run"
+    },
+    {
+      "id": "S-FC-10",
+      "acceptance": "Test candidate relationships for evidence sufficiency, positive counterexamples, privacy, fair procedures, correction and nonrecurrence.",
+      "status": "not_run"
+    },
+    {
+      "id": "S-FC-11",
+      "acceptance": "Verify publicly documented parish and diocesan jurisdictions across Offaly; keep school and parish inquiries separate.",
+      "status": "not_run"
+    },
+    {
+      "id": "S-FC-12",
+      "acceptance": "Review public source rights, accessible formats and downstream consumption before promotion.",
+      "status": "not_run"
+    }
+  ],
+  "contributorProtocol": {
+    "scope": "Public institutional records only; no personal dossiers",
+    "submission": "Fork repository and submit a pull request referencing check ID, public source URL, exact locator, date, scope, evidence status, counterevidence, proposed relationship and limitations. Do not include confidential material or survivor-identifying details in commits, issues or PRs.",
+    "safeguards": [
+      "No unsolicited survivor interviews or identification",
+      "No naming unadjudicated individuals",
+      "No inferred guilt by affiliation",
+      "No publishing private chat material",
+      "No joining small-cell survivor records",
+      "Refer current child-safety concerns to competent statutory authorities, not GitHub"
+    ],
+    "correction": "Preserve source provenance and document corrections; do not erase accountability evidence; sensitive accidental disclosure must be handled through appropriate privacy response."
+  },
+  "decisionBoundary": {
+    "noAutomaticLegalDetermination": true,
+    "noAutomaticVictimOrOffenderDetermination": true,
+    "noExternalEnforcementAuthority": true,
+    "noIndividualExposureOrHealthInference": true
+  },
+  "verificationNote": "Source text inspected; PDF visual screenshot failed. National/diocesan and school scopes separate. Date discrepancy for Meath review unresolved. No private chat details incorporated."
+}

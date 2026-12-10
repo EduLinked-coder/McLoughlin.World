@@ -18,8 +18,12 @@ Run `python scripts/validate_candidate_relationships.py` for structural and refe
 
 ### Comparative public administration case
 
-[Robodebt comparative case](robodebt-comparative-case.json) connects Australian primary-source observations to candidate SSA relationships, UNESCO AI ethics and UN SDG targets. It records ten required future checks with explicit acceptance criteria. The register now contains 71 candidate predicates and 14 SDG targets. These are analytical mappings, not international endorsement, binding law, runtime authority or measured outcome attainment.
+[Robodebt comparative case](robodebt-comparative-case.json) connects Australian primary-source observations to candidate SSA relationships, UNESCO AI ethics and UN SDG targets. It records ten required future checks with explicit acceptance criteria. The register now contains 71 candidate predicates and 15 SDG targets. These are analytical mappings, not international endorsement, binding law, runtime authority or measured outcome attainment.
 
 ### Comparative water and environmental cases
 
 [Water comparative cases](water-comparative-cases.json) maps Clara/Ferbane, Aghancon/Standish, Hinkley and Flint to the existing candidate registry and SDG targets, retaining source distinctions, competing hypotheses, positive evidence, and unresolved leads. Four comparative links include Robodebt. Ten future checks retain explicit acceptance criteria. No individual exposure, cross-case causal equivalence, deliberate concealment or external enforcement authority is inferred. PDF visual verification and full source review remain outstanding.
+
+### Institutional safeguarding: Offaly
+
+[Offaly safeguarding case and contributor checks](offaly-safeguarding-case.json) records five institutional aggregate rows, four scoped observations, and twelve open checks. It adds SDG 16.2 to the candidate register. Contributors may fork and propose public-source evidence against check IDs using the embedded protocol. Do not submit private testimony, identifying details, confidential files or unsupported allegations. This is not an adjudication or reporting channel for abuse. Source text inspection is not full visual or semantic validation.
