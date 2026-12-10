@@ -23,3 +23,24 @@ assert examples["status"] == "synthetic_only"
 assert len({x["id"] for x in examples["cases"]}) == len(examples["cases"])
 assert all(x["scenario"] and x["expected"] for x in examples["cases"])
 print(f"Validated {len(seen)} candidate relationships; semantic review remains required.")
+
+# Candidate case-study investigation bindings: source and concept membership only.
+cases = json.loads((base / "case-study-investigation-bindings.json").read_text(encoding="utf-8"))
+assert cases["baseline"] == "0.1.0" and cases["status"] == "candidate"
+allowed_files = {"offaly-archival-mappings.json", "offaly-chernobyl-1986.json", "ireland-thyroid-cancer-1994-2019.json"}
+case_sources = {name: json.loads((base / name).read_text(encoding="utf-8")) for name in allowed_files}
+def check_source(row):
+    assert row["caseFile"] in allowed_files
+    source = case_sources[row["caseFile"]]
+    references = {x["reference"] for x in source.get("records", [])} | {x["ref"] for x in source.get("sources", [])}
+    assert row["reference"] in references
+    assert row["causalAttribution"] == "not_established"
+    assert row["question"] and row["competingExplanations"] and row["requiredEvidence"]
+for row in cases["bindings"]:
+    check_source(row)
+    assert row["concept"] in uris and row["relation"] == "investigation_lens" and row["status"] == "candidate"
+for row in cases["caseQuestions"]:
+    check_source(row)
+    assert row["status"] == "unanswered"
+assert len({(r["caseFile"], r["reference"], r["concept"]) for r in cases["bindings"]}) == len(cases["bindings"])
+print(f"Validated {len(cases['bindings'])} candidate investigation bindings; no causal findings asserted.")
