@@ -141,3 +141,24 @@ assert len({c["id"] for c in red["futureChecks"]}) == len(red["futureChecks"])
 assert all(c["acceptance"] and c["status"] in {"not_run","pass","fail","unknown"} for c in red["futureChecks"])
 assert red["decisionBoundary"]["noInferredConcealment"] is True
 print("Validated Redcliffe candidate identity and safeguarding references.")
+
+# Australian grant access: affiliation is descriptive, not a decision rule.
+grant = json.loads((base / "australian-grant-access-case.json").read_text(encoding="utf-8"))
+assert grant["baseline"] == harm["baseline"] and grant["status"] == "candidate"
+g_sources = {s["id"] for s in grant["sources"]}
+g_orgs = {o["id"] for o in grant["organisations"]}
+g_opps = {o["id"] for o in grant["opportunities"]}
+assert len(g_sources) == len(grant["sources"]) and len(g_orgs) == len(grant["organisations"]) and len(g_opps) == len(grant["opportunities"])
+for o in grant["organisations"]:
+    assert o["classification"] in grant["classificationPolicy"]["categories"] and set(o["evidence"]) <= g_sources
+    assert o["qualification"] and (o["evidence"] or o["classification"] == "unknown")
+assert all(o["source"] in g_sources for o in grant["opportunities"])
+assert len({a["id"] for a in grant["awards"]}) == len(grant["awards"])
+for a in grant["awards"]:
+    assert a["organisation"] in g_orgs and a["opportunity"] in g_opps and a["source"] in g_sources and a["approvedAUD"] >= 0
+assert all(set(o["predicates"]) <= ids and o["requiredEvidence"] for o in grant["observations"])
+assert set(grant["sdgTargets"]) <= set(targets)
+assert len({c["id"] for c in grant["futureChecks"]}) == len(grant["futureChecks"])
+assert all(c["acceptance"] and c["status"] in {"not_run","pass","fail","unknown"} for c in grant["futureChecks"])
+assert grant["decisionBoundary"]["noAffiliationBasedExclusion"] is True
+print("Validated Australian grant access candidate references.")

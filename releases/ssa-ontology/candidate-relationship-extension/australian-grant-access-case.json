@@ -1,0 +1,428 @@
+{
+  "id": "AU-GRANT-ACCESS-AFFILIATION",
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "coverage": "Purposive initial sample, not a national census or representative estimate",
+  "sources": [
+    {
+      "id": "NSW-AWARDS",
+      "url": "https://www.nsw.gov.au/grants-and-funding/mental-health-ad-hoc-grants/recipients",
+      "kind": "official_award_register",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "NSW-PROGRAM",
+      "url": "https://www.nsw.gov.au/grants-and-funding/mental-health-ad-hoc-grants",
+      "kind": "official_program",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "UNITING-ACNC",
+      "url": "https://www.acnc.gov.au/charity/charities/b90a9164-38af-e811-a960-000d3ad24282/profile",
+      "kind": "official_charity_register",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "UNITING-NRSCH",
+      "url": "https://nrsch.my.salesforce-sites.com/providersearch/ProviderDetail?id=0019000001FfP3CAAV",
+      "kind": "official_provider_register",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "STRIDE-ACNC",
+      "url": "https://www.acnc.gov.au/charity/charities/4c910c5d-39af-e811-a963-000d3ad244fd",
+      "kind": "official_charity_register",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "STRIDE-SECONDARY",
+      "url": "https://www.changepath.com.au/stride-mental-health-limited",
+      "kind": "secondary_estimated_affiliation",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "UNSW",
+      "url": "https://www.unsw.edu.au/assurance-integrity/legal-compliance/resources/legislation-and-rules",
+      "kind": "institutional_governance",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "ACNC",
+      "url": "https://www.acnc.gov.au/for-charities/start-charity/you-start-charity/charity-subtypes",
+      "kind": "official_classification_guidance",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "ANAO",
+      "url": "https://www.anao.gov.au/work/information/australian-government-grants-reporting",
+      "kind": "official_audit",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "CGH",
+      "url": "https://www.communitygrants.gov.au/information/information-applicants/selection-processes",
+      "kind": "official_selection_definitions",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "HA",
+      "url": "https://www.homeaffairs.gov.au/about-us/our-portfolios/multicultural-grants/current-grants/grant-opportunities/african-australian-community-program",
+      "kind": "official_program",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "VILLAGE",
+      "url": "https://www.acnc.gov.au/charity/charities/8a2ea3d8-d5fe-ef11-bae3-6045bde677ba/profile",
+      "kind": "official_charity_register",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "ILC",
+      "url": "https://www.health.gov.au/our-work/information-linkages-and-capacity-building/disability-peer-support-and-connections-program-and-reform-of-the-information-linkages-and-capacity-building-program",
+      "kind": "official_program",
+      "observed": "2026-12-10"
+    }
+  ],
+  "classificationPolicy": {
+    "unit": "legal organisation at award date, not individual beliefs",
+    "categories": [
+      "religiously_affiliated",
+      "non_religious",
+      "non_religious_candidate",
+      "unknown"
+    ],
+    "evidence": "Official purpose and governance or explicit institutional affiliation; no inference from name, absence of advancing religion subtype, ethnicity or beneficiary population.",
+    "use": "Descriptive accountability research only; not a basis for excluding organisations or people from funding, services or rights.",
+    "separate": [
+      "religious purpose",
+      "religious governance",
+      "historical affiliation",
+      "funded activity purpose",
+      "selection process",
+      "opportunity status",
+      "award approval",
+      "payment",
+      "beneficiary outcomes"
+    ]
+  },
+  "organisations": [
+    {
+      "id": "UNITING",
+      "label": "Uniting (NSW.ACT)",
+      "abn": "78722539923",
+      "classification": "religiously_affiliated",
+      "evidence": [
+        "UNITING-ACNC",
+        "UNITING-NRSCH"
+      ],
+      "qualification": "Church entity and service provider; historical award identity to verify."
+    },
+    {
+      "id": "STRIDE",
+      "label": "Stride Mental Health Limited",
+      "abn": "58000020146",
+      "classification": "non_religious_candidate",
+      "evidence": [
+        "STRIDE-ACNC",
+        "STRIDE-SECONDARY"
+      ],
+      "qualification": "Secondary source estimates non-religious; governing documents needed."
+    },
+    {
+      "id": "UNSW",
+      "label": "University of New South Wales",
+      "classification": "non_religious",
+      "evidence": [
+        "UNSW"
+      ],
+      "qualification": "Statutory public university; classification concerns governance, not individual beliefs."
+    },
+    {
+      "id": "TWENTY10",
+      "label": "Twenty10",
+      "classification": "unknown",
+      "evidence": [],
+      "qualification": "Affiliation not verified."
+    },
+    {
+      "id": "VILLAGE",
+      "label": "Village Support Ltd",
+      "abn": "30682255643",
+      "classification": "unknown",
+      "evidence": [
+        "VILLAGE"
+      ],
+      "qualification": "Charity registration alone insufficient to classify affiliation."
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "NSW-MH",
+      "source": "NSW-PROGRAM",
+      "selection": "invited_program_with_mixed_award_processes",
+      "status": "not_open_for_application",
+      "qualification": "Do not infer all awards used identical selection methods."
+    },
+    {
+      "id": "GO7764",
+      "source": "HA",
+      "selection": "closed_non_competitive",
+      "status": "finalised_2025-10",
+      "qualification": "African Australian Communities Stream 1 Round 1."
+    },
+    {
+      "id": "GO80109",
+      "source": "HA",
+      "selection": "closed_non_competitive",
+      "status": "finalised_2026-05",
+      "reportedAwardCount": 16,
+      "reportedTotalAUD": 5400000,
+      "qualification": "Recipient-level records outstanding."
+    },
+    {
+      "id": "GO8592",
+      "source": "HA",
+      "selection": "closed_non_competitive",
+      "status": "opened_to_invitees_2026-09-30",
+      "qualification": "Closing and award status not independently verified."
+    },
+    {
+      "id": "ILC-IFCB-2025",
+      "source": "ILC",
+      "selection": "closed_non_competitive",
+      "invitedCount": 39,
+      "status": "grants_commenced_2025-12-10",
+      "qualification": "Invited incumbent organisations; award roster outstanding."
+    },
+    {
+      "id": "ILC-IAR-2025",
+      "source": "ILC",
+      "selection": "closed_non_competitive",
+      "invitedCount": 27,
+      "status": "grants_commenced_2025-12-10",
+      "qualification": "Do not sum invitation counts as unique entities."
+    }
+  ],
+  "awards": [
+    {
+      "id": "U26",
+      "organisation": "UNITING",
+      "period": "2026-07",
+      "approvedAUD": 2095102,
+      "project": "LikeMind",
+      "opportunity": "NSW-MH",
+      "source": "NSW-AWARDS",
+      "selection": "individual_selection_method_unverified",
+      "paymentStatus": "unknown"
+    },
+    {
+      "id": "U25",
+      "organisation": "UNITING",
+      "period": "2025-07",
+      "approvedAUD": 2024254,
+      "project": "LikeMind",
+      "opportunity": "NSW-MH",
+      "source": "NSW-AWARDS",
+      "selection": "individual_selection_method_unverified",
+      "paymentStatus": "unknown"
+    },
+    {
+      "id": "U24",
+      "organisation": "UNITING",
+      "period": "2024-07",
+      "approvedAUD": 1951088,
+      "project": "LikeMind",
+      "opportunity": "NSW-MH",
+      "source": "NSW-AWARDS",
+      "selection": "individual_selection_method_unverified",
+      "paymentStatus": "unknown"
+    },
+    {
+      "id": "S26",
+      "organisation": "STRIDE",
+      "period": "2026-07",
+      "approvedAUD": 2095104,
+      "project": "LikeMind",
+      "opportunity": "NSW-MH",
+      "source": "NSW-AWARDS",
+      "selection": "individual_selection_method_unverified",
+      "paymentStatus": "unknown"
+    },
+    {
+      "id": "S25",
+      "organisation": "STRIDE",
+      "period": "2025-07",
+      "approvedAUD": 2024254,
+      "project": "LikeMind",
+      "opportunity": "NSW-MH",
+      "source": "NSW-AWARDS",
+      "selection": "individual_selection_method_unverified",
+      "paymentStatus": "unknown"
+    },
+    {
+      "id": "S24",
+      "organisation": "STRIDE",
+      "period": "2024-07",
+      "approvedAUD": 1951088,
+      "project": "LikeMind",
+      "opportunity": "NSW-MH",
+      "source": "NSW-AWARDS",
+      "selection": "individual_selection_method_unverified",
+      "paymentStatus": "unknown"
+    },
+    {
+      "id": "N25",
+      "organisation": "UNSW",
+      "period": "2025-07",
+      "approvedAUD": 496897,
+      "project": "Autistic mental health strategy",
+      "opportunity": "NSW-MH",
+      "source": "NSW-AWARDS",
+      "selection": "closed_non_competitive",
+      "paymentStatus": "unknown"
+    },
+    {
+      "id": "T25",
+      "organisation": "TWENTY10",
+      "period": "2025-06",
+      "approvedAUD": 200000,
+      "project": "Safe and Supported",
+      "opportunity": "NSW-MH",
+      "source": "NSW-AWARDS",
+      "selection": "closed_non_competitive",
+      "paymentStatus": "unknown"
+    },
+    {
+      "id": "V25",
+      "organisation": "VILLAGE",
+      "period": "2025-10",
+      "approvedAUD": 4000000,
+      "project": "African Village expansion",
+      "opportunity": "GO7764",
+      "source": "HA",
+      "selection": "closed_non_competitive",
+      "paymentStatus": "unknown"
+    }
+  ],
+  "auditContext": {
+    "source": "ANAO",
+    "period": "2017-12-31 to 2021-06-30",
+    "awardCount": 108206,
+    "totalAUD": 60200000000,
+    "closedNoncompetitiveValueShare": 0.42,
+    "linkedAwardSelectionMismatchShare": 0.2,
+    "qualification": "Historical national audit figures; no affiliation breakdown."
+  },
+  "observations": [
+    {
+      "id": "GR-01",
+      "predicates": [
+        "ssa:requiresReassessmentOf",
+        "ssa:differsMateriallyFrom"
+      ],
+      "fact": "ANAO documented selection-method discrepancies between opportunities and linked awards.",
+      "question": "Does current award metadata accurately describe actual selection?",
+      "requiredEvidence": [
+        "GrantConnect opportunity and award identifiers",
+        "Selection method at both levels",
+        "Corrections and audit evidence"
+      ]
+    },
+    {
+      "id": "GR-02",
+      "predicates": [
+        "ssa:providesCounterexampleTo",
+        "ssa:requiresContextualAdaptationFor"
+      ],
+      "fact": "Three annual LikeMind approved awards total AUD 6070444 for Uniting and AUD 6070446 for Stride; Stride affiliation provisional.",
+      "question": "Are service scope, incumbent status and selection procedures comparable?",
+      "requiredEvidence": [
+        "Contract scope",
+        "Historical legal entity matches",
+        "Selection decisions",
+        "Eligible provider denominator"
+      ]
+    },
+    {
+      "id": "GR-03",
+      "predicates": [
+        "ssa:underrepresentedIn",
+        "ssa:requiresIndependentAuditOf"
+      ],
+      "fact": "ILC reform invited incumbent providers for two closed opportunities, with 39 and 27 invitation counts.",
+      "question": "What are the affiliation, eligibility and capacity distributions among invitees and non-invitees?",
+      "requiredEvidence": [
+        "Public invitation and award rosters",
+        "Eligibility criteria",
+        "Comparable eligible provider population",
+        "Service needs"
+      ]
+    }
+  ],
+  "sdgTargets": [
+    "10.3",
+    "16.6",
+    "16.7",
+    "16.10",
+    "16.b",
+    "17.18"
+  ],
+  "futureChecks": [
+    {
+      "id": "G-FC-01",
+      "acceptance": "Acquire complete GrantConnect historical awards and opportunities, selection methods, identifiers, dates and variations; document coverage.",
+      "status": "not_run"
+    },
+    {
+      "id": "G-FC-02",
+      "acceptance": "Retrieve ILC invitee and award rosters and GO80109 recipient roster; distinguish missing invitation data from no invitation.",
+      "status": "not_run"
+    },
+    {
+      "id": "G-FC-03",
+      "acceptance": "Resolve legal entity ABNs and historical names; verify governing documents and affiliation as of award date, including secular and unknown entities.",
+      "status": "not_run"
+    },
+    {
+      "id": "G-FC-04",
+      "acceptance": "Separate faith-based service delivery from worship funding; verify project purpose and beneficiary eligibility.",
+      "status": "not_run"
+    },
+    {
+      "id": "G-FC-05",
+      "acceptance": "Measure invitation, application and award rates using appropriate eligible-population denominators and unknown classification bounds.",
+      "status": "not_run"
+    },
+    {
+      "id": "G-FC-06",
+      "acceptance": "Compare like-for-like sector, geography, service need, provider capacity, incumbent status and grant duration; do not infer causality from association.",
+      "status": "not_run"
+    },
+    {
+      "id": "G-FC-07",
+      "acceptance": "Reconcile approval, contract, variation, payment and actual outcomes; avoid duplicate awards.",
+      "status": "not_run"
+    },
+    {
+      "id": "G-FC-08",
+      "acceptance": "Extend state, territory and local government coverage; independently reproduce sample and publish selection criteria.",
+      "status": "not_run"
+    },
+    {
+      "id": "G-FC-09",
+      "acceptance": "Test positive counterexamples and missing-data scenarios; no religious discrimination or guilt by association.",
+      "status": "not_run"
+    },
+    {
+      "id": "G-FC-10",
+      "acceptance": "Verify public source licences, accessibility, SDG indicator relevance and downstream consumption.",
+      "status": "not_run"
+    }
+  ],
+  "decisionBoundary": {
+    "noIndividualReligionInference": true,
+    "noAutomaticDiscriminationFinding": true,
+    "noAffiliationBasedExclusion": true,
+    "noExternalEnforcementAuthority": true
+  }
+}

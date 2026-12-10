@@ -31,3 +31,7 @@ Run `python scripts/validate_candidate_relationships.py` for structural and refe
 ### Institutional identity continuity: Redcliffe
 
 [Redcliffe comparative case](redcliffe-institutional-identity-case.json) records the documented 1995 amalgamation, historical redress directory entries, secondary reporting of adjudicated historical abuse, counterevidence and twelve contributor checks. It connects Offaly safeguarding through comparative investigation only. The Great Australian Rebrand lens is retained as an unresolved research question, not an established motive. No private evidence or legal succession inference is included.
+
+### Australian public funding access
+
+[Grant access and affiliation case](australian-grant-access-case.json) records a bounded sample of six opportunities/programs, nine award records, five organisational classifications and ten future checks. Affiliation is a descriptive governance characteristic, not evidence of wrongdoing or grounds for exclusion. Unknowns, mixed selection processes, approval/payment distinctions and comparable counterexamples are retained. No national religious funding share is inferred.
