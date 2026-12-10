@@ -1,5 +1,7 @@
 """Pure advisory assessment; no network, actuator or enforcement."""
 def assess(record):
+    if not isinstance(record, dict):
+        return "review_incomplete_evidence"
     required = ("ongoing", "serious", "safeScopedRestriction", "applicableAuthority", "essentialServicesPreserved", "independentRemediation", "restorationAuthority")
     if any(type(record.get(k)) is not bool for k in required):
         return "review_incomplete_evidence"
@@ -21,6 +23,8 @@ def assess(record):
 
 def assess_realised_access(record):
     """Advisory only: never equate referral or approval with effective protection."""
+    if not isinstance(record, dict):
+        return "retain_unresolved_verify_access"
     keys = ("deliveryVerified", "timely", "accessible", "outcomeVerified")
     if any(k not in record or (record[k] is not None and type(record[k]) is not bool) for k in keys):
         return "retain_unresolved_verify_access"
@@ -35,6 +39,8 @@ def assess_realised_access(record):
 
 def assess_procedural_access(record):
     """Pure advisory stage assessment; no diagnosis, eligibility or enforcement."""
+    if not isinstance(record, dict):
+        return "retain_unresolved_verify_stage"
     keys = ("informationAccessible", "understandingSupported", "completionFeasible", "supportEffective", "timely")
     required = record.get("requiredStages")
     stages = record.get("stages")
@@ -63,7 +69,31 @@ def assess_procedural_access(record):
 
 def assess_pathway_outcome(record):
     """A verified service outcome cannot silently close an inaccessible procedure."""
+    if not isinstance(record, dict):
+        return "retain_unresolved_verify_stage"
     stage_result = assess_procedural_access(record.get("procedure", {}))
     if stage_result != "record_verified_scoped_procedural_access":
         return stage_result
     return assess_realised_access(record.get("outcome", {}))
+
+
+def assess_composed_access(record):
+    """Compose existing advisory results without inferring predicate truth.
+
+    Inputs must refer to the same scoped pathway and evidence revision.
+    Scope matching and factual verification are supplied, not performed here.
+    A protective concern remains visible even if access was achieved.
+    """
+    if not isinstance(record, dict) or record.get("scopeMatched") is not True:
+        return {"status": "retain_unresolved_verify_scope", "pathway": None,
+                "protection": None, "predicateAssertions": [], "externalActionAuthority": False}
+    pathway = assess_pathway_outcome(record.get("access"))
+    protection = assess(record.get("protection"))
+    status = "retain_unresolved"
+    if pathway == "record_verified_scoped_outcome":
+        if protection == "recommend_controlled_restoration_review":
+            status = "recommend_scoped_closure_review"
+        else:
+            status = "retain_protective_review"
+    return {"status": status, "pathway": pathway, "protection": protection,
+            "predicateAssertions": [], "externalActionAuthority": False}
