@@ -229,6 +229,85 @@
       "id": "HER-FC-06",
       "acceptance": "Submit only permitted material findings using existing contribution route; independently verify destination and human outcome.",
       "status": "not_run"
+    },
+    {
+      "id": "HER-FC-07",
+      "acceptance": "Verify accessible non-GitHub review and correction journey with authorised participants; record actual correction and attribution outcomes without private disclosure.",
+      "status": "not_run"
+    },
+    {
+      "id": "HER-FC-08",
+      "acceptance": "Resolve remaining research identities and verify Q139667177 against source authority before equivalence or authorship mapping.",
+      "status": "not_run"
+    },
+    {
+      "id": "HER-FC-09",
+      "acceptance": "Test existing procedural and protective evaluators against heritage and narrative-authority fixtures; record consumer receipt and outcome separately.",
+      "status": "not_run"
     }
-  ]
+  ],
+  "researchBindings": {
+    "observed": "2026-12-10",
+    "status": "source_readback_verified_candidate_integration",
+    "sources": [
+      {
+        "repositoryId": "1484153044",
+        "url": "https://github.com/EduLinked-Pty-Ltd/Rollos-World-Integrated-Heritage-Archive/blob/main/README.md",
+        "blobSha": "936ab2b21dfe3ea65fbd403c3ebb42353cb69f41",
+        "role": "applied_family_led_heritage_case",
+        "authority": "Ateisha Rollason, Teish the Bird Publications; EduLinked technical host only",
+        "evidence": "README documents accessible non-GitHub corrections, attribution, rights separation and ten named archival registers; actual participation and impact unverified",
+        "nativeRefs": [
+          "RW-REG-01",
+          "RW-REG-06",
+          "RW-REG-08",
+          "RW-REG-09"
+        ],
+        "externalIdentityCandidate": "Q139667177",
+        "identityVerified": false
+      },
+      {
+        "repositoryId": "1182886266",
+        "url": "https://github.com/EduLinked-Systems/metadata-sovereignty-ai-research/blob/main/02_background_research/case-studies.md",
+        "blobSha": "2738166f3515775fdc7b0f49d4fa7d70d1111c10",
+        "role": "upstream_research_case",
+        "evidence": "Source explicitly connects Rollo's World to metadata sovereignty through Margins and Voices; no conformance or impact assertion"
+      },
+      {
+        "repositoryId": "1182886266",
+        "url": "https://github.com/EduLinked-Systems/metadata-sovereignty-ai-research/blob/main/docs/MACHINE_OPERABLE_RESEARCH_SYSTEM.md",
+        "blobSha": "b46c20cb8598b9a55ae1c194565850140d06402b",
+        "role": "source_owned_governance_contract",
+        "evidence": "Existing research schema and validator govern authorship, provenance, consent, accessibility, AI permission and publication; declarations are not realised outcomes"
+      }
+    ],
+    "rules": [
+      "Reuse upstream record identities; no copied archive content, ownership transfer, private dependency or automatic synchronisation.",
+      "Assess discoverability, comprehension, correction, contribution, attribution and representation authority independently of technical literacy.",
+      "Public hosting is not reuse permission; preserve creator rights, family authority, consent and item-level disclosure controls.",
+      "Source readback establishes documented cross-repository linkage, not downstream adoption or realised human benefit."
+    ],
+    "unresolved": [
+      {
+        "label": "Cultural Heritage in Transition",
+        "status": "exact_public_source_not_resolved",
+        "publicBinding": false
+      },
+      {
+        "label": "Connected Heritage",
+        "status": "exact_public_source_not_resolved",
+        "publicBinding": false
+      },
+      {
+        "label": "Semantic Survivance and Coded Authorship",
+        "status": "exact_public_source_not_resolved",
+        "publicBinding": false
+      },
+      {
+        "label": "MR3 #1428",
+        "status": "exact_public_source_not_resolved",
+        "publicBinding": false
+      }
+    ]
+  }
 }
