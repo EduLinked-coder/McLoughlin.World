@@ -27,3 +27,7 @@ Run `python scripts/validate_candidate_relationships.py` for structural and refe
 ### Institutional safeguarding: Offaly
 
 [Offaly safeguarding case and contributor checks](offaly-safeguarding-case.json) records five institutional aggregate rows, four scoped observations, and twelve open checks. It adds SDG 16.2 to the candidate register. Contributors may fork and propose public-source evidence against check IDs using the embedded protocol. Do not submit private testimony, identifying details, confidential files or unsupported allegations. This is not an adjudication or reporting channel for abuse. Source text inspection is not full visual or semantic validation.
+
+### Institutional identity continuity: Redcliffe
+
+[Redcliffe comparative case](redcliffe-institutional-identity-case.json) records the documented 1995 amalgamation, historical redress directory entries, secondary reporting of adjudicated historical abuse, counterevidence and twelve contributor checks. It connects Offaly safeguarding through comparative investigation only. The Great Australian Rebrand lens is retained as an unresolved research question, not an established motive. No private evidence or legal succession inference is included.

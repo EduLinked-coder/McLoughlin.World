@@ -123,3 +123,21 @@ assert all(c["acceptance"] and c["status"] in {"not_run", "pass", "fail", "unkno
 assert safe["decisionBoundary"]["noAutomaticVictimOrOffenderDetermination"] is True
 assert safe["contributorProtocol"]["safeguards"]
 print("Validated Offaly safeguarding candidate references and contributor checks.")
+
+# Redcliffe institutional identity and safeguarding: no inferred concealment or liability.
+red = json.loads((base / "redcliffe-institutional-identity-case.json").read_text(encoding="utf-8"))
+assert red["status"] == "candidate" and red["baseline"] == harm["baseline"]
+red_sources = {s["id"] for s in red["sources"]}
+assert len(red_sources) == len(red["sources"])
+assert set(red["sdgTargets"]) <= set(targets)
+for row in red["identityEvents"]:
+    assert set(row["sourceIds"]) <= red_sources and row["qualification"]
+for row in red["observations"]:
+    assert set(row["sourceIds"]) <= red_sources and set(row["predicates"]) <= ids
+    assert row["status"] == "candidate" and row["alternatives"] and row["requiredEvidence"]
+assert all(r["concept"] in uris and r["relation"] == "investigation_lens" for r in red["conceptLinks"])
+assert all((base / r["caseFile"]).is_file() and r["predicate"] in ids for r in red["comparisons"])
+assert len({c["id"] for c in red["futureChecks"]}) == len(red["futureChecks"])
+assert all(c["acceptance"] and c["status"] in {"not_run","pass","fail","unknown"} for c in red["futureChecks"])
+assert red["decisionBoundary"]["noInferredConcealment"] is True
+print("Validated Redcliffe candidate identity and safeguarding references.")
