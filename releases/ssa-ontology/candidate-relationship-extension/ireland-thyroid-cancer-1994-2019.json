@@ -1,0 +1,108 @@
+{
+  "status": "candidate",
+  "baseline": "0.1.0",
+  "sourceLevel": "peer-reviewed original research; published abstract and publisher excerpts inspected, full text not inspected",
+  "sources": [
+    {
+      "ref": "PMID:39379266",
+      "title": "Thyroid cancer epidemiology in Ireland from 1994 to 2019 – Rising diagnoses without mortality benefit",
+      "authors": [
+        "Gerard P Sexton",
+        "Thomas J Crotty",
+        "Susannah M Staunton",
+        "Marie Louise Healy",
+        "James Paul O'Neill",
+        "Conrad Timon",
+        "John B Kinsella",
+        "Paul Lennon",
+        "Conall WR Fitzgerald"
+      ],
+      "journal": "The Surgeon",
+      "onlineDate": "2024-10-07",
+      "issueDate": "2025-08",
+      "volume": 23,
+      "issue": 4,
+      "pages": "204–210",
+      "doi": "10.1016/j.surge.2024.08.017",
+      "url": "https://doi.org/10.1016/j.surge.2024.08.017",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/39379266/",
+      "publisher": "https://www.sciencedirect.com/science/article/abs/pii/S1479666X24001227",
+      "openAlex": "https://openalex.org/W4403192710",
+      "verified": "2026-12-10",
+      "locator": "Abstract, Methods and Results; publisher study design and introduction excerpts"
+    }
+  ],
+  "study": {
+    "design": "retrospective cohort",
+    "geography": "Ireland, national",
+    "dataOwner": "National Cancer Registry of Ireland",
+    "period": [
+      1994,
+      2019
+    ],
+    "patients": 4158,
+    "female": 3040,
+    "meanAgeYears": 50.4,
+    "papillary": 2905,
+    "follicular": 549,
+    "anaplastic": 174
+  },
+  "dataset": {
+    "unit": "cases per 100000 person-years",
+    "columns": [
+      "year",
+      "allThyroidCancer",
+      "T1Papillary"
+    ],
+    "rows": [
+      [
+        1994,
+        1.8,
+        0.169
+      ],
+      [
+        2019,
+        6.2,
+        2.1
+      ]
+    ],
+    "visualisation": {
+      "type": "grouped bar",
+      "baseline": 0,
+      "endpointOnly": true
+    }
+  },
+  "findings": {
+    "fiveYearDiseaseSpecificSurvivalPercent": {
+      "all": 85,
+      "papillary": 97,
+      "anaplastic": 5
+    },
+    "stageIIIandIVIncidence": "no statistically significant change reported",
+    "survivalTrend": "no statistically significant change reported",
+    "diagnosticAscertainment": "Publisher introduction discusses increased imaging and scrutiny of asymptomatic nodules as explanations for international trends; not a quantified causal attribution for Offaly."
+  },
+  "relationships": [
+    {
+      "target": "offaly-chernobyl-1986.json",
+      "predicate": "research_context",
+      "status": "proposed_noncausal",
+      "qualification": "National cancer incidence and reported local milk contamination are distinct observations in different periods and populations; neither establishes an exposure-outcome link."
+    }
+  ],
+  "researchQuestions": [
+    {
+      "question": "Can historical fallout exposure be associated with later thyroid cancer incidence in Offaly after accounting for ascertainment and confounding?",
+      "requiredEvidence": [
+        "county or finer geography incidence with denominators",
+        "pre-1986 baseline and comparison populations",
+        "age at exposure, residence history and individual or reconstructed thyroid dose",
+        "diagnostic intensity and changes in staging",
+        "appropriate statistical design and uncertainty"
+      ],
+      "status": "unanswered"
+    }
+  ],
+  "mappingStatus": "no institutional harm concept asserted from incidence data alone",
+  "releaseGate": "Full-text methodological appraisal and separate local exposure evidence required before any causal claim. No invented annual observations, county rates, or individual health findings."
+}
