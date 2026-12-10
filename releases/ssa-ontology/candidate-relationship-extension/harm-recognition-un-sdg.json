@@ -3092,6 +3092,186 @@
           "relation": "potential_relevance_when_context_matches"
         }
       ]
+    },
+    {
+      "id": "ssa:consumesKnowledgeFrom",
+      "group": "crossDomainContinuity",
+      "domain": "KnowledgeConsumer",
+      "range": "KnowledgeResource",
+      "definition": "Documented direct or indirect consumption of a specific resource.",
+      "requiredEvidence": "Source identity, version and consumption evidence; similarity is insufficient.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:derivesFindingFrom",
+      "group": "crossDomainContinuity",
+      "domain": "Finding",
+      "range": "KnowledgeResource",
+      "definition": "A finding has a traceable knowledge derivation.",
+      "requiredEvidence": "Source and derivation evidence, including intermediaries where known.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresReciprocalContributionTo",
+      "group": "crossDomainContinuity",
+      "domain": "AdoptedContract",
+      "range": "KnowledgeRepository",
+      "definition": "An explicitly adopted contract requires eligible material findings to be returned.",
+      "requiredEvidence": "Applicable adoption evidence, scope and authorised route; not implied by open licensing.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:returnsVerifiedEvidenceTo",
+      "group": "crossDomainContinuity",
+      "domain": "Contribution",
+      "range": "KnowledgeRepository",
+      "definition": "A contribution containing checked evidence is received at an authorised destination.",
+      "requiredEvidence": "Exact receipt, source evidence and verification scope; receipt is not scientific approval.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:contributesCounterevidenceTo",
+      "group": "crossDomainContinuity",
+      "domain": "Contribution",
+      "range": "KnowledgeResource",
+      "definition": "A contribution supplies relevant contradictory or limiting evidence.",
+      "requiredEvidence": "Source, scope and relation to existing claim.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:correctsExistingKnowledgeIn",
+      "group": "crossDomainContinuity",
+      "domain": "Contribution",
+      "range": "KnowledgeResource",
+      "definition": "A reviewed contribution corrects a source-owned record.",
+      "requiredEvidence": "Prior revision, correction evidence and accepted revision; proposal is not correction.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:independentlyVerifiesWritebackTo",
+      "group": "crossDomainContinuity",
+      "domain": "Receipt",
+      "range": "KnowledgeRepository",
+      "definition": "An independent read confirms the intended contribution at a destination.",
+      "requiredEvidence": "Native identifier, revision and content digest checked after write.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:retainsUnresolvedContributionTo",
+      "group": "crossDomainContinuity",
+      "domain": "ContributionState",
+      "range": "KnowledgeRepository",
+      "definition": "An eligible contribution remains pending rather than being falsely marked received.",
+      "requiredEvidence": "Reason, owner-controlled checkpoint and permitted next action.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:demonstratesReciprocalKnowledgeBenefit",
+      "group": "crossDomainContinuity",
+      "domain": "Evidence",
+      "range": "Contribution",
+      "definition": "Evidence establishes a concrete improvement attributable to reciprocal contribution.",
+      "requiredEvidence": "Outcome measure, comparator and provenance; not merely submission counts.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
     }
   ],
   "decisionBoundary": {

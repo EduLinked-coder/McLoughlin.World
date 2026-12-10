@@ -59,3 +59,7 @@ Run `python scripts/validate_candidate_relationships.py` for structural and refe
 ### Charter alignment, identity continuity, funding and practical interventions
 
 [Charter and intervention alignment](charter-intervention-alignment.json) connects public source references to stage-level accessibility, with explicit permission and evidence boundaries. Twenty-two additional candidate predicates extend the registry to 121. Existing case studies remain source-owned. Eighteen outstanding checks include inaccessible source pages and actual delivery/outcome verification. These are proposed semantics, not legal licence changes or operational enforcement. The canonical release remains unchanged.
+
+### Reciprocal contribution
+
+[Contribution instructions](CONTRIBUTING.md) and [machine-readable contract](reciprocal-contribution.json) describe an authorised, voluntary fork/PR route. The registry contains 130 candidate relationships. The validator checks contribution structure and exact duplicate digests; permission and evidence review remain independent. The example is a research question, not an external adoption receipt.

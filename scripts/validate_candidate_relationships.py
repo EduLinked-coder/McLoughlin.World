@@ -254,3 +254,19 @@ assert len({r["id"] for r in align["futureChecks"]}) == len(align["futureChecks"
 assert align["decisionBoundary"]["noExternalEnforcementAuthority"] is True
 assert align["decisionBoundary"]["noAffiliationBasedExclusion"] is True
 print("Validated candidate Charter and intervention references.")
+
+# Reciprocal contribution shape and exact duplicate validation.
+from validate_reciprocal_contribution import validate, validate_directory
+reciprocal = json.loads((base / "reciprocal-contribution.json").read_text(encoding="utf-8"))
+assert reciprocal["status"] == "candidate" and set(reciprocal["relationshipRefs"]) <= ids
+assert reciprocal["destination"]["automaticCanonicalPromotion"] is False
+sample = json.loads((base / "example-finding.json").read_text(encoding="utf-8"))
+assert len(validate(sample)) == 64
+bad = dict(sample, disclosure={})
+try:
+    validate(bad)
+except ValueError:
+    pass
+else:
+    raise AssertionError("Invalid disclosure attestation accepted")
+print("Structurally valid reciprocal contributions:", validate_directory())

@@ -63,6 +63,10 @@
     {
       "id": "PR-15",
       "text": "SHALL assess intervention availability, consent, suitability, actual delivery and outcomes; SHALL NOT treat individual support or referral as a substitute for required systemic correction."
+    },
+    {
+      "id": "PR-16",
+      "text": "Adopting systems SHALL return permitted material findings and counterevidence through authorised routes, verify destination receipt, and preserve pending exceptions; SHALL NOT delay essential human assistance or disclose restricted information."
     }
   ],
   "relationshipRefs": [
@@ -117,7 +121,16 @@
     "ssa:providesAlternativeCommunicationPathway",
     "ssa:addressesIdentifiedAccessBarrier",
     "ssa:demonstratesReductionInProceduralBurden",
-    "ssa:requiresSystemicCorrectionBeyondIndividualSupport"
+    "ssa:requiresSystemicCorrectionBeyondIndividualSupport",
+    "ssa:consumesKnowledgeFrom",
+    "ssa:derivesFindingFrom",
+    "ssa:requiresReciprocalContributionTo",
+    "ssa:returnsVerifiedEvidenceTo",
+    "ssa:contributesCounterevidenceTo",
+    "ssa:correctsExistingKnowledgeIn",
+    "ssa:independentlyVerifiesWritebackTo",
+    "ssa:retainsUnresolvedContributionTo",
+    "ssa:demonstratesReciprocalKnowledgeBenefit"
   ],
   "decisionBoundary": {
     "advisoryOnly": true,
@@ -375,5 +388,10 @@
     "file": "charter-intervention-alignment.json",
     "status": "candidate",
     "advisoryOnly": true
+  },
+  "reciprocalContribution": {
+    "file": "reciprocal-contribution.json",
+    "status": "candidate",
+    "adoptionRequired": true
   }
 }

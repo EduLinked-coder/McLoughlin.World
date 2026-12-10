@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "0.1.0",
+  "findingType": "research_question",
+  "ontologyRevision": "7dd4feda21c1bc0ea76a603c6543dbf422c30331",
+  "target": "ssa:refersWithoutVerifyingAccessTo",
+  "summary": "Test whether a documented referral is followed by timely accessible assistance; record actual delivery separately from referral.",
+  "sources": [
+    {
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/",
+      "locator": "Canonical knowledge entry point",
+      "qualification": "Research framing only, not empirical evidence"
+    }
+  ],
+  "uncertainty": "No empirical outcome or individual claim is asserted.",
+  "counterevidence": [],
+  "disclosure": {
+    "publicOnly": true,
+    "rightsChecked": true,
+    "consentWhereApplicable": true,
+    "containsRestrictedData": false
+  },
+  "status": "candidate"
+}
