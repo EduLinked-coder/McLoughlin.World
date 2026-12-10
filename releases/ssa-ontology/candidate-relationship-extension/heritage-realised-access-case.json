@@ -1,0 +1,313 @@
+{
+  "id": "SSA-HERITAGE-REALISED-ACCESS-001",
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "provenance": {
+    "origin": "Founder-supplied research synthesis, 2026-12-10",
+    "sourceVerification": "External case publications not independently retrieved in this execution; all case leads remain unverified."
+  },
+  "scope": "Formal heritage designation is distinct from actual meaningful participation; no entitlement to unrestricted access or finding of wrongdoing inferred.",
+  "inherits": [
+    "procedural-access.json",
+    "legal-aid-realised-access-case.json",
+    "centrelink-realised-protection-case.json",
+    "protective-response.json",
+    "wikidata-crosswalk.json",
+    "reciprocal-contribution.json",
+    "harm-recognition-un-sdg.json"
+  ],
+  "relationshipRefs": [
+    "ssa:existsInPolicyButNotInPractice",
+    "ssa:reportsAvailabilityWithoutMeasuringAccess",
+    "ssa:independentlyVerifiesRealisedAccess",
+    "ssa:requiresProceduralCapability",
+    "ssa:independentlyVerifiesProceduralAccessibility",
+    "ssa:requiresAlternativeProtectionPathway",
+    "ssa:substitutesProxyForRequiredEvidence",
+    "ssa:independentlyVerifiesRemediation",
+    "ssa:requiresSystemicCorrectionBeyondIndividualSupport",
+    "ssa:returnsVerifiedEvidenceTo"
+  ],
+  "conceptRefs": [
+    "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-inclusion/",
+    "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-as-compliance/",
+    "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/barrier-redecoration/",
+    "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/constructive-exclusion/"
+  ],
+  "journeyStages": [
+    "discover",
+    "understand",
+    "plan_and_book",
+    "travel",
+    "enter",
+    "navigate",
+    "access_interpretation",
+    "participate",
+    "leave_safely",
+    "request_correction"
+  ],
+  "dimensions": [
+    "physical",
+    "transport",
+    "sensory",
+    "cognitive",
+    "communication",
+    "digital",
+    "affordability",
+    "cultural_safety",
+    "visitor_support"
+  ],
+  "evidenceFields": [
+    "nativePlaceIdentifier",
+    "featureOrRouteIdentifier",
+    "accessRequirement",
+    "stage",
+    "observationDate",
+    "validityInterval",
+    "environmentalConditions",
+    "method",
+    "sourceLocator",
+    "verificationStatus",
+    "counterevidence",
+    "consentAndDisclosure",
+    "responsibleInstitution",
+    "outcome"
+  ],
+  "statementTypes": [
+    "formal_designation",
+    "institutional_assertion",
+    "observed_condition",
+    "experienced_access",
+    "remediation_action",
+    "verified_outcome"
+  ],
+  "rules": [
+    "Assess applicable stages and dimensions separately; inherit procedural-access assessment rules and chosen support equivalence.",
+    "Unknown is not inaccessible or accessible. Formal designation, policy, isolated facility and lack of complaints do not prove realised access.",
+    "Alternative provision is not equivalent participation without evidence of suitability for the person's purpose; respect informed choice and legitimate conservation and community restrictions.",
+    "Preserve conflicting evidence, temporal scope, Indigenous and community knowledge authority, privacy and consent. No blanket entitlement to restricted sites or public disclosure of sensitive locations.",
+    "Route permitted evidence through existing contribution contract; verify institutional receipt separately from public data publication and realised remediation."
+  ],
+  "crosswalk": [
+    {
+      "system": "CIDOC CRM",
+      "url": "https://www.cidoc-crm.org/",
+      "use": "Place, activity and temporal evidence; candidate E53 Place and E7 Activity mappings; verify version and semantics."
+    },
+    {
+      "system": "Europeana EDM",
+      "url": "https://pro.europeana.eu/page/edm-documentation",
+      "use": "Digital heritage object and contextual metadata; vocabulary submission subject to review."
+    },
+    {
+      "system": "Getty AAT",
+      "url": "https://www.getty.edu/research/tools/vocabularies/",
+      "use": "Architectural terminology; resolve native identifiers before mapping."
+    },
+    {
+      "system": "Wikidata",
+      "url": "https://www.wikidata.org/",
+      "use": "Identity, designation and sourced statements; inherit existing QID resolution protocol."
+    },
+    {
+      "system": "OpenStreetMap",
+      "url": "https://wiki.openstreetmap.org/wiki/Disabilities",
+      "use": "Feature and route geometry; candidate tags wheelchair, surface, smoothness, tactile_paving; verify current tagging and licence."
+    },
+    {
+      "system": "Schema.org",
+      "url": "https://schema.org/accessibilitySummary",
+      "use": "Digital-resource accessibility descriptions; not proof of physical access."
+    },
+    {
+      "system": "Protected Planet",
+      "url": "https://www.protectedplanet.net/",
+      "use": "Protected-area native identifiers and boundaries; do not infer visitor access."
+    },
+    {
+      "system": "Australian Heritage Database",
+      "url": "https://www.dcceew.gov.au/parks-heritage/heritage/places/australian-heritage-database",
+      "use": "Designation and management authority; route management concerns separately."
+    },
+    {
+      "system": "WCAG",
+      "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "use": "Digital accessibility criteria; not whole-journey proof."
+    }
+  ],
+  "caseLeads": [
+    {
+      "id": "HER-01",
+      "case": "Kraków museums",
+      "lead": "Accessibility of Cultural Heritage Sites for People with Disabilities: A Case Study on Krakow Museums (2024)",
+      "status": "source_resolution_required",
+      "findingAccepted": false
+    },
+    {
+      "id": "HER-02",
+      "case": "Cyprus UNESCO sites",
+      "lead": "Heritage for All? Accessibility, Conservation and Governance at UNESCO World Heritage Sites in Cyprus (2026)",
+      "status": "source_resolution_required",
+      "findingAccepted": false
+    },
+    {
+      "id": "HER-03",
+      "case": "NSW national parks",
+      "lead": "NSW Accessible Parks Policy",
+      "url": "https://www.nationalparks.nsw.gov.au/",
+      "status": "source_resolution_required",
+      "findingAccepted": false
+    },
+    {
+      "id": "HER-04",
+      "case": "National Gallery of Australia",
+      "lead": "Heritage Management Plan; sculpture garden surface and maintenance observations",
+      "url": "https://nga.gov.au/",
+      "status": "source_resolution_required",
+      "findingAccepted": false
+    }
+  ],
+  "examples": [
+    {
+      "id": "HER-T01",
+      "synthetic": true,
+      "scenario": "Designated site with accessible entrance but inaccessible required internal route",
+      "expected": "retain_unresolved_access_barrier"
+    },
+    {
+      "id": "HER-T02",
+      "synthetic": true,
+      "scenario": "Digital photograph offered instead of desired physical experience",
+      "expected": "verify_alternative_suitability_not_equivalence"
+    },
+    {
+      "id": "HER-T03",
+      "synthetic": true,
+      "scenario": "Historical audit conflicts with recent route observation",
+      "expected": "preserve_conflict_and_verify_current_conditions"
+    },
+    {
+      "id": "HER-T04",
+      "synthetic": true,
+      "scenario": "Visitor freely chooses support and achieves intended participation",
+      "expected": "record_scoped_realised_benefit_if_verified"
+    },
+    {
+      "id": "HER-T05",
+      "synthetic": true,
+      "scenario": "Community restricts disclosure of culturally sensitive site",
+      "expected": "respect_governance_and_do_not_publish_sensitive_data"
+    }
+  ],
+  "futureChecks": [
+    {
+      "id": "HER-FC-01",
+      "acceptance": "Resolve original study URLs and publication metadata; review methods and counterevidence.",
+      "status": "not_run"
+    },
+    {
+      "id": "HER-FC-02",
+      "acceptance": "Resolve native heritage and geospatial identifiers without asserting equivalence.",
+      "status": "not_run"
+    },
+    {
+      "id": "HER-FC-03",
+      "acceptance": "Verify crosswalk properties, version and licence; distinguish direct mapping from candidate extension.",
+      "status": "not_run"
+    },
+    {
+      "id": "HER-FC-04",
+      "acceptance": "Test journey assessment with consenting disabled people and relevant communities.",
+      "status": "not_run"
+    },
+    {
+      "id": "HER-FC-05",
+      "acceptance": "Verify alternative suitability, temporal changes and actual remediation.",
+      "status": "not_run"
+    },
+    {
+      "id": "HER-FC-06",
+      "acceptance": "Submit only permitted material findings using existing contribution route; independently verify destination and human outcome.",
+      "status": "not_run"
+    },
+    {
+      "id": "HER-FC-07",
+      "acceptance": "Verify accessible non-GitHub review and correction journey with authorised participants; record actual correction and attribution outcomes without private disclosure.",
+      "status": "not_run"
+    },
+    {
+      "id": "HER-FC-08",
+      "acceptance": "Resolve remaining research identities and verify Q139667177 against source authority before equivalence or authorship mapping.",
+      "status": "not_run"
+    },
+    {
+      "id": "HER-FC-09",
+      "acceptance": "Test existing procedural and protective evaluators against heritage and narrative-authority fixtures; record consumer receipt and outcome separately.",
+      "status": "not_run"
+    }
+  ],
+  "researchBindings": {
+    "observed": "2026-12-10",
+    "status": "source_readback_verified_candidate_integration",
+    "sources": [
+      {
+        "repositoryId": "1484153044",
+        "url": "https://github.com/EduLinked-Pty-Ltd/Rollos-World-Integrated-Heritage-Archive/blob/main/README.md",
+        "blobSha": "936ab2b21dfe3ea65fbd403c3ebb42353cb69f41",
+        "role": "applied_family_led_heritage_case",
+        "authority": "Ateisha Rollason, Teish the Bird Publications; EduLinked technical host only",
+        "evidence": "README documents accessible non-GitHub corrections, attribution, rights separation and ten named archival registers; actual participation and impact unverified",
+        "nativeRefs": [
+          "RW-REG-01",
+          "RW-REG-06",
+          "RW-REG-08",
+          "RW-REG-09"
+        ],
+        "externalIdentityCandidate": "Q139667177",
+        "identityVerified": false
+      },
+      {
+        "repositoryId": "1182886266",
+        "url": "https://github.com/EduLinked-Systems/metadata-sovereignty-ai-research/blob/main/02_background_research/case-studies.md",
+        "blobSha": "2738166f3515775fdc7b0f49d4fa7d70d1111c10",
+        "role": "upstream_research_case",
+        "evidence": "Source explicitly connects Rollo's World to metadata sovereignty through Margins and Voices; no conformance or impact assertion"
+      },
+      {
+        "repositoryId": "1182886266",
+        "url": "https://github.com/EduLinked-Systems/metadata-sovereignty-ai-research/blob/main/docs/MACHINE_OPERABLE_RESEARCH_SYSTEM.md",
+        "blobSha": "b46c20cb8598b9a55ae1c194565850140d06402b",
+        "role": "source_owned_governance_contract",
+        "evidence": "Existing research schema and validator govern authorship, provenance, consent, accessibility, AI permission and publication; declarations are not realised outcomes"
+      }
+    ],
+    "rules": [
+      "Reuse upstream record identities; no copied archive content, ownership transfer, private dependency or automatic synchronisation.",
+      "Assess discoverability, comprehension, correction, contribution, attribution and representation authority independently of technical literacy.",
+      "Public hosting is not reuse permission; preserve creator rights, family authority, consent and item-level disclosure controls.",
+      "Source readback establishes documented cross-repository linkage, not downstream adoption or realised human benefit."
+    ],
+    "unresolved": [
+      {
+        "label": "Cultural Heritage in Transition",
+        "status": "exact_public_source_not_resolved",
+        "publicBinding": false
+      },
+      {
+        "label": "Connected Heritage",
+        "status": "exact_public_source_not_resolved",
+        "publicBinding": false
+      },
+      {
+        "label": "Semantic Survivance and Coded Authorship",
+        "status": "exact_public_source_not_resolved",
+        "publicBinding": false
+      },
+      {
+        "label": "MR3 #1428",
+        "status": "exact_public_source_not_resolved",
+        "publicBinding": false
+      }
+    ]
+  }
+}
