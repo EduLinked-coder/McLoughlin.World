@@ -308,3 +308,9 @@ assert len({(r["concept"],r["source"],r["locator"]) for r in concept_index["link
 assert all(r["linkStatus"] == "registry_verified_live_unverified" for r in concept_index["concepts"])
 assert concept_index["reverseDiscovery"]["externalWikidataEdits"] is False
 print("Validated DOKS concept discovery registry and candidate references.")
+
+# Residual concept coverage and public example reference integrity.
+assert {r["concept"] for r in concept_index["links"]} == concept_urls
+assert all(set(r["concepts"]) <= concept_urls and r["relation"] == "candidate_intervention_example" for r in concept_index["publicExamples"])
+assert concept_index["wikidataProposalReview"]["externalEdits"] is False
+print("Validated full candidate authority coverage and public intervention references.")

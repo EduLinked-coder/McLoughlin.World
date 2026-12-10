@@ -19,24 +19,34 @@
       "retrieval": "public_web_content_retrieved",
       "qid": "Q53581248",
       "wikidataUrl": "https://www.wikidata.org/wiki/Q53581248",
-      "qidVerification": "indexed_item_content_retrieved; official website matches"
+      "qidVerification": "indexed_item_content_retrieved; official website matches",
+      "rechecked": "2026-12-10"
     },
     {
       "id": "AI-ETHICS",
       "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
       "title": "UNESCO Recommendation on the Ethics of Artificial Intelligence",
       "kind": "official_recommendation",
-      "retrieval": "public_web_content_retrieved"
+      "retrieval": "public_web_content_retrieved",
+      "rechecked": "2026-12-10"
     },
     {
       "id": "CRPD-REPORTING",
       "url": "https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=yROP%2Fh1thSDHv3f6nPnmGhdD4neFY3BG2a2aIKvgNu47qlKvU9gC0QjdptVQwEgXGVBlUQgtz7%2FnztX2ZgVS5g%3D%3D",
       "title": "UN CRPD reporting guidance",
       "kind": "official_guidance",
-      "retrieval": "indexed_document_content_retrieved",
+      "retrieval": "prior_indexed_retrieval_reported_not_reverified",
       "qid": "Q1069706",
       "wikidataUrl": "https://www.wikidata.org/wiki/Q1069706",
-      "qidVerification": "indexed item content retrieved; QID identifies treaty, not this guidance"
+      "qidVerification": "Treaty QID identity rechecked 2026-12-10; reporting guidance is not identical to treaty"
+    },
+    {
+      "id": "OPEN-SCIENCE",
+      "url": "https://www.unesco.org/en/open-science/about",
+      "title": "UNESCO Recommendation on Open Science overview",
+      "kind": "official_explanatory_page",
+      "retrieval": "web_content_retrieved",
+      "checked": "2026-12-10"
     }
   ],
   "concepts": [
@@ -46,7 +56,7 @@
       "slug": "academic-colonisation",
       "scheme": "Glossary Of Narrative Laundering",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Access As Compliance",
@@ -126,7 +136,7 @@
       "slug": "authorship-gatekeeping",
       "scheme": "Glossary Of Coercive Collaboration",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Authorship Laundering",
@@ -150,7 +160,7 @@
       "slug": "awareness-washing",
       "scheme": "Glossary Of Narrative Laundering",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Barrier Redecoration",
@@ -166,7 +176,7 @@
       "slug": "benevolent-downgrade",
       "scheme": "Glossary of System-Led Distortion",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Borrowed Voice",
@@ -174,7 +184,7 @@
       "slug": "borrowed-voice",
       "scheme": "Glossary Of Narrative Laundering",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Clinical Watermarking",
@@ -182,7 +192,7 @@
       "slug": "clinical-watermarking",
       "scheme": "Glossary Of Neurodivergent Pattern Theft",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Compliance Entrapment",
@@ -206,7 +216,7 @@
       "slug": "compliance-framing",
       "scheme": "Glossary of Weaponised Positivity",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Consent-Adjacent",
@@ -254,7 +264,7 @@
       "slug": "credit-laundering",
       "scheme": "Glossary Of Extractive Allyship",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Data Disappearance",
@@ -326,7 +336,7 @@
       "slug": "empathy-erasure",
       "scheme": "Glossary Of Neurodivergent Pattern Theft",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Empowerment Theatre",
@@ -342,7 +352,7 @@
       "slug": "experience-harvesting",
       "scheme": "Glossary Of Extractive Allyship",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Feedback Laundering",
@@ -358,7 +368,7 @@
       "slug": "fix-first-framing",
       "scheme": "Glossary of System-Led Distortion",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Formfield Distortion",
@@ -398,7 +408,7 @@
       "slug": "gratitude-gaslighting",
       "scheme": "Glossary of Weaponised Positivity",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Inclusion Theatre",
@@ -422,7 +432,7 @@
       "slug": "infantilising-reassurance",
       "scheme": "Glossary of Weaponised Positivity",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Insight Extraction",
@@ -438,7 +448,7 @@
       "slug": "inspiration-drag",
       "scheme": "Glossary Of Narrative Laundering",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Institutional Rewording",
@@ -494,7 +504,7 @@
       "slug": "masked-minimising",
       "scheme": "Glossary of Weaponised Positivity",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Metadata Erasure",
@@ -510,7 +520,7 @@
       "slug": "mindset-splaining",
       "scheme": "Glossary of Co-opted Patterns",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Misplacement Strategy",
@@ -518,7 +528,7 @@
       "slug": "misplacement-strategy",
       "scheme": "Glossary Of Systemic Bypass",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Navigational Exhaustion",
@@ -534,7 +544,7 @@
       "slug": "neurocorrective-framing",
       "scheme": "Glossary of Co-opted Patterns",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Opportunity Lockout",
@@ -606,7 +616,7 @@
       "slug": "platform-jacking",
       "scheme": "Glossary Of Extractive Allyship",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Platformed Displacement",
@@ -630,7 +640,7 @@
       "slug": "positivity-policing",
       "scheme": "Glossary of Weaponised Positivity",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Process As Obstruction",
@@ -654,7 +664,7 @@
       "slug": "protocol-layer",
       "scheme": "Strategic Self-Advocacy™ Lexicon",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Puzzle Framing",
@@ -662,7 +672,7 @@
       "slug": "puzzle-framing",
       "scheme": "Glossary Of Gatekeeping Devices",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Reflective Displacement",
@@ -670,7 +680,7 @@
       "slug": "reflective-displacement",
       "scheme": "Glossary Of Extractive Allyship",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Reform Theatre",
@@ -686,7 +696,7 @@
       "slug": "safetysplaining",
       "scheme": "Glossary of Co-opted Patterns",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Sanitised Survival",
@@ -694,7 +704,7 @@
       "slug": "sanitised-survival",
       "scheme": "Glossary Of Narrative Laundering",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Semantic Governance Drift",
@@ -702,7 +712,7 @@
       "slug": "semantic-governance-drift",
       "scheme": "Glossary of Legislation Laundering",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Semantic Mining",
@@ -750,7 +760,7 @@
       "slug": "splaining",
       "scheme": "Glossary of Co-opted Patterns",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "SSA™",
@@ -758,7 +768,7 @@
       "slug": "ssa",
       "scheme": "Strategic Self-Advocacy™ Lexicon",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Strategic Avoidance",
@@ -766,7 +776,7 @@
       "slug": "strategic-avoidance",
       "scheme": "Glossary Of Systemic Bypass",
       "linkStatus": "registry_verified_live_unverified",
-      "mappingStatus": "authority_mapping_pending"
+      "mappingStatus": "contextual_candidate"
     },
     {
       "label": "Structural Ghosting",
@@ -1495,6 +1505,325 @@
       "status": "candidate",
       "equivalence": false,
       "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/academic-colonisation/",
+      "source": "OPEN-SCIENCE",
+      "locator": "Values: equity, diversity and inclusiveness; guiding principles: responsibility and intellectual integrity",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate attribution, meaningful participation and equitable knowledge benefit in research contexts.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-gatekeeping/",
+      "source": "OPEN-SCIENCE",
+      "locator": "Values: equity, diversity and inclusiveness; guiding principles: responsibility and intellectual integrity",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate attribution, meaningful participation and equitable knowledge benefit in research contexts.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/credit-laundering/",
+      "source": "OPEN-SCIENCE",
+      "locator": "Values: equity, diversity and inclusiveness; guiding principles: responsibility and intellectual integrity",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate attribution, meaningful participation and equitable knowledge benefit in research contexts.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/experience-harvesting/",
+      "source": "OPEN-SCIENCE",
+      "locator": "Values: equity, diversity and inclusiveness; guiding principles: responsibility and intellectual integrity",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate attribution, meaningful participation and equitable knowledge benefit in research contexts.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/borrowed-voice/",
+      "source": "OPEN-SCIENCE",
+      "locator": "Values: equity, diversity and inclusiveness; guiding principles: responsibility and intellectual integrity",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate attribution, meaningful participation and equitable knowledge benefit in research contexts.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/platform-jacking/",
+      "source": "OPEN-SCIENCE",
+      "locator": "Values: equity, diversity and inclusiveness; guiding principles: responsibility and intellectual integrity",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate attribution, meaningful participation and equitable knowledge benefit in research contexts.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/reflective-displacement/",
+      "source": "OPEN-SCIENCE",
+      "locator": "Values: equity, diversity and inclusiveness; guiding principles: responsibility and intellectual integrity",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate attribution, meaningful participation and equitable knowledge benefit in research contexts.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/awareness-washing/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/inspiration-drag/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/compliance-framing/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/gratitude-gaslighting/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/infantilising-reassurance/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/positivity-policing/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/splaining/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/mindset-splaining/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/safetysplaining/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/masked-minimising/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/empathy-erasure/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/sanitised-survival/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/puzzle-framing/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/neurocorrective-framing/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/clinical-watermarking/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/benevolent-downgrade/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/fix-first-framing/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/misplacement-strategy/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where institutional procedures are implicated, investigate accountability and effectiveness of decision processes.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-governance-drift/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where institutional procedures are implicated, investigate accountability and effectiveness of decision processes.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/strategic-avoidance/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where institutional procedures are implicated, investigate accountability and effectiveness of decision processes.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/protocol-layer/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where institutional procedures are implicated, investigate accountability and effectiveness of decision processes.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
     }
   ],
   "reverseDiscovery": {
@@ -1504,9 +1833,77 @@
     "rule": "Resolve source or QID, select applicable locator, follow concept URL, retain original authorship and verify live content. QID for treaty is not identity of guidance or SSA concept."
   },
   "remaining": [
-    "Verify all 93 live concept pages individually before marking live verified.",
-    "Resolve remaining unmapped concepts using source-specific definitions and authorities.",
-    "Verify original public examples and DOI records before adding them.",
-    "Verify eligible Wikidata outbound reference proposals under existing wiki governance; no external mutation authorised by this index."
-  ]
+    "Verify all 93 live concept pages individually; 2 attempts unsuccessful in current web route, 91 not attempted in this pass.",
+    "Review definition-level semantic fit of candidate mappings.",
+    "Locate and verify original DOI records and additional public examples.",
+    "Identify claim-specific eligible Wikidata outbound references; verify independent traversal only after a discoverable route exists."
+  ],
+  "publicExamples": [
+    {
+      "url": "https://www.edulinked.com.au/easy/",
+      "title": "EduLinked Easy Read website",
+      "retrieval": "web_content_retrieved",
+      "checked": "2026-12-10",
+      "concepts": [
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-gatekeeping/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/navigational-exhaustion/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/digital-dependency-trap/"
+      ],
+      "relation": "candidate_intervention_example",
+      "basis": "Public plain-language steps, form assistance and accessible-format options; no independent efficacy claim."
+    },
+    {
+      "url": "https://www.edulinked.com.au/contact/",
+      "title": "EduLinked accessible contact pathways",
+      "retrieval": "web_content_retrieved",
+      "checked": "2026-12-10",
+      "concepts": [
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dead-end-referral/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/silence-framed-support/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/controlled-consent/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-as-compliance/"
+      ],
+      "relation": "candidate_intervention_example",
+      "basis": "Public alternative communication options, referral guidance and consent information; no proof of delivery or outcomes."
+    }
+  ],
+  "verificationDelta": {
+    "date": "2026-12-10",
+    "method": "public web retrieval",
+    "directConceptAttempts": [
+      {
+        "slug": "academic-colonisation",
+        "result": "not_accessible_via_web_tool"
+      },
+      {
+        "slug": "access-gatekeeping",
+        "result": "not_accessible_via_web_tool"
+      }
+    ],
+    "browse": "not_accessible_via_web_tool",
+    "remainingConceptAttempts": 91,
+    "liveConceptsVerified": 0,
+    "scope": "Not a broken-link determination; public content retrieval is not fresh origin-server HTTP verification."
+  },
+  "wikidataProposalReview": {
+    "status": "candidate_review_only",
+    "checked": "2026-12-10",
+    "items": [
+      {
+        "qid": "Q1069706",
+        "identity": "Convention on the Rights of Persons with Disabilities",
+        "disposition": "retain authority-to-concept local index; no claim-specific independent source for outbound edit established"
+      },
+      {
+        "qid": "Q53581248",
+        "identity": "Sustainable Development Goal 16",
+        "disposition": "retain authority-to-concept local index; no claim-specific independent source for outbound edit established"
+      }
+    ],
+    "rule": "Do not add self-promotional or generic unrelated backlinks. Identify a specific eligible statement and supporting source under Wikidata policies before preparing a governed publication batch.",
+    "externalEdits": false,
+    "independentTraversal": "not_verified"
+  }
 }
