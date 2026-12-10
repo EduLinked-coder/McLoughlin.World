@@ -10,7 +10,10 @@
     "recognition delay versus biological latency",
     "cumulative burden versus cumulative exposure",
     "missing observation versus lost record",
-    "recommended correction versus implemented correction versus verified outcome"
+    "recommended correction versus implemented correction versus verified outcome",
+    "archival catalogue description versus original item inspection",
+    "proposal versus actual implementation",
+    "positive preservation or protective response versus proof of complete remedy"
   ],
   "bindings": [
     {
@@ -99,6 +102,72 @@
       "question": "Can registry categories answer historical exposure questions without distorting their scope?",
       "competingExplanations": "Diagnostic ascertainment, demographic change, environmental exposure or other factors; registry may be suitable for its original purpose.",
       "requiredEvidence": "Full text, age and location denominators, diagnostic practices, dose reconstruction, comparators and uncertainty.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-chernobyl-1986.json",
+      "reference": "RPII/notification",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-governance-drift/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Did conflicting information impair timely recognition or response?",
+      "competingExplanations": "Early uncertainty in an evolving incident; preventable communication failure.",
+      "requiredEvidence": "Contemporaneous notifications, timing, information available and response decisions.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-chernobyl-1986.json",
+      "reference": "RPII/deposition",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Were geographic differences adequately represented in reporting?",
+      "competingExplanations": "Aggregation appropriate to purpose; material local variation obscured.",
+      "requiredEvidence": "Sampling design, maps, reporting categories and decision context.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-chernobyl-1986.json",
+      "reference": "RPII/monitoring",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/compliance-fragmentation/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Were coordination recommendations implemented and effective?",
+      "competingExplanations": "Existing arrangements adequate or subsequently improved; unresolved coordination gaps.",
+      "requiredEvidence": "Dated implementation records, responsible bodies, exercises and measured outcomes.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-archival-mappings.json",
+      "reference": "P10/2",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Did employment selection exclude eligible applicants?",
+      "competingExplanations": "Legitimate selection; exclusionary criteria.",
+      "requiredEvidence": "Original diary, selection criteria and outcomes.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-archival-mappings.json",
+      "reference": "P10/42",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Did housing tenure create employment-linked dependency?",
+      "competingExplanations": "Ordinary lease arrangements; coercive dependency.",
+      "requiredEvidence": "Tenancy terms, employment linkage and eviction evidence.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-archival-mappings.json",
+      "reference": "P68/D/1/11/3",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Did guarantor requirements impede apprenticeship access?",
+      "competingExplanations": "Legitimate security requirements; disproportionate exclusion.",
+      "requiredEvidence": "Original agreement, applicant outcomes and alternatives.",
       "causalAttribution": "not_established"
     }
   ],

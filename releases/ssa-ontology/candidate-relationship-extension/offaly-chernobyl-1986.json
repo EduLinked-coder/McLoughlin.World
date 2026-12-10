@@ -86,6 +86,36 @@
       "candidateConcept": null,
       "mappingStatus": "not_asserted",
       "qualification": "Positive institutional response evidence; local communication and distribution records remain to be examined."
+    },
+    {
+      "reference": "RPII/notification",
+      "period": "1986",
+      "locator": "p4 introduction; p19 conclusion 15",
+      "observation": "Report describes conflicting initial information and recommends early notification.",
+      "evidenceStatus": "archive_report_summary_pending_primary_verification",
+      "candidateConcept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-governance-drift/",
+      "mappingStatus": "investigation_only",
+      "qualification": "Deliberate concealment not established."
+    },
+    {
+      "reference": "RPII/deposition",
+      "period": "1986",
+      "locator": "pp8,17; figures 3–4",
+      "observation": "Report describes geographically uneven deposition related to rainfall.",
+      "evidenceStatus": "archive_report_summary_pending_primary_verification",
+      "candidateConcept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/",
+      "mappingStatus": "investigation_only",
+      "qualification": "National estimates are not individual measurements; no deliberate distortion established."
+    },
+    {
+      "reference": "RPII/monitoring",
+      "period": "1986",
+      "locator": "pp18–19 conclusions 11–17",
+      "observation": "Report describes monitoring and public advice and recommends coordinated monitoring, communication and emergency planning.",
+      "evidenceStatus": "archive_report_summary_pending_primary_verification",
+      "candidateConcept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/compliance-fragmentation/",
+      "mappingStatus": "investigation_only",
+      "qualification": "Recommendations are not verified implementation; no negligence determination."
     }
   ],
   "researchQuestions": [
