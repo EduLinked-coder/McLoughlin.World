@@ -295,3 +295,16 @@ assert all(intake["boundaries"][k] is False for k in ("externalExecution", "auto
 assert (root / intake["entryPage"]).is_file()
 assert reciprocal["publicIntake"]["existingCanonicalCandidateValidationRetained"] is True
 print("Validated candidate identifier-first intake references.")
+
+# DOKS concept discovery index: registry integrity, not live link verification.
+concept_index = json.loads((base / "doks-concept-discovery.json").read_text(encoding="utf-8"))
+assert concept_index["status"] == "candidate"
+concept_urls = {r["url"] for r in concept_index["concepts"]}
+assert concept_urls == uris and len(concept_index["concepts"]) == len(uris)
+source_keys = {r["id"] for r in concept_index["sources"]}
+assert len(source_keys) == len(concept_index["sources"])
+assert all(r["concept"] in concept_urls and r["source"] in source_keys and r["equivalence"] is False and r["endorsement"] is False for r in concept_index["links"])
+assert len({(r["concept"],r["source"],r["locator"]) for r in concept_index["links"]}) == len(concept_index["links"])
+assert all(r["linkStatus"] == "registry_verified_live_unverified" for r in concept_index["concepts"])
+assert concept_index["reverseDiscovery"]["externalWikidataEdits"] is False
+print("Validated DOKS concept discovery registry and candidate references.")

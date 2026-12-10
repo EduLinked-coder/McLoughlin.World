@@ -86,6 +86,10 @@
     {
       "path": "contribute/index.html",
       "role": "human_and_machine_contribution_preparation"
+    },
+    {
+      "path": "releases/ssa-ontology/candidate-relationship-extension/doks-concept-discovery.json",
+      "role": "authority_and_qid_to_concept_discovery"
     }
   ],
   "admission": {
