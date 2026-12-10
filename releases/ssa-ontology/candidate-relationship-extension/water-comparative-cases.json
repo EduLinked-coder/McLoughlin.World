@@ -1,0 +1,661 @@
+{
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "relationshipRegistry": "harm-recognition-un-sdg.json",
+  "sources": [
+    {
+      "id": "CL-AUDIT",
+      "url": "https://www.epa.ie/publications/compliance--enforcement/drinking-water/audit-reports/offaly/Clara-.pdf",
+      "authority": "Ireland EPA",
+      "locator": "DW2015/205; audit 2017-05-08, issued 2017-05-24; pp. 1–2",
+      "kind": "primary_source",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "CL-LEAD",
+      "url": "https://www.water.ie/news/essential-water-main-repl-1",
+      "authority": "Uisce Éireann",
+      "locator": "2021-02-17 announcement",
+      "kind": "primary_source",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "CL-UPGRADE",
+      "url": "https://www.water.ie/news/major-upgrade-announced-claraferbane-regional-water-supply",
+      "authority": "Uisce Éireann",
+      "locator": "2023-05-22 announcement",
+      "kind": "primary_source",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "CL-RAL",
+      "url": "https://www.water.ie/news/uisce-eireann-investment-claraferbane-leads-removal-epas-list-vulnerable-water-supplies",
+      "authority": "Uisce Éireann",
+      "locator": "2025-02-11 announcement",
+      "kind": "primary_source",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "CL-IDA",
+      "url": "https://www.rte.ie/archives/2021/0225/1199354-ballinasloe-is-losing-jobs/",
+      "authority": "RTÉ Archives",
+      "locator": "Newsbeat broadcast 1971-03-11; archival description",
+      "kind": "archival_report",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "ST-EPA",
+      "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b2800c6e24.pdf#page=53",
+      "authority": "Ireland EPA",
+      "locator": "Licensing dossier p.53; inspector discussion; distinguish submissions from regulator findings",
+      "kind": "primary_source",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "ST-AER",
+      "url": "https://epawebapp.epa.ie/licences/lic_eDMS/090151b280486e5d.pdf#page=5",
+      "authority": "T & J Standish Sawmills",
+      "locator": "2012 annual environmental report p.5",
+      "kind": "operator_self_report",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "HK-WB",
+      "url": "https://waterboards.ca.gov/lahontan/water_issues/projects/pge/",
+      "authority": "Lahontan Regional Water Quality Control Board",
+      "locator": "Cleanup overview and monitoring",
+      "kind": "primary_source",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "HK-USGS",
+      "url": "https://pubs.usgs.gov/publication/ofr20231043",
+      "authority": "US Geological Survey",
+      "locator": "OFR 2023-1043 v1.1, DOI 10.3133/ofr20231043",
+      "kind": "primary_source",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "HK-BG",
+      "url": "https://www.usgs.gov/centers/california-water-science-center/science/results-hexavalent-chromium-background-study",
+      "authority": "US Geological Survey",
+      "locator": "2023-04-26 study results",
+      "kind": "primary_source",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "FL-OIG16",
+      "url": "https://www.epa.gov/office-inspector-general/oig-news-release-epa-had-authority-sufficient-information-issue-emergency",
+      "authority": "US EPA Office of Inspector General",
+      "locator": "2016-10-20 management alert summary",
+      "kind": "primary_source",
+      "retrieved": "2026-12-10"
+    },
+    {
+      "id": "FL-OIG18",
+      "url": "https://www.epa.gov/sites/default/files/2018-07/documents/_epaoig_newsrelease_flint_report_20180719.pdf#page=1",
+      "authority": "US EPA Office of Inspector General",
+      "locator": "2018-07-19 final report news release p.1",
+      "kind": "primary_source",
+      "retrieved": "2026-12-10"
+    }
+  ],
+  "cases": [
+    {
+      "id": "IE-CLARA-FERBANE",
+      "jurisdiction": "Ireland",
+      "sdgTargets": [
+        "3.9",
+        "6.3",
+        "16.6",
+        "16.10",
+        "17.18"
+      ],
+      "observations": [
+        {
+          "id": "CL-01",
+          "source": "CL-AUDIT",
+          "fact": "The 2017 audit identifies the Gageborough River and a plant borehole as raw water sources; the plant was built in 1998.",
+          "kind": "documented_observation",
+          "predicates": [
+            "ssa:signalsPotentialHarm",
+            "ssa:requiresReassessmentOf"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "Which source and distribution paths applied in each historical period?",
+          "competingExplanations": [
+            "Earlier supply arrangements differed",
+            "No hydraulic connection to a suspected source"
+          ],
+          "requiredEvidence": [
+            "Historical abstraction and distribution maps",
+            "Dated sample locations",
+            "Hydrogeology"
+          ]
+        },
+        {
+          "id": "CL-02",
+          "source": "CL-AUDIT",
+          "fact": "EPA judged the plant well operated and maintained, noted improved chlorine control and recommended additional process improvements to reduce THM risk.",
+          "kind": "positive_and_qualified_evidence",
+          "predicates": [
+            "ssa:addressesUnderlyingMechanism",
+            "ssa:providesCounterexampleTo",
+            "ssa:leavesResidualRiskOf"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "Which corrective actions were implemented and effective?",
+          "competingExplanations": [
+            "Effective existing controls",
+            "Residual contaminant-specific risk"
+          ],
+          "requiredEvidence": [
+            "Audit follow-up",
+            "THM time series",
+            "Intervention scope"
+          ]
+        },
+        {
+          "id": "CL-03",
+          "source": "CL-LEAD",
+          "fact": "The 2021 announcement planned replacement of public lead service connections where encountered on Brendan Street.",
+          "kind": "planned_action",
+          "predicates": [
+            "ssa:signalsPotentialHarm",
+            "ssa:requiresReassessmentOf",
+            "ssa:leavesResidualRiskOf"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "Were lead connections actually present and replaced, and what were measured lead levels?",
+          "competingExplanations": [
+            "Public service line",
+            "Private plumbing",
+            "Other source",
+            "No lead connection at sampled premises"
+          ],
+          "requiredEvidence": [
+            "Completion records",
+            "Service line inventory",
+            "Paired sampling"
+          ]
+        },
+        {
+          "id": "CL-04",
+          "source": "CL-UPGRADE",
+          "fact": "The 2023 announcement describes a €9.7 million treatment upgrade including filtration and control improvements.",
+          "kind": "planned_action",
+          "predicates": [
+            "ssa:addressesUnderlyingMechanism"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "Which hazards and treatment barriers were within project scope?",
+          "competingExplanations": [
+            "Treatment-related risk",
+            "Distribution-related risk outside scope"
+          ],
+          "requiredEvidence": [
+            "Design scope",
+            "Commissioning tests",
+            "Contaminant-specific baseline"
+          ]
+        },
+        {
+          "id": "CL-05",
+          "source": "CL-RAL",
+          "fact": "In February 2025 Uisce Éireann reported removal of the supply from the EPA remedial action list following the upgrade.",
+          "kind": "operator_reported_outcome",
+          "predicates": [
+            "ssa:reducesMeasuredHarm",
+            "ssa:independentlyVerifiesRemediation",
+            "ssa:leavesResidualRiskOf"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "Can EPA removal criteria and independent results establish scoped improvement?",
+          "competingExplanations": [
+            "Successful scoped remediation",
+            "Other contaminants outside intervention scope"
+          ],
+          "requiredEvidence": [
+            "EPA RAL entry and closure reason",
+            "Independent post-upgrade sample series"
+          ]
+        },
+        {
+          "id": "CL-06",
+          "source": "CL-IDA",
+          "fact": "A 1971 RTÉ report describes a Dutch meat factory proposal moving to Clara; the IDA representative attributed selection to geography.",
+          "kind": "historical_investigation_lead",
+          "predicates": [
+            "ssa:signalsPotentialHarm",
+            "ssa:requiresReassessmentOf"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "What was the company identity, actual operating period and any documented discharge relationship?",
+          "competingExplanations": [
+            "Proposal not implemented as described",
+            "Different corporate successor",
+            "No relevant discharge"
+          ],
+          "requiredEvidence": [
+            "IDA archives",
+            "Company registration",
+            "Planning and discharge licences",
+            "Historical water samples"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IE-AGHANCON-STANDISH",
+      "jurisdiction": "Ireland",
+      "sdgTargets": [
+        "3.9",
+        "6.3",
+        "12.4",
+        "16.6",
+        "16.7"
+      ],
+      "observations": [
+        {
+          "id": "ST-01",
+          "source": "ST-EPA",
+          "fact": "The inspector discussion records a contamination-related Category A classification and notice requiring contaminated river sediment removal proposals.",
+          "kind": "regulatory_finding",
+          "predicates": [
+            "ssa:hadApplicableResponsibilityFor",
+            "ssa:respondedTo",
+            "ssa:addressesUnderlyingMechanism"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "Was required remediation implemented and independently effective?",
+          "competingExplanations": [
+            "Partial correction",
+            "Continuing residual contamination"
+          ],
+          "requiredEvidence": [
+            "Original notice",
+            "Remediation completion",
+            "Independent sediment and water results"
+          ]
+        },
+        {
+          "id": "ST-02",
+          "source": "ST-EPA",
+          "fact": "The dossier records a GSI assessment questioning groundwater migration from the site as an explanation for chromium in all affected wells.",
+          "kind": "counterevidence",
+          "predicates": [
+            "ssa:providesCounterexampleTo",
+            "ssa:differsMateriallyFrom",
+            "ssa:requiresReassessmentOf"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "What alternative pathways or sources explain the distribution?",
+          "competingExplanations": [
+            "Other transport pathways",
+            "Other sources",
+            "Background concentrations"
+          ],
+          "requiredEvidence": [
+            "Original GSI report",
+            "Speciation",
+            "Hydrogeological model"
+          ]
+        },
+        {
+          "id": "ST-03",
+          "source": "ST-EPA",
+          "fact": "Residents requested an oral hearing; the inspector explained the licensing stage did not permit consideration of that request.",
+          "kind": "documented_observation",
+          "predicates": [
+            "ssa:inhibitsEffectiveReviewOf",
+            "ssa:requiresAccessibleExplanationOf"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "Was meaningful participation available subsequently?",
+          "competingExplanations": [
+            "Procedural sequencing with later effective hearing",
+            "Practical barriers to later participation"
+          ],
+          "requiredEvidence": [
+            "Objections",
+            "Hearing decisions",
+            "Accessible participation evidence"
+          ]
+        },
+        {
+          "id": "ST-04",
+          "source": "ST-AER",
+          "fact": "The operator reported water monitoring only in January–June 2012, citing financial concerns.",
+          "kind": "operator_self_report",
+          "predicates": [
+            "ssa:excludesFromMeasurement",
+            "ssa:limitsIndependentVerificationOf",
+            "ssa:requiresIndependentAuditOf"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "Did other monitoring cover the missing interval?",
+          "competingExplanations": [
+            "Regulator sampling",
+            "Alternative records",
+            "Unobserved interval"
+          ],
+          "requiredEvidence": [
+            "Full annual return",
+            "Regulatory monitoring",
+            "Enforcement correspondence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "US-HINKLEY",
+      "jurisdiction": "California, United States",
+      "sdgTargets": [
+        "3.9",
+        "6.3",
+        "12.4",
+        "16.6",
+        "17.18"
+      ],
+      "observations": [
+        {
+          "id": "HK-01",
+          "source": "HK-WB",
+          "fact": "The regional regulator attributes groundwater hexavalent chromium pollution to historical PG&E cooling wastewater and documents cleanup orders.",
+          "kind": "regulatory_finding",
+          "predicates": [
+            "ssa:hadApplicableResponsibilityFor",
+            "ssa:addressesUnderlyingMechanism"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "What is the scope of contamination and corrective obligations?",
+          "competingExplanations": [
+            "Natural chromium background contributes separately",
+            "Different exposure histories"
+          ],
+          "requiredEvidence": [
+            "Cleanup orders",
+            "Monitoring series",
+            "Exposure-specific evidence"
+          ]
+        },
+        {
+          "id": "HK-02",
+          "source": "HK-USGS",
+          "fact": "USGS dates chromium-treated cooling water use to 1952–1964; the regulator overview gives 1952–1966.",
+          "kind": "source_discrepancy",
+          "predicates": [
+            "ssa:differsMateriallyFrom",
+            "ssa:requiresReassessmentOf"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "Which event definitions explain the source date discrepancy?",
+          "competingExplanations": [
+            "Different activity definitions",
+            "Reporting difference"
+          ],
+          "requiredEvidence": [
+            "Original operational records",
+            "Study scope"
+          ]
+        },
+        {
+          "id": "HK-03",
+          "source": "HK-BG",
+          "fact": "USGS found the estimated human-caused plume exceeded the previous regulatory plume but was smaller than the full area exceeding the earlier interim background threshold.",
+          "kind": "scientific_finding",
+          "predicates": [
+            "ssa:exceedsContextualBaseline",
+            "ssa:invalidatesPreviousInference",
+            "ssa:requiresReassessmentOf"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "How should source attribution and background estimates be updated?",
+          "competingExplanations": [
+            "Spatially variable natural background",
+            "Human-caused contamination"
+          ],
+          "requiredEvidence": [
+            "USGS study methods",
+            "Updated regulatory boundaries",
+            "Uncertainty"
+          ]
+        },
+        {
+          "id": "HK-04",
+          "source": "HK-WB",
+          "fact": "The regulator describes cleanup obligations and reports monitoring-based containment in a specified area.",
+          "kind": "scoped_remediation_report",
+          "predicates": [
+            "ssa:leavesResidualRiskOf",
+            "ssa:independentlyVerifiesRemediation"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "Does containment demonstrate full remediation?",
+          "competingExplanations": [
+            "Local containment without full cleanup",
+            "Subsequent plume change"
+          ],
+          "requiredEvidence": [
+            "Current regulatory monitoring",
+            "Independent measurements",
+            "Closure criteria"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "US-FLINT",
+      "jurisdiction": "Michigan, United States",
+      "sdgTargets": [
+        "3.9",
+        "6.3",
+        "10.3",
+        "16.6",
+        "16.10"
+      ],
+      "observations": [
+        {
+          "id": "FL-01",
+          "source": "FL-OIG18",
+          "fact": "The Inspector General found inadequate treatment after the April 2014 source switch exposed residents to lead, with deficiencies in corrosion control and service-line inventory.",
+          "kind": "official_audit_finding",
+          "predicates": [
+            "ssa:hadApplicableResponsibilityFor",
+            "ssa:signalsPotentialHarm",
+            "ssa:limitsIndependentVerificationOf"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "How did infrastructure and oversight failures contribute to exposure?",
+          "competingExplanations": [
+            "Premises-specific variation",
+            "Other lead sources"
+          ],
+          "requiredEvidence": [
+            "Sampling records",
+            "Service-line inventories",
+            "Exposure reconstruction"
+          ]
+        },
+        {
+          "id": "FL-02",
+          "source": "FL-OIG16",
+          "fact": "The Inspector General found EPA had sufficient information and authority by June 2015; the emergency order followed seven months later in January 2016.",
+          "kind": "official_audit_finding",
+          "predicates": [
+            "ssa:hadDocumentedKnowledgeOf",
+            "ssa:hadCapacityToMitigate",
+            "ssa:remainedUnaddressedAfter",
+            "ssa:continuesDespiteAdverseFinding"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "What actions and obligations applied during the documented delay?",
+          "competingExplanations": [
+            "Interim actions insufficient to resolve risk",
+            "Different institutional responsibilities"
+          ],
+          "requiredEvidence": [
+            "Original management alert",
+            "Chronology",
+            "Order and response evidence"
+          ]
+        },
+        {
+          "id": "FL-03",
+          "source": "FL-OIG18",
+          "fact": "The final audit identified unclear responsibilities, weak risk assessment, communication and oversight as contributing to delayed federal response.",
+          "kind": "official_audit_finding",
+          "predicates": [
+            "ssa:transfersResponsibilityTo",
+            "ssa:requiresIndependentAuditOf",
+            "ssa:requiresNonrecurrenceEvidence"
+          ],
+          "mappingStatus": "candidate",
+          "causalAttribution": "not_established_by_mapping",
+          "question": "Were oversight controls implemented and effective?",
+          "competingExplanations": [
+            "Subsequent effective reform",
+            "Persistent gaps"
+          ],
+          "requiredEvidence": [
+            "Recommendation closure evidence",
+            "Independent follow-up audit"
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "W-COMP-01",
+      "from": "IE-CLARA-FERBANE",
+      "to": "US-FLINT",
+      "predicate": "ssa:differsMateriallyFrom",
+      "basis": "Clara conditional lead connection replacement is an investigation lead, not proof of Flint-like corrosion failures or exposure."
+    },
+    {
+      "id": "W-COMP-02",
+      "from": "IE-AGHANCON-STANDISH",
+      "to": "US-HINKLEY",
+      "predicate": "ssa:supportsPreventativeTransferTo",
+      "basis": "Both motivate source attribution and background assessment; chemical similarity does not establish equivalent exposure or causation."
+    },
+    {
+      "id": "W-COMP-03",
+      "from": "US-FLINT",
+      "to": "AU-ROBODEBT",
+      "predicate": "ssa:supportsPreventativeTransferTo",
+      "basis": "Documented institutional response failures motivate evidence-sensitive escalation and independent review; legal duties and mechanisms differ."
+    },
+    {
+      "id": "W-COMP-04",
+      "from": "US-HINKLEY",
+      "to": "IE-CLARA-FERBANE",
+      "predicate": "ssa:requiresContextualAdaptationFor",
+      "basis": "Transfer independent baseline and source-attribution methods, not US thresholds or conclusions."
+    }
+  ],
+  "existingContext": [
+    {
+      "file": "offaly-chernobyl-1986.json",
+      "relation": "research_context",
+      "qualification": "Separate radiation evidence; no shared exposure asserted."
+    },
+    {
+      "file": "offaly-archival-mappings.json",
+      "relation": "research_context",
+      "qualification": "Historical industrial context; no causal link asserted."
+    },
+    {
+      "file": "robodebt-comparative-case.json",
+      "relation": "research_context",
+      "qualification": "Comparative institutional response only."
+    }
+  ],
+  "futureChecks": [
+    {
+      "id": "W-FC-01",
+      "scope": "IE-CLARA-FERBANE",
+      "acceptance": "Identify the 1971 Dutch company and verify actual operations; no attribution to lead without direct source and pathway evidence.",
+      "status": "not_run"
+    },
+    {
+      "id": "W-FC-02",
+      "scope": "IE-CLARA-FERBANE",
+      "acceptance": "Retrieve original county lead exceedance records, the reported September 2025 measurement, pesticide sampling, locations, units, dates, limits and laboratory provenance.",
+      "status": "not_run"
+    },
+    {
+      "id": "W-FC-03",
+      "scope": "IE-CLARA-FERBANE",
+      "acceptance": "Reconstruct historical supply networks, industrial discharge licences and hydrogeology; distinguish public and private plumbing, treatment and source water.",
+      "status": "not_run"
+    },
+    {
+      "id": "W-FC-04",
+      "scope": "IE-CLARA-FERBANE",
+      "acceptance": "Verify EPA RAL closure grounds, actual lead-line replacement and independent contaminant-specific follow-up.",
+      "status": "not_run"
+    },
+    {
+      "id": "W-FC-05",
+      "scope": "IE-AGHANCON-STANDISH",
+      "acceptance": "Retrieve original GSI assessment, enforcement notices, court findings, monitoring gaps and remediation outcomes; keep resident submissions distinct.",
+      "status": "not_run"
+    },
+    {
+      "id": "W-FC-06",
+      "scope": "US-HINKLEY",
+      "acceptance": "Reconcile source dates, updated background and plume bounds, monitoring independence and remediation status.",
+      "status": "not_run"
+    },
+    {
+      "id": "W-FC-07",
+      "scope": "US-FLINT",
+      "acceptance": "Retrieve full OIG report, order, recommendation follow-up and current independent lead monitoring.",
+      "status": "not_run"
+    },
+    {
+      "id": "W-FC-08",
+      "scope": "ALL",
+      "acceptance": "Reconcile pesticide, lead, chromium and existing Offaly Chernobyl evidence without combining incompatible measurements or inferring individual or cumulative dose.",
+      "status": "not_run"
+    },
+    {
+      "id": "W-FC-09",
+      "scope": "ALL",
+      "acceptance": "Test comparative reasoning on positive and negative examples, alternative sources, missing evidence, scoped correction and protective escalation within authorised boundaries.",
+      "status": "not_run"
+    },
+    {
+      "id": "W-FC-10",
+      "scope": "ALL",
+      "acceptance": "Verify exact source pages visually, semantic mappings, UN indicator definitions, accessible public representations and actual downstream consumption.",
+      "status": "not_run"
+    }
+  ],
+  "decisionBoundary": {
+    "noAutomaticLegalDetermination": true,
+    "noExternalEnforcementAuthority": true,
+    "essentialServicesPreserved": true,
+    "noInferredIndividualExposure": true,
+    "noIntentFromDelay": true
+  },
+  "verificationNote": "Source text retrieved 2026-12-10; PDF screenshot rendering failed. Exact page visual verification and full underlying reports remain outstanding. Prior conversation leads not verified here remain future checks."
+}

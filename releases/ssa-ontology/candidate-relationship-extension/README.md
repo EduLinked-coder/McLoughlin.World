@@ -14,8 +14,12 @@ Run `python scripts/validate_candidate_relationships.py` for structural and refe
 
 ## Cross-domain harm recognition and UN outcomes
 
-[Candidate relationship and SDG mapping register](harm-recognition-un-sdg.json) extends the investigation vocabulary with 59 proposed typed relationships. UN target links express conditional analytical relevance, not equivalence, endorsement or achieved outcomes. Domain/range labels are provisional local types, not released OWL classes. Existing publication and safeguarding boundaries remain unchanged. Synthetic examples are review fixtures, not empirical findings. Existing validation checks structural integrity; definition-level review and case-specific indicator validation remain necessary.
+[Candidate relationship and SDG mapping register](harm-recognition-un-sdg.json) extends the investigation vocabulary with 71 proposed typed relationships. UN target links express conditional analytical relevance, not equivalence, endorsement or achieved outcomes. Domain/range labels are provisional local types, not released OWL classes. Existing publication and safeguarding boundaries remain unchanged. Synthetic examples are review fixtures, not empirical findings. Existing validation checks structural integrity; definition-level review and case-specific indicator validation remain necessary.
 
 ### Comparative public administration case
 
 [Robodebt comparative case](robodebt-comparative-case.json) connects Australian primary-source observations to candidate SSA relationships, UNESCO AI ethics and UN SDG targets. It records ten required future checks with explicit acceptance criteria. The register now contains 71 candidate predicates and 14 SDG targets. These are analytical mappings, not international endorsement, binding law, runtime authority or measured outcome attainment.
+
+### Comparative water and environmental cases
+
+[Water comparative cases](water-comparative-cases.json) maps Clara/Ferbane, Aghancon/Standish, Hinkley and Flint to the existing candidate registry and SDG targets, retaining source distinctions, competing hypotheses, positive evidence, and unresolved leads. Four comparative links include Robodebt. Ten future checks retain explicit acceptance criteria. No individual exposure, cross-case causal equivalence, deliberate concealment or external enforcement authority is inferred. PDF visual verification and full source review remain outstanding.

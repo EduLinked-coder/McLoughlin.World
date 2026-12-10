@@ -78,3 +78,28 @@ assert len({c["id"] for c in rd["futureChecks"]}) == len(rd["futureChecks"])
 assert all(c["acceptance"] and c["status"] in {"not_run", "pass", "fail", "unknown"} for c in rd["futureChecks"])
 assert rd["decisionBoundary"]["noExternalEnforcementAuthority"] is True
 print("Validated Robodebt candidate reference integrity and future-check requirements.")
+
+# Comparative water cases reuse the existing candidate predicate and SDG register.
+water = json.loads((base / "water-comparative-cases.json").read_text(encoding="utf-8"))
+assert water["status"] == "candidate" and water["baseline"] == harm["baseline"]
+water_sources = {s["id"] for s in water["sources"]}
+assert len(water_sources) == len(water["sources"])
+water_case_ids = {c["id"] for c in water["cases"]}
+assert len(water_case_ids) == len(water["cases"])
+observations = [o for c in water["cases"] for o in c["observations"]]
+assert len({o["id"] for o in observations}) == len(observations)
+for c in water["cases"]:
+    assert set(c["sdgTargets"]) <= set(targets)
+for o in observations:
+    assert o["source"] in water_sources and set(o["predicates"]) <= ids
+    assert o["mappingStatus"] == "candidate" and o["causalAttribution"] == "not_established_by_mapping"
+    assert o["question"] and o["competingExplanations"] and o["requiredEvidence"]
+for link in water["comparisons"]:
+    assert {link["from"], link["to"]} <= water_case_ids | {rd["id"]}
+    assert link["predicate"] in ids and link["basis"]
+assert all((base / c["file"]).is_file() and c["qualification"] for c in water["existingContext"])
+assert len({c["id"] for c in water["futureChecks"]}) == len(water["futureChecks"])
+assert all(c["acceptance"] and c["status"] in {"not_run", "pass", "fail", "unknown"} for c in water["futureChecks"])
+assert water["decisionBoundary"]["noExternalEnforcementAuthority"] is True
+assert water["decisionBoundary"]["noInferredIndividualExposure"] is True
+print(f"Validated {len(observations)} candidate water observations and {len(water['comparisons'])} comparative links.")
