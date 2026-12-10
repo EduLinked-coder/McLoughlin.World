@@ -1,0 +1,261 @@
+{
+  "status": "candidate",
+  "baseline": "0.1.0",
+  "sourceLevel": "archival catalogue descriptions; originals not inspected",
+  "sources": [
+    {
+      "ref": "P10",
+      "title": "Records of J. & L. F. Goodbody Ltd.",
+      "publisher": "Offaly County Libraries",
+      "year": 2015
+    },
+    {
+      "ref": "P68",
+      "title": "Records of Robert Perry & Co. (Belmont Mills)",
+      "publisher": "Offaly County Archives Service",
+      "year": 2016
+    }
+  ],
+  "records": [
+    {
+      "reference": "P10/2",
+      "period": "1875",
+      "observation": "Management diary includes employment applicants and discipline.",
+      "evidenceStatus": "catalogued_observation",
+      "candidateConcept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/",
+      "mappingStatus": "proposed",
+      "qualification": "Selection criteria and actual exclusions are not established.",
+      "extractionDimensions": [
+        "Actor",
+        "Contribution",
+        "Value",
+        "Value Return"
+      ],
+      "extractionPattern": "undetermined"
+    },
+    {
+      "reference": "P10/6",
+      "period": "circa 1890",
+      "observation": "Workers contributed to funeral collections administered through the works cashier.",
+      "evidenceStatus": "catalogued_observation",
+      "candidateConcept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/",
+      "mappingStatus": "proposed",
+      "qualification": "Mutual aid is an alternative explanation; disbursements and compulsion are unknown.",
+      "extractionDimensions": [
+        "Actor",
+        "Contribution",
+        "Value",
+        "Value Return"
+      ],
+      "extractionPattern": "undetermined"
+    },
+    {
+      "reference": "P10/8",
+      "period": "1896-01-16",
+      "observation": "A workshop access rule threatened fines or dismissal for unauthorised entry.",
+      "evidenceStatus": "catalogued_observation",
+      "candidateConcept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/",
+      "mappingStatus": "proposed",
+      "qualification": "Safety rationale, enforcement and proportionality require original records.",
+      "extractionDimensions": [
+        "Actor",
+        "Contribution",
+        "Value",
+        "Value Return"
+      ],
+      "extractionPattern": "undetermined"
+    },
+    {
+      "reference": "P10/17",
+      "period": "1915–1935",
+      "observation": "Shareholder correspondence concerns dividend payment arrangements.",
+      "evidenceStatus": "catalogued_observation",
+      "candidateConcept": null,
+      "mappingStatus": "not_asserted",
+      "qualification": "Actual payments and distribution relative to labour contributions require accounts.",
+      "extractionDimensions": [
+        "Actor",
+        "Contribution",
+        "Value",
+        "Value Return"
+      ],
+      "extractionPattern": "undetermined"
+    },
+    {
+      "reference": "P10/29",
+      "period": "1936-04-07",
+      "observation": "Meeting notice proposed capitalising £54,500 of undivided profits.",
+      "evidenceStatus": "catalogued_observation",
+      "candidateConcept": null,
+      "mappingStatus": "not_asserted",
+      "qualification": "Proposal is not proof of execution or unpaid worker entitlements.",
+      "extractionDimensions": [
+        "Actor",
+        "Contribution",
+        "Value",
+        "Value Return"
+      ],
+      "extractionPattern": "undetermined"
+    },
+    {
+      "reference": "P10/42",
+      "period": "undated",
+      "observation": "Map identifies multiple company leaseholds in Clara.",
+      "evidenceStatus": "catalogued_observation",
+      "candidateConcept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/",
+      "mappingStatus": "proposed",
+      "qualification": "Occupancy, employment linkage and eviction terms unknown.",
+      "extractionDimensions": [
+        "Actor",
+        "Contribution",
+        "Value",
+        "Value Return"
+      ],
+      "extractionPattern": "undetermined"
+    },
+    {
+      "reference": "P68/F/1/8",
+      "period": "1913–1917",
+      "observation": "Insurance correspondence concerns compensation claims following workplace accidents.",
+      "evidenceStatus": "catalogued_observation",
+      "candidateConcept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/process-as-obstruction/",
+      "mappingStatus": "proposed",
+      "qualification": "Claims alone do not establish obstruction; examine decisions and payments.",
+      "extractionDimensions": [
+        "Actor",
+        "Contribution",
+        "Value",
+        "Value Return"
+      ],
+      "extractionPattern": "undetermined"
+    },
+    {
+      "reference": "P68/F/1/10",
+      "period": "1923–1942",
+      "observation": "Insurance files include claims for injuries sustained at the mills.",
+      "evidenceStatus": "catalogued_observation",
+      "candidateConcept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/distributed-accountability-collapse/",
+      "mappingStatus": "proposed",
+      "qualification": "Responsibility allocation and actual settlement unknown.",
+      "extractionDimensions": [
+        "Actor",
+        "Contribution",
+        "Value",
+        "Value Return"
+      ],
+      "extractionPattern": "undetermined"
+    },
+    {
+      "reference": "P68/D/9/3",
+      "period": "1950–1990",
+      "observation": "Legal files include compensation claims arising from workplace accidents and fatalities.",
+      "evidenceStatus": "catalogued_observation",
+      "candidateConcept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/distributed-accountability-collapse/",
+      "mappingStatus": "proposed",
+      "qualification": "No individual outcome or legal fault established.",
+      "extractionDimensions": [
+        "Actor",
+        "Contribution",
+        "Value",
+        "Value Return"
+      ],
+      "extractionPattern": "undetermined"
+    },
+    {
+      "reference": "P68/C/1/3",
+      "period": "1946–1949",
+      "observation": "Wage ledger records hours, gross and net earnings and insurance deductions.",
+      "evidenceStatus": "catalogued_observation",
+      "candidateConcept": null,
+      "mappingStatus": "not_asserted",
+      "qualification": "Compare deductions with remittances and benefits; do not assume irregularity.",
+      "extractionDimensions": [
+        "Actor",
+        "Contribution",
+        "Value",
+        "Value Return"
+      ],
+      "extractionPattern": "undetermined"
+    },
+    {
+      "reference": "P68/D/1/11/3",
+      "period": "1875",
+      "observation": "A millwright proposed four-year apprenticeship terms including two solvent guarantors and discretionary wages.",
+      "evidenceStatus": "catalogued_observation",
+      "candidateConcept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/",
+      "mappingStatus": "proposed",
+      "qualification": "Proposal not proof of acceptance, exclusion or coercion.",
+      "extractionDimensions": [
+        "Actor",
+        "Contribution",
+        "Value",
+        "Value Return"
+      ],
+      "extractionPattern": "undetermined"
+    },
+    {
+      "reference": "P68 administrative history",
+      "period": "1865",
+      "observation": "Catalogue describes concentrated mill control in Clara and Perry's subsequent exclusive Belmont operations.",
+      "evidenceStatus": "catalogued_observation",
+      "candidateConcept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/constructive-exclusion/",
+      "mappingStatus": "proposed",
+      "qualification": "Market structure is documented; exclusionary conduct and effects are not established.",
+      "extractionDimensions": [
+        "Actor",
+        "Contribution",
+        "Value",
+        "Value Return"
+      ],
+      "extractionPattern": "undetermined"
+    },
+    {
+      "reference": "P68 scope and content",
+      "period": "2004",
+      "observation": "Catalogue describes disordered records, inconsistent filing and cleaning needs following recovery.",
+      "evidenceStatus": "catalogued_observation",
+      "candidateConcept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/data-disappearance/",
+      "mappingStatus": "proposed",
+      "qualification": "Deterioration and provenance disruption are documented; deliberate destruction is not established.",
+      "extractionDimensions": [
+        "Actor",
+        "Contribution",
+        "Value",
+        "Value Return"
+      ],
+      "extractionPattern": "undetermined"
+    },
+    {
+      "reference": "P68 archival history",
+      "period": "2003–2004",
+      "observation": "Industrial heritage survey identified records and archive was subsequently donated to county library.",
+      "evidenceStatus": "catalogued_observation",
+      "candidateConcept": null,
+      "mappingStatus": "not_asserted",
+      "qualification": "Positive preservation evidence; completeness of recovered archive unknown.",
+      "extractionDimensions": [
+        "Actor",
+        "Contribution",
+        "Value",
+        "Value Return"
+      ],
+      "extractionPattern": "undetermined"
+    },
+    {
+      "reference": "P68 D/3 correspondence, printed p.85",
+      "period": "1924-12-31",
+      "observation": "Correspondence alleges competing firms sought acquisition and closure of Belmont Mills.",
+      "evidenceStatus": "catalogued_allegation",
+      "candidateConcept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/",
+      "mappingStatus": "proposed",
+      "qualification": "Attributed historical allegation only; independent corroboration and outcome required.",
+      "extractionDimensions": [
+        "Actor",
+        "Contribution",
+        "Value",
+        "Value Return"
+      ],
+      "extractionPattern": "undetermined"
+    }
+  ]
+}

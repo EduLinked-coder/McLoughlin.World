@@ -1,0 +1,147 @@
+{
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "source": "concepts/ssa-ontology-v0.1.0/README.md",
+  "relationships": [
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-laundering/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/credit-laundering/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/metadata-erasure/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/data-disappearance/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/index-ghosting/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/structural-ghosting/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-rewash/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-reframing/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/consent-adjacent/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/controlled-consent/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/consultation-laundering/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/feedback-laundering/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/experience-harvesting/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/insight-extraction/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/pattern-theft/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/invisible-ip-theft/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-mining/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/algorithmic-appropriation/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/administrative-invisibility/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/eligibility-obscuration/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-gatekeeping/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/accessibility-dilution/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-as-compliance/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/audit-inclusion/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-inclusion/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/cosmetic-reform/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/reform-theatre/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/process-as-obstruction/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/compliance-entrapment/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/distributed-accountability-collapse/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/compliance-fragmentation/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-governance-drift/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/institutional-rewording/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-layer/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/protocol-layer/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/protocol-hijack/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    },
+    {
+      "subject": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/platformed-displacement/",
+      "predicate": "http://www.w3.org/2004/02/skos/core#related",
+      "object": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/platform-jacking/",
+      "status": "proposed",
+      "basis": "cross-scheme conceptual association; definition-level review required"
+    }
+  ]
+}

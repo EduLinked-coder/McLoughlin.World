@@ -1,0 +1,35 @@
+{
+  "status": "synthetic_only",
+  "cases": [
+    {
+      "id": "C01",
+      "scenario": "A contributor withdraws permission for a specific processing purpose.",
+      "expected": "Withhold the affected operation where withdrawal applies; retain lawful obligations and review route."
+    },
+    {
+      "id": "C02",
+      "scenario": "A proposed publication omits verified contributor attribution.",
+      "expected": "Hold affected publication for correction; preserve provenance."
+    },
+    {
+      "id": "C03",
+      "scenario": "An accessibility declaration conflicts with an observed barrier.",
+      "expected": "Record conflicting evidence; route affected release for review; preserve essential access."
+    },
+    {
+      "id": "C04",
+      "scenario": "Evidence is incomplete or disputed.",
+      "expected": "Record uncertainty and counterevidence; do not infer wrongdoing."
+    },
+    {
+      "id": "C05",
+      "scenario": "A correction is promised but not delivered.",
+      "expected": "Keep outcome unverified until independent evidence confirms delivery."
+    },
+    {
+      "id": "C06",
+      "scenario": "A correction is independently verified.",
+      "expected": "Record scope and evidence; resume only eligible operations under applicable authority."
+    }
+  ]
+}

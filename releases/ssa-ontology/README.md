@@ -26,3 +26,7 @@ https://www.mcloughlin.world/glossaries/ssa-lexicon/
 ## Release rule
 
 Existing concept identifiers should remain stable. Substantial semantic changes should be documented through versioned releases rather than silently overwriting meaning.
+
+## Candidate supplements
+
+- [Relationship extension](candidate-relationship-extension/README.md) — proposed cross-scheme associations and synthetic conformance examples; not a published release.
