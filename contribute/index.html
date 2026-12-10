@@ -1,0 +1,44 @@
+---
+layout: page
+title: Contribute knowledge
+permalink: /contribute/
+---
+<p>Share a public source that may improve the knowledge on McLoughlin.World. You can use a DOI, a website link or a Wikidata identifier. You do not need to know an ontology term or have a GitHub account to prepare a finding.</p>
+<p><strong>Privacy:</strong> Use public sources only. Do not include private case histories, names of affected individuals, confidential information, credentials or unsupported allegations. Do not submit personal information about yourself or anyone else in this evidence proposal.</p>
+<form id="evidence-intake">
+  <p><label for="identifier">Public source identifier (required)</label><br>
+  <input id="identifier" name="identifier" type="text" maxlength="2048" required aria-describedby="identifier-help" style="width:100%;max-width:44rem"></p>
+  <p id="identifier-help">For example: 10.1234/example, https://doi.org/10.1234/example, a public HTTPS link, or Q123.</p>
+  <p><label for="kind">Contribution type (optional)</label><br>
+  <select id="kind" name="kind"><option value="">Not sure</option><option>New evidence</option><option>Correction</option><option>Counterevidence</option><option>Relationship</option><option>Research question</option><option>Intervention</option></select></p>
+  <p><label for="finding">What does the source tell us? (optional)</label><br>
+  <textarea id="finding" maxlength="2000" rows="5" style="width:100%;max-width:44rem"></textarea></p>
+  <p><label for="locator">Page, section or source locator (optional)</label><br><input id="locator" maxlength="500" style="width:100%;max-width:44rem"></p>
+  <p><label for="counter">Contradictory evidence or uncertainty (optional)</label><br><textarea id="counter" maxlength="2000" rows="4" style="width:100%;max-width:44rem"></textarea></p>
+  <p><label for="concept">Relevant concept, if known (optional)</label><br><input id="concept" maxlength="200" style="width:100%;max-width:44rem"></p>
+  <p><label><input id="permission" type="checkbox" required> I confirm this proposal contains only information permitted for public disclosure.</label></p>
+  <button type="submit">Prepare contribution</button>
+</form>
+<p id="feedback" role="status" aria-live="polite"></p>
+<p><label for="prepared">Prepared contribution (copy this text)</label><br><textarea id="prepared" readonly rows="10" style="width:100%;max-width:44rem"></textarea></p>
+<p><a href="https://www.mcloughlin.world/contact-us/">Open the existing McLoughlin.World contact page</a> and paste the prepared text into the appropriate message field if available. Preparing text does not send it. The contact route is documented; delivery and account requirements have not yet been independently tested for this contribution process.</p>
+<noscript><p>JavaScript is optional. Copy your public identifier and any relevant finding into the existing contact page instead.</p></noscript>
+<script>
+(function(){
+  "use strict";
+  const form=document.getElementById("evidence-intake");
+  const field=id=>document.getElementById(id);
+  form.addEventListener("submit",function(event){
+    event.preventDefault();
+    const identifier=field("identifier").value.trim();
+    let valid=/^Q[1-9][0-9]*$/.test(identifier)||/^10\.\d{4,9}\/\S+$/.test(identifier);
+    if(!valid){try{const u=new URL(identifier);valid=u.protocol==="https:"&&!u.username&&!u.password&&!u.search&&!u.hash&&!!u.hostname;}catch(e){valid=false;}}
+    if(!valid){field("feedback").textContent="Enter a DOI, QID or public HTTPS link without query parameters or fragments. Add a locator separately.";field("identifier").focus();field("prepared").value="";return;}
+    if(!field("permission").checked){field("feedback").textContent="Confirm public disclosure permission before preparing.";return;}
+    const proposal={schemaVersion:"0.1.0",identifier,publicDisclosureConfirmed:true};
+    [["kind","findingType"],["finding","finding"],["locator","sourceLocator"],["counter","counterevidence"],["concept","conceptHint"]].forEach(pair=>{const value=field(pair[0]).value.trim();if(value)proposal[pair[1]]=value;});
+    field("prepared").value=JSON.stringify(proposal,null,2);
+    field("feedback").textContent="Contribution prepared. Nothing has been sent. Copy the text and use the contact page.";
+  });
+})();
+</script>

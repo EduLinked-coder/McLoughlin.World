@@ -1,0 +1,78 @@
+{
+  "id": "SSA-PUBLIC-EVIDENCE-INTAKE-001",
+  "version": "0.1.0",
+  "status": "candidate",
+  "purpose": "Low-barrier identifier-first evidence proposals for human and machine contributors.",
+  "entryPage": "contribute/index.html",
+  "submissionRoute": {
+    "kind": "existing_public_contact_page",
+    "url": "https://www.mcloughlin.world/contact-us/",
+    "verification": "existing_documented_route_delivery_not_verified",
+    "method": "manual_copy_and_submit",
+    "authentication": "unknown_until_live_test",
+    "receipt": "contact acknowledgement is not canonical acceptance"
+  },
+  "input": {
+    "required": [
+      "identifier",
+      "publicDisclosureConfirmed"
+    ],
+    "optional": [
+      "finding",
+      "findingType",
+      "sourceLocator",
+      "counterevidence",
+      "conceptHint"
+    ],
+    "identifierTypes": [
+      "DOI",
+      "public HTTPS URL",
+      "Wikidata QID"
+    ],
+    "conceptRequired": false,
+    "ontologyRevisionRequired": false
+  },
+  "limits": {
+    "identifier": 2048,
+    "finding": 2000,
+    "sourceLocator": 500,
+    "counterevidence": 2000,
+    "conceptHint": 200
+  },
+  "processing": [
+    "receive through existing authorised channel",
+    "verify permission and public source retrieval",
+    "normalise identifier and reconcile existing entities and findings",
+    "record authorship, dates, uncertainty and counterevidence",
+    "prepare existing reciprocal-contribution candidate record with exact revision and resolved predicate",
+    "review and submit via existing authorised route",
+    "independently verify receipt and accepted revision"
+  ],
+  "boundaries": {
+    "anonymousPreparation": true,
+    "externalExecution": false,
+    "automaticNetworkSubmission": false,
+    "automaticCrawling": false,
+    "automaticCanonicalPromotion": false,
+    "privateDataAllowed": false,
+    "arbitraryCodeExecution": false,
+    "existingLicenseUnchanged": true
+  },
+  "futureChecks": [
+    {
+      "id": "INTAKE-01",
+      "acceptance": "Verify live contact route, permitted field format, delivery, and whether unauthenticated users can submit; use a clearly labelled authorised test.",
+      "status": "not_run"
+    },
+    {
+      "id": "INTAKE-02",
+      "acceptance": "Resolve DOI, URL and QID samples through existing authorised processing and deduplicate semantically; do not infer that syntactic validity proves identity.",
+      "status": "not_run"
+    },
+    {
+      "id": "INTAKE-03",
+      "acceptance": "Verify accessible keyboard and screen-reader operation and actual source-to-receipt lifecycle.",
+      "status": "not_run"
+    }
+  ]
+}
