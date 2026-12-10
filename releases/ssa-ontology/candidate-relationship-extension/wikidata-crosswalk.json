@@ -1,0 +1,170 @@
+{
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "observed": "2026-12-10",
+  "scope": "Read-only Wikidata identity crosswalk; no external edits or equivalence assertions",
+  "properties": [
+    {
+      "id": "P3548",
+      "label": "Australian Business Number",
+      "source": "https://www.wikidata.org/wiki/Property:P3548",
+      "status": "retrieved",
+      "constraint": "External identifier; coverage incomplete; verify against source registry"
+    },
+    {
+      "id": "P10081",
+      "label": "Australian Charities and Not-for-profits Register Charity ID",
+      "source": "https://www.wikidata.org/wiki/Property:P10081",
+      "status": "retrieved",
+      "constraint": "External identifier; coverage incomplete; verify against source registry"
+    }
+  ],
+  "bindings": [
+    {
+      "qid": "Q7569827",
+      "label": "Southern Cross Catholic College",
+      "caseFile": "redcliffe-institutional-identity-case.json",
+      "localRef": "RE-01",
+      "relation": "institution_identity_candidate",
+      "source": "https://www.wikidata.org/wiki/Q7569827",
+      "retrievalStatus": "retrieved",
+      "mappingStatus": "candidate"
+    },
+    {
+      "qid": "Q5767273",
+      "label": "Hinkley groundwater contamination",
+      "caseFile": "water-comparative-cases.json",
+      "localRef": "US-HINKLEY",
+      "relation": "event_identity_candidate",
+      "source": "https://www.wikidata.org/wiki/Q5767273",
+      "retrievalStatus": "retrieved",
+      "mappingStatus": "candidate"
+    },
+    {
+      "qid": "Q141921559",
+      "label": "Prygodicz v Commonwealth of Australia (Robodebt settlement)",
+      "caseFile": "robodebt-comparative-case.json",
+      "localRef": "AU-ROBODEBT",
+      "relation": "related_legal_case_not_event",
+      "source": "https://www.wikidata.org/wiki/Q141921559",
+      "retrievalStatus": "retrieved",
+      "mappingStatus": "candidate"
+    },
+    {
+      "qid": "Q119462003",
+      "label": "Accountability and justice: why we need a Royal Commission into Robodebt",
+      "caseFile": "robodebt-comparative-case.json",
+      "localRef": "AU-ROBODEBT",
+      "relation": "related_report_not_event",
+      "source": "https://www.wikidata.org/wiki/Q119462003",
+      "retrievalStatus": "retrieved",
+      "mappingStatus": "candidate"
+    },
+    {
+      "qid": "Q37704960",
+      "label": "Flint Water Crisis: What Happened and Why?",
+      "caseFile": "water-comparative-cases.json",
+      "localRef": "US-FLINT",
+      "relation": "related_article_not_event",
+      "source": "https://www.wikidata.org/wiki/Q37704960",
+      "retrievalStatus": "retrieved",
+      "mappingStatus": "candidate"
+    }
+  ],
+  "unresolved": [
+    {
+      "localRef": "IE-CLARA-FERBANE",
+      "candidateQid": "Q5953835",
+      "status": "retrieval_failed",
+      "reason": "Direct page not accessible through current web route; no inference of absence"
+    },
+    {
+      "localRef": "UNITING",
+      "candidateQid": "Q136717334",
+      "status": "not_equated",
+      "reason": "Trust association label differs from grant recipient; exact ABN and governance reconciliation required",
+      "source": "https://www.wikidata.org/wiki/Q136717334"
+    },
+    {
+      "localRef": "AU-ROBODEBT",
+      "status": "event_identity_unresolved",
+      "reason": "Related legal and legislative records located; follow main-subject statements to resolve event QID"
+    },
+    {
+      "localRef": "US-FLINT",
+      "status": "event_identity_unresolved",
+      "reason": "Related scientific records located; follow subject statements rather than equating article with event"
+    }
+  ],
+  "discoveryProtocol": {
+    "order": [
+      "native_identifier",
+      "historical_alias",
+      "multilingual_label",
+      "related_institution",
+      "geography_and_time",
+      "source_document_identifier",
+      "subject_and_inverse_relationship"
+    ],
+    "bounded": true,
+    "visitedKey": "QID or source-native identifier",
+    "recordQueryAndResult": true,
+    "missingResultMeansNonexistence": false,
+    "nameSimilarityMeansIdentity": false,
+    "relatedEntityMeansEquivalence": false,
+    "privateDataExcluded": true,
+    "publicationAuthorityGranted": false
+  },
+  "futureChecks": [
+    {
+      "id": "WD-FC-01",
+      "acceptance": "Resolve grant recipients by P3548/P10081 and verify registry identity at award date.",
+      "status": "not_run"
+    },
+    {
+      "id": "WD-FC-02",
+      "acceptance": "Resolve historical predecessor schools via official records, aliases and qualified succession; do not infer liability.",
+      "status": "not_run"
+    },
+    {
+      "id": "WD-FC-03",
+      "acceptance": "Follow subject statements from legal and scientific works to event QIDs; preserve type distinctions.",
+      "status": "not_run"
+    },
+    {
+      "id": "WD-FC-04",
+      "acceptance": "Resolve Clara and Offaly geographic identities and distinct institutional identities.",
+      "status": "not_run"
+    },
+    {
+      "id": "WD-FC-05",
+      "acceptance": "Resolve SDG target and indicator identities with official UN sources.",
+      "status": "not_run"
+    },
+    {
+      "id": "WD-FC-06",
+      "acceptance": "Reconcile candidate predicates with existing standards without minting duplicates.",
+      "status": "not_run"
+    },
+    {
+      "id": "WD-FC-07",
+      "acceptance": "Identify independently sourced public facts eligible for Wikidata review.",
+      "status": "not_run"
+    },
+    {
+      "id": "WD-FC-08",
+      "acceptance": "Verify multilingual labels and temporal qualifiers.",
+      "status": "not_run"
+    },
+    {
+      "id": "WD-FC-09",
+      "acceptance": "Apply Wikidata notability, sourcing, property and approval requirements before any external write.",
+      "status": "not_run"
+    },
+    {
+      "id": "WD-FC-10",
+      "acceptance": "Verify downstream discoverability separately from actual adoption or harm prevention.",
+      "status": "not_run"
+    }
+  ]
+}

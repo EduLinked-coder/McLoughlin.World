@@ -162,3 +162,18 @@ assert len({c["id"] for c in grant["futureChecks"]}) == len(grant["futureChecks"
 assert all(c["acceptance"] and c["status"] in {"not_run","pass","fail","unknown"} for c in grant["futureChecks"])
 assert grant["decisionBoundary"]["noAffiliationBasedExclusion"] is True
 print("Validated Australian grant access candidate references.")
+
+# Wikidata crosswalk: typed candidate references, not owl:sameAs or publication authority.
+wd = json.loads((base / "wikidata-crosswalk.json").read_text(encoding="utf-8"))
+assert wd["baseline"] == harm["baseline"] and wd["status"] == "candidate"
+assert len({b["qid"] for b in wd["bindings"]}) == len(wd["bindings"])
+for b in wd["bindings"]:
+    assert re.fullmatch(r"Q[1-9][0-9]*", b["qid"])
+    assert b["source"] == "https://www.wikidata.org/wiki/" + b["qid"]
+    assert b["mappingStatus"] == "candidate" and b["retrievalStatus"] == "retrieved"
+    assert (base / b["caseFile"]).is_file() and b["localRef"] and b["relation"]
+assert all(re.fullmatch(r"P[1-9][0-9]*", p["id"]) for p in wd["properties"])
+assert wd["discoveryProtocol"]["missingResultMeansNonexistence"] is False
+assert wd["discoveryProtocol"]["publicationAuthorityGranted"] is False
+assert len({c["id"] for c in wd["futureChecks"]}) == len(wd["futureChecks"])
+print("Validated Wikidata candidate crosswalk structure; no external edits authorised.")

@@ -35,3 +35,7 @@ Run `python scripts/validate_candidate_relationships.py` for structural and refe
 ### Australian public funding access
 
 [Grant access and affiliation case](australian-grant-access-case.json) records a bounded sample of six opportunities/programs, nine award records, five organisational classifications and ten future checks. Affiliation is a descriptive governance characteristic, not evidence of wrongdoing or grounds for exclusion. Unknowns, mixed selection processes, approval/payment distinctions and comparable counterexamples are retained. No national religious funding share is inferred.
+
+### Wikidata interoperability
+
+[Candidate Wikidata crosswalk](wikidata-crosswalk.json) records five retrieved entity/work references, two external identifier properties, unresolved identity checks and bounded multidirectional discovery. Related works are not event equivalents. No result is not nonexistence. External publication requires independently verified source authority and applicable Wikidata review; this file grants no edit authority.
