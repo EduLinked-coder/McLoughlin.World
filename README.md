@@ -203,3 +203,7 @@ For voluntary, authorised contributors: [contribution instructions](releases/ssa
 ## Distributed public knowledge discovery (candidate)
 
 [Source-side DOKS v0.3 discovery binding](releases/ssa-ontology/candidate-relationship-extension/doks-discovery-binding.jsonld) preserves the existing DOKS website and ontology identities and points to existing authority, verification, identity-resolution and contribution resources. This is a discovery lead, not independent unauthenticated admission, live-site publication or a licence grant. The restricted DOKS working package is not published here.
+
+## Contribute a public source
+
+[Prepare a DOI, URL or QID contribution](contribute/index.html) using the [identifier-first intake contract](releases/ssa-ontology/candidate-relationship-extension/public-evidence-intake.json). This candidate page prepares text locally for manual submission through the existing contact page. No automatic submission, crawling or execution access is enabled. The website publication and contact delivery must be verified separately.

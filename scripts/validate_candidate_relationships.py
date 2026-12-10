@@ -283,3 +283,15 @@ assert doks["admission"]["publicExportAdmitted"] is False
 assert doks["boundaries"]["sourceAuthorityTransfers"] is False
 assert doks["boundaries"]["privatePackageDisclosure"] is False
 print("Validated candidate DOKS source-side discovery references.")
+
+# Identifier-first public evidence preparation; no external automation.
+intake = json.loads((base / "public-evidence-intake.json").read_text(encoding="utf-8"))
+assert intake["status"] == "candidate"
+assert set(intake["input"]["required"]) == {"identifier", "publicDisclosureConfirmed"}
+assert intake["input"]["conceptRequired"] is False
+assert intake["input"]["ontologyRevisionRequired"] is False
+assert intake["submissionRoute"]["method"] == "manual_copy_and_submit"
+assert all(intake["boundaries"][k] is False for k in ("externalExecution", "automaticNetworkSubmission", "automaticCrawling", "automaticCanonicalPromotion", "privateDataAllowed"))
+assert (root / intake["entryPage"]).is_file()
+assert reciprocal["publicIntake"]["existingCanonicalCandidateValidationRetained"] is True
+print("Validated candidate identifier-first intake references.")

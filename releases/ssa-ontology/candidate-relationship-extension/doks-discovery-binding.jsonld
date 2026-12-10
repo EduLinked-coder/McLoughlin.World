@@ -78,6 +78,14 @@
     {
       "path": "releases/ssa-ontology/candidate-relationship-extension/procedural-access.json",
       "role": "accessibility_research"
+    },
+    {
+      "path": "releases/ssa-ontology/candidate-relationship-extension/public-evidence-intake.json",
+      "role": "identifier_first_evidence_intake"
+    },
+    {
+      "path": "contribute/index.html",
+      "role": "human_and_machine_contribution_preparation"
     }
   ],
   "admission": {
@@ -126,6 +134,11 @@
     {
       "id": "DOKS-MW-04",
       "acceptance": "Verify authorised contribution receipt and subsequent consumption separately.",
+      "status": "not_run"
+    },
+    {
+      "id": "DOKS-MW-05",
+      "acceptance": "Verify identifier-first intake via existing contact channel and governed reconciliation; no autonomous crawling or open execution required.",
       "status": "not_run"
     }
   ]
