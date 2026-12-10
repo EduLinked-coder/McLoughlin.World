@@ -4255,7 +4255,31 @@
     "canonicalReleasePromotion": false,
     "composition": {
       "function": "assess_pathway_outcome",
-      "rule": "Requires procedural access before recording scoped outcome; does not prove supplied facts."
+      "rule": "Requires procedural access before recording scoped outcome; does not prove supplied facts.",
+      "composedFunction": "assess_composed_access",
+      "inputContract": {
+        "scopeMatched": "Explicit boolean attestation of same scoped pathway and evidence revision; not independently verified by evaluator.",
+        "access": "Existing assess_pathway_outcome input",
+        "protection": "Existing assess input"
+      },
+      "outputContract": {
+        "status": [
+          "retain_unresolved_verify_scope",
+          "retain_unresolved",
+          "retain_protective_review",
+          "recommend_scoped_closure_review"
+        ],
+        "pathway": "Separate access advisory result",
+        "protection": "Separate protective advisory result",
+        "predicateAssertions": [],
+        "externalActionAuthority": false
+      },
+      "consumerFixtures": [
+        "heritage-realised-access-case.json",
+        "procedural-access.json"
+      ],
+      "validation": "scripts/validate_candidate_relationships.py",
+      "boundary": "Synthetic consumer fixtures do not establish external adoption, consent, actual access or harm remediation."
     },
     "typePolicy": {
       "status": "candidate_definitions_reconciled",
