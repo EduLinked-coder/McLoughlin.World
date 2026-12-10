@@ -1,15 +1,15 @@
 {
   "status": "candidate",
   "baseline": "0.1.0",
-  "sourceLevel": "secondary transcription from supplied screenshots; original table not independently verified",
+  "sourceLevel": "Original report tables visually inspected; narrative summary records retain separate verification status",
   "sources": [
     {
       "ref": "RPII-1987",
       "title": "Chernobyl, its Effect on Ireland",
       "year": 1987,
       "url": "https://www.epa.ie/publications/compliance--enforcement/radiation/RPII_Report_Chernobyl_Effect_Ireland.pdf",
-      "locator": "Appendix 3, printed page 39 (reported locator)",
-      "verification": "original PDF located; page rendering failed"
+      "locator": "Appendices 3, 5, 6, 7; printed pp. 39, 46, 48–52",
+      "verification": "Original supplied PDF rendered and table rows visually inspected 2026-12-10"
     },
     {
       "ref": "EPA-CHERNOBYL",
@@ -25,31 +25,41 @@
     "columns": [
       "date",
       "iodine-131",
-      "caesium-137"
+      "caesium-137",
+      "caesium-134",
+      "total-caesium"
     ],
     "rows": [
       [
         "1986-05-06",
         129,
-        null
+        214,
+        111,
+        325
       ],
       [
         "1986-05-07",
         76,
-        203
+        203,
+        111,
+        314
       ],
       [
         "1986-05-13",
         24,
-        168
+        166,
+        86,
+        252
       ],
       [
         "1986-05-18",
         8,
-        111
+        111,
+        55,
+        166
       ]
     ],
-    "missingValueMeaning": "reported not measured; verify original notation",
+    "missingValueMeaning": "No missing values in these Offaly milk rows; preserve ND and NM separately in other source rows.",
     "visualisation": {
       "type": "line with observed point markers",
       "x": "date",
@@ -57,7 +67,12 @@
       "dateSpacing": "proportional",
       "missing": "omit; never zero",
       "interpolation": "straight connecting segments, not measurements"
-    }
+    },
+    "verification": "Original Appendix 3 p39 visually inspected; all four total-Cs sums reconcile.",
+    "corrections": [
+      "May 6 Cs-137 previously null; corrected to 214",
+      "May 13 Cs-137 previously 168; corrected to 166"
+    ]
   },
   "records": [
     {
@@ -72,8 +87,8 @@
     {
       "reference": "RPII-1987 Appendix 3 p.39",
       "period": "1986-05-06/1986-05-18",
-      "observation": "Supplied transcription reports iodine-131 and caesium-137 activity concentrations in Offaly milk.",
-      "evidenceStatus": "secondary_transcription_pending_primary_verification",
+      "observation": "Original report records iodine-131, caesium-137 and caesium-134 activity concentrations in Offaly milk.",
+      "evidenceStatus": "primary_table_visually_verified",
       "candidateConcept": null,
       "mappingStatus": "not_asserted",
       "qualification": "Environmental contamination does not establish individual ingestion, dose, illness or institutional wrongdoing."
@@ -132,5 +147,122 @@
       "requiredEvidence": "Original sample register, archival inventories, retention and access records; absence from a search is not evidence of deletion."
     }
   ],
-  "releaseGate": "Verify original table headings, dates, units, locations, radionuclides and missing notation before publication. No individual health or legal findings; no new ontology identifiers or external equivalences asserted."
+  "releaseGate": "Original Offaly food table transcription checked; narrative locators, scientific interpretation, semantic review and publication approval remain separate. No individual health or legal findings.",
+  "additionalDatasets": [
+    {
+      "matrix": "cabbage",
+      "unit": "Bq/kg",
+      "locator": "Appendix 5 p46",
+      "columns": [
+        "period",
+        "iodine-131",
+        "caesium-137",
+        "caesium-134",
+        "ruthenium-103"
+      ],
+      "rows": [
+        [
+          "1986-05-12/1986-05-15",
+          46,
+          84,
+          38,
+          80
+        ]
+      ],
+      "place": "County Offaly",
+      "verification": "primary_table_visually_verified"
+    },
+    {
+      "matrix": "lamb",
+      "unit": "Bq/kg",
+      "quantity": "mean activity concentration and total-Cs range",
+      "locator": "Appendix 6 pp48–49",
+      "columns": [
+        "period",
+        "samples",
+        "caesium-137",
+        "caesium-134",
+        "total-caesium",
+        "total-caesium-range"
+      ],
+      "rows": [
+        [
+          "1986-05/1986-06",
+          4,
+          232,
+          118,
+          350,
+          "215–507"
+        ],
+        [
+          "1986-07/1986-08",
+          2,
+          184,
+          86,
+          270,
+          "198–347"
+        ],
+        [
+          "1986-09/1986-10",
+          2,
+          15,
+          8,
+          23,
+          "15–30"
+        ]
+      ],
+      "place": "County Offaly",
+      "verification": "primary_table_visually_verified"
+    },
+    {
+      "matrix": "beef",
+      "unit": "Bq/kg",
+      "quantity": "mean activity concentration and total-Cs range",
+      "locator": "Appendix 7 pp50–52",
+      "columns": [
+        "period",
+        "samples",
+        "caesium-137",
+        "caesium-134",
+        "total-caesium",
+        "total-caesium-range"
+      ],
+      "rows": [
+        [
+          "1986-07",
+          8,
+          65,
+          31,
+          96,
+          "45–221"
+        ],
+        [
+          "1986-08",
+          2,
+          47,
+          22,
+          69,
+          "45–92"
+        ],
+        [
+          "1986-09",
+          8,
+          14,
+          7,
+          21,
+          "ND–31"
+        ],
+        [
+          "1986-10",
+          2,
+          25,
+          13,
+          38,
+          "16–58"
+        ]
+      ],
+      "place": "County Offaly",
+      "verification": "primary_table_visually_verified"
+    }
+  ]
 }
