@@ -11,3 +11,7 @@ Run `python scripts/validate_candidate_relationships.py` for structural and refe
 - `offaly-chernobyl-1986.json`: candidate environmental monitoring evidence.
 - `ireland-thyroid-cancer-1994-2019.json`: national epidemiological context, not an exposure attribution.
 - `case-study-investigation-bindings.json`: source-linked investigation lenses, competing explanations and evidence requirements. These candidate relations do not change published concept definitions.
+
+## Cross-domain harm recognition and UN outcomes
+
+[Candidate relationship and SDG mapping register](harm-recognition-un-sdg.json) extends the investigation vocabulary with 59 proposed typed relationships. UN target links express conditional analytical relevance, not equivalence, endorsement or achieved outcomes. Domain/range labels are provisional local types, not released OWL classes. Existing publication and safeguarding boundaries remain unchanged. Synthetic examples are review fixtures, not empirical findings. Existing validation checks structural integrity; definition-level review and case-specific indicator validation remain necessary.

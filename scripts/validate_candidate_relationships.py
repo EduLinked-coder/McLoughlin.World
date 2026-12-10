@@ -44,3 +44,24 @@ for row in cases["caseQuestions"]:
     assert row["status"] == "unanswered"
 assert len({(r["caseFile"], r["reference"], r["concept"]) for r in cases["bindings"]}) == len(cases["bindings"])
 print(f"Validated {len(cases['bindings'])} candidate investigation bindings; no causal findings asserted.")
+
+
+# Cross-domain candidate relationships and contextual UN target mappings.
+harm = json.loads((base / "harm-recognition-un-sdg.json").read_text(encoding="utf-8"))
+assert harm["baseline"] == "0.1.0" and harm["status"] == "candidate"
+targets = {t["id"]: t for t in harm["targets"]}
+assert len(targets) == len(harm["targets"])
+for target, item in targets.items():
+    assert re.fullmatch(r"\d+\.\d+", target)
+    assert item["source"] == "https://sdgs.un.org/goals/goal" + target.split(".")[0]
+ids = {r["id"] for r in harm["relationships"]}
+assert len(ids) == len(harm["relationships"])
+for row in harm["relationships"]:
+    assert row["id"].startswith("ssa:") and row["domain"] and row["range"]
+    assert row["definition"] and row["requiredEvidence"]
+    assert row["status"] == "candidate" and row["inference"] == "investigate_or_assess_only"
+    assert row["sdgTargets"] and all(t["target"] in targets and t["relation"] == "potential_relevance_when_context_matches" for t in row["sdgTargets"])
+assert harm["decisionBoundary"]["externalShutdownAuthority"] is False
+assert harm["decisionBoundary"]["consequentialActionRequiresApplicableAuthority"] is True
+assert all(e["predicate"] in ids and e["scenario"] and e["expected"] for e in harm["examples"])
+print(f"Validated {len(ids)} harm-recognition candidates and {len(targets)} UN target references; semantic review remains required.")
