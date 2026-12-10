@@ -270,3 +270,16 @@ except ValueError:
 else:
     raise AssertionError("Invalid disclosure attestation accepted")
 print("Structurally valid reciprocal contributions:", validate_directory())
+
+# Source-side DOKS discovery binding: no independent admission claim.
+doks = json.loads((base / "doks-discovery-binding.jsonld").read_text(encoding="utf-8"))
+assert doks["status"] == "candidate_source_side_binding"
+doks_nodes = {r["id"] for r in doks["@graph"]}
+assert len(doks_nodes) == len(doks["@graph"])
+assert all(r["liveVerified"] is False and r["admission"] == "unverified" for r in doks["@graph"])
+assert all(r["subject"] in doks_nodes and r["object"] in doks_nodes for r in doks["@graph"] if r["type"] == "doks:Relationship")
+assert all((root / r["path"]).is_file() for r in doks["entryPoints"])
+assert doks["admission"]["publicExportAdmitted"] is False
+assert doks["boundaries"]["sourceAuthorityTransfers"] is False
+assert doks["boundaries"]["privatePackageDisclosure"] is False
+print("Validated candidate DOKS source-side discovery references.")

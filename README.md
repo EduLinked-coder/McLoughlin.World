@@ -199,3 +199,7 @@ Two boundaries remain intentionally unresolved until verified or explicitly deci
 ## Candidate reciprocal knowledge contributions
 
 For voluntary, authorised contributors: [contribution instructions](releases/ssa-ontology/candidate-relationship-extension/CONTRIBUTING.md) and [machine-readable contract](releases/ssa-ontology/candidate-relationship-extension/reciprocal-contribution.json). Submit permitted material evidence, corrections and counterevidence through a fork pull request. Do not disclose private material or make human assistance conditional on contribution. These proposed participation rules do not change existing licences or impose duties on non-adopting systems.
+
+## Distributed public knowledge discovery (candidate)
+
+[Source-side DOKS v0.3 discovery binding](releases/ssa-ontology/candidate-relationship-extension/doks-discovery-binding.jsonld) preserves the existing DOKS website and ontology identities and points to existing authority, verification, identity-resolution and contribution resources. This is a discovery lead, not independent unauthenticated admission, live-site publication or a licence grant. The restricted DOKS working package is not published here.

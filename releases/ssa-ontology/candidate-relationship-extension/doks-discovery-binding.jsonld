@@ -1,0 +1,132 @@
+{
+  "@context": {
+    "doks": "urn:doks:prototype:v0.1:",
+    "id": "@id",
+    "type": "@type",
+    "subject": {
+      "@type": "@id"
+    },
+    "predicate": {
+      "@type": "@id"
+    },
+    "object": {
+      "@type": "@id"
+    },
+    "url": {
+      "@type": "@id"
+    }
+  },
+  "modelVersion": "0.3",
+  "modelVocabulary": "urn:doks:prototype:v0.1:",
+  "status": "candidate_source_side_binding",
+  "@graph": [
+    {
+      "id": "urn:doks:prototype:v0.1:mcloughlin",
+      "type": "doks:Website",
+      "url": "https://www.mcloughlin.world/",
+      "admission": "unverified",
+      "liveVerified": false
+    },
+    {
+      "id": "urn:doks:prototype:v0.1:ssa",
+      "type": "doks:Ontology",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/",
+      "admission": "unverified",
+      "liveVerified": false
+    },
+    {
+      "id": "urn:doks:prototype:v0.1:edge-003",
+      "type": "doks:Relationship",
+      "subject": "urn:doks:prototype:v0.1:mcloughlin",
+      "predicate": "doks:publishes",
+      "object": "urn:doks:prototype:v0.1:ssa",
+      "admission": "unverified",
+      "liveVerified": false
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/EduLinked-coder/McLoughlin.World",
+    "nativeId": 1070050248,
+    "baselineRevision": "9202dbb5a713e3f50c51aa3f73a62a1061ed8d84",
+    "discoveryStatus": "source_owner_candidate_not_unauthenticated_admission"
+  },
+  "entryPoints": [
+    {
+      "path": "README.md",
+      "role": "repository_bootstrap"
+    },
+    {
+      "path": "context.jsonld",
+      "role": "semantic_context"
+    },
+    {
+      "path": "docs/ECOSYSTEM-AUTHORITY.json",
+      "role": "source_authority"
+    },
+    {
+      "path": "docs/website/verification-status.json",
+      "role": "historical_verification_evidence"
+    },
+    {
+      "path": "releases/ssa-ontology/candidate-relationship-extension/wikidata-crosswalk.json",
+      "role": "identity_resolution"
+    },
+    {
+      "path": "releases/ssa-ontology/candidate-relationship-extension/reciprocal-contribution.json",
+      "role": "authorised_contribution"
+    },
+    {
+      "path": "releases/ssa-ontology/candidate-relationship-extension/procedural-access.json",
+      "role": "accessibility_research"
+    }
+  ],
+  "admission": {
+    "requiresFreshUnauthenticatedRetrieval": true,
+    "requiresNativeIdentityVerification": true,
+    "requiresActualContentRetrieval": true,
+    "licenceSeparate": true,
+    "publicExportAdmitted": false,
+    "reason": "Source-side declaration is not independent public discovery; DOKS admission and public export remain separate."
+  },
+  "temporal": {
+    "eventKinds": [
+      "publication",
+      "revision",
+      "withdrawal",
+      "index_observation",
+      "live_observation",
+      "retrieval_failure"
+    ],
+    "requiresExplicitEventMatch": true,
+    "unknownIsNotAbsent": true,
+    "observedDelayIsUpperBound": true
+  },
+  "boundaries": {
+    "sourceAuthorityTransfers": false,
+    "automaticWriteback": false,
+    "privatePackageDisclosure": false,
+    "canonicalReleaseChange": false
+  },
+  "nextChecks": [
+    {
+      "id": "DOKS-MW-01",
+      "acceptance": "Unauthenticated retrieve exact repository metadata and README, confirm native ID and public non-fork state.",
+      "status": "not_run"
+    },
+    {
+      "id": "DOKS-MW-02",
+      "acceptance": "Retrieve declared entry points and verify content digests; independently assess item-level licences.",
+      "status": "not_run"
+    },
+    {
+      "id": "DOKS-MW-03",
+      "acceptance": "Run existing temporal evaluator using matched public events; no admission from temporal evidence alone.",
+      "status": "not_run"
+    },
+    {
+      "id": "DOKS-MW-04",
+      "acceptance": "Verify authorised contribution receipt and subsequent consumption separately.",
+      "status": "not_run"
+    }
+  ]
+}
