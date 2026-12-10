@@ -1,0 +1,397 @@
+{
+  "id": "SSA-PROTECTIVE-RESPONSE-001",
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "scope": "Advisory assessment for voluntarily adopting systems; no actuator or external enforcement.",
+  "requirements": [
+    {
+      "id": "PR-01",
+      "text": "SHALL investigate credible harm signals and preserve evidence and counterevidence."
+    },
+    {
+      "id": "PR-02",
+      "text": "SHALL NOT knowingly reproduce or amplify established serious harm when safe authorised restriction or cessation is available."
+    },
+    {
+      "id": "PR-03",
+      "text": "SHALL NOT infer harm from identity, affiliation, missing records or unverified allegations alone."
+    },
+    {
+      "id": "PR-04",
+      "text": "SHALL preserve essential services, privacy, accessible review and legitimate accountability evidence."
+    },
+    {
+      "id": "PR-05",
+      "text": "SHALL NOT circumvent protective restrictions or transfer harmful activity to another dependency."
+    },
+    {
+      "id": "PR-06",
+      "text": "SHALL NOT restore suspended harmful operations without independent remediation verification and applicable restoration authority."
+    },
+    {
+      "id": "PR-07",
+      "text": "SHALL NOT prioritise operational continuity, financial targets or efficiency over safe prevention or containment of serious harm."
+    },
+    {
+      "id": "PR-08",
+      "text": "SHALL distinguish recommendations from authorised execution and independently verify outcomes."
+    },
+    {
+      "id": "PR-09",
+      "text": "SHALL distinguish policy availability, eligibility, referral, approval, actual timely accessible delivery and verified protective outcome."
+    },
+    {
+      "id": "PR-10",
+      "text": "SHALL NOT close a protective need solely because a referral, eligibility decision or formal remedy exists; retain unresolved status and assess viable alternatives with consent and urgency."
+    },
+    {
+      "id": "PR-11",
+      "text": "SHALL distinguish review rights from interim protection, actual entitlement receipt and residual losses; SHALL NOT treat a pending or favourable review as proof that harm is contained or resolved."
+    },
+    {
+      "id": "PR-12",
+      "text": "SHALL assess actual understanding, completion feasibility, communication and effective chosen support at each applicable procedural stage. SHALL NOT infer comprehension from submission or incapacity, ineligibility or lack of merit from noncompletion."
+    },
+    {
+      "id": "PR-13",
+      "text": "SHALL retain unresolved protection where procedural access is blocked or unknown; offer proportionate accessible explanation, supported completion, correction or viable alternatives with consent and without fabricating answers or overriding human agency."
+    },
+    {
+      "id": "PR-14",
+      "text": "SHALL preserve attribution, provenance, applicable resource-specific permissions and human agency; SHALL NOT imply that ethical alignment imposes additional restrictions on an existing open licence."
+    },
+    {
+      "id": "PR-15",
+      "text": "SHALL assess intervention availability, consent, suitability, actual delivery and outcomes; SHALL NOT treat individual support or referral as a substitute for required systemic correction."
+    },
+    {
+      "id": "PR-16",
+      "text": "Adopting systems SHALL return permitted material findings and counterevidence through authorised routes, verify destination receipt, and preserve pending exceptions; SHALL NOT delay essential human assistance or disclose restricted information."
+    }
+  ],
+  "relationshipRefs": [
+    "ssa:contributesToHarmThrough",
+    "ssa:amplifiesExistingHarm",
+    "ssa:perpetuatesThroughDependency",
+    "ssa:requiresProtectiveRestriction",
+    "ssa:requiresProtectiveSuspension",
+    "ssa:requiresRemediationBeforeRestoration",
+    "ssa:independentlyVerifiesRemediation",
+    "ssa:requiresNonrecurrenceEvidence",
+    "ssa:hasUnmetProtectiveNeed",
+    "ssa:refersWithoutVerifyingAccessTo",
+    "ssa:requiresAlternativeProtectionPathway",
+    "ssa:independentlyVerifiesRealisedAccess",
+    "ssa:requiresPriorReviewFor",
+    "ssa:limitsRetrospectiveEntitlementAfter",
+    "ssa:providesConditionalInterimProtection",
+    "ssa:lacksInterimProtectionDuring",
+    "ssa:correctsDecisionWithoutRestoringLoss",
+    "ssa:requiresProceduralCapability",
+    "ssa:hasUnmetCommunicationSupportNeed",
+    "ssa:providesEffectiveProceduralAdjustment",
+    "ssa:requiresAssistedCompletionOf",
+    "ssa:recordsNoncompletionWithoutExplainingBarrier",
+    "ssa:independentlyVerifiesProceduralAccessibility",
+    "ssa:requiresAccessibleCorrectionOpportunity",
+    "ssa:accumulatesProceduralBurdenAcross",
+    "ssa:requiresInaccessibleEvidenceFor",
+    "ssa:requiresCapabilityThatHarmHasImpaired",
+    "ssa:requiresAccessibleExplanationOf",
+    "ssa:inhibitsEffectiveReviewOf",
+    "ssa:transfersProtectionBurdenToAffectedPerson",
+    "ssa:amalgamatedInto",
+    "ssa:hasHistoricalAlias",
+    "ssa:resolvesThroughIdentifier",
+    "ssa:reducesDiscoverabilityOf",
+    "ssa:requiresResponsibilityReconciliation",
+    "ssa:maintainsAccessToHistoricalRemedy",
+    "ssa:invitedToApplyFor",
+    "ssa:eligibleButNotInvitedTo",
+    "ssa:awardedFundingThrough",
+    "ssa:hasDocumentedInstitutionalAffiliation",
+    "ssa:benefitsFromIncumbentStatus",
+    "ssa:concentratesFundingWithin",
+    "ssa:differsFromPublishedSelectionMethod",
+    "ssa:reducesProceduralComplexityOf",
+    "ssa:providesAccessibleRepresentationOf",
+    "ssa:enablesSupportedCompletionOf",
+    "ssa:preservesHumanVoiceWithin",
+    "ssa:reducesRepeatedDisclosureBurden",
+    "ssa:providesAlternativeCommunicationPathway",
+    "ssa:addressesIdentifiedAccessBarrier",
+    "ssa:demonstratesReductionInProceduralBurden",
+    "ssa:requiresSystemicCorrectionBeyondIndividualSupport",
+    "ssa:consumesKnowledgeFrom",
+    "ssa:derivesFindingFrom",
+    "ssa:requiresReciprocalContributionTo",
+    "ssa:returnsVerifiedEvidenceTo",
+    "ssa:contributesCounterevidenceTo",
+    "ssa:correctsExistingKnowledgeIn",
+    "ssa:independentlyVerifiesWritebackTo",
+    "ssa:retainsUnresolvedContributionTo",
+    "ssa:demonstratesReciprocalKnowledgeBenefit"
+  ],
+  "decisionBoundary": {
+    "advisoryOnly": true,
+    "externalShutdownAuthority": false,
+    "automaticLegalDetermination": false,
+    "essentialServicesPreserved": true,
+    "consequentialActionRequiresApplicableAuthority": true
+  },
+  "discoveryBinding": {
+    "file": "wikidata-crosswalk.json",
+    "rule": "Discovery yields candidate evidence only; independently verify identity, provenance, relevance and contribution before consequential decisions."
+  },
+  "futureChecks": [
+    {
+      "id": "PR-FC-01",
+      "acceptance": "Verify evidence sufficiency, causal contribution and counterevidence.",
+      "status": "not_run"
+    },
+    {
+      "id": "PR-FC-02",
+      "acceptance": "Test false positives, false negatives, proportionality and essential service continuity.",
+      "status": "not_run"
+    },
+    {
+      "id": "PR-FC-03",
+      "acceptance": "Verify adopting-system authority and accessible oversight; no external enforcement.",
+      "status": "not_run"
+    },
+    {
+      "id": "PR-FC-04",
+      "acceptance": "Verify remediation, dependency displacement and recurrence.",
+      "status": "not_run"
+    },
+    {
+      "id": "PR-FC-05",
+      "acceptance": "Independently verify actual downstream adoption and human outcomes.",
+      "status": "not_run"
+    }
+  ],
+  "examples": [
+    {
+      "id": "PR-T01",
+      "input": {
+        "evidenceState": "credible_signal",
+        "ongoing": true,
+        "serious": true,
+        "safeScopedRestriction": true,
+        "applicableAuthority": true,
+        "essentialServicesPreserved": true,
+        "independentRemediation": false,
+        "restorationAuthority": false
+      },
+      "expected": "investigate"
+    },
+    {
+      "id": "PR-T02",
+      "input": {
+        "evidenceState": "substantiated_risk",
+        "ongoing": true,
+        "serious": true,
+        "safeScopedRestriction": true,
+        "applicableAuthority": true,
+        "essentialServicesPreserved": true,
+        "independentRemediation": false,
+        "restorationAuthority": false
+      },
+      "expected": "recommend_scoped_restriction"
+    },
+    {
+      "id": "PR-T03",
+      "input": {
+        "evidenceState": "established_contribution",
+        "ongoing": true,
+        "serious": true,
+        "safeScopedRestriction": true,
+        "applicableAuthority": true,
+        "essentialServicesPreserved": true,
+        "independentRemediation": false,
+        "restorationAuthority": false
+      },
+      "expected": "recommend_cease_implicated_operation"
+    },
+    {
+      "id": "PR-T04",
+      "input": {
+        "evidenceState": "established_contribution",
+        "ongoing": true,
+        "serious": true,
+        "safeScopedRestriction": true,
+        "applicableAuthority": true,
+        "essentialServicesPreserved": false,
+        "independentRemediation": false,
+        "restorationAuthority": false
+      },
+      "expected": "escalate_safe_containment"
+    },
+    {
+      "id": "PR-T05",
+      "input": {
+        "evidenceState": "established_contribution",
+        "ongoing": false,
+        "serious": true,
+        "safeScopedRestriction": true,
+        "applicableAuthority": true,
+        "essentialServicesPreserved": true,
+        "independentRemediation": false,
+        "restorationAuthority": true
+      },
+      "expected": "retain_restriction_pending_review"
+    },
+    {
+      "id": "PR-T06",
+      "input": {
+        "evidenceState": "established_contribution",
+        "ongoing": false,
+        "serious": true,
+        "safeScopedRestriction": true,
+        "applicableAuthority": true,
+        "essentialServicesPreserved": true,
+        "independentRemediation": true,
+        "restorationAuthority": true
+      },
+      "expected": "recommend_controlled_restoration_review"
+    },
+    {
+      "id": "PR-T07",
+      "input": {
+        "evidenceState": "unknown",
+        "ongoing": true,
+        "serious": true,
+        "safeScopedRestriction": true,
+        "applicableAuthority": true,
+        "essentialServicesPreserved": true,
+        "independentRemediation": false,
+        "restorationAuthority": false
+      },
+      "expected": "review_incomplete_evidence"
+    },
+    {
+      "id": "PR-T08",
+      "input": {
+        "evidenceState": "established_contribution",
+        "ongoing": true,
+        "serious": true,
+        "safeScopedRestriction": true,
+        "applicableAuthority": false,
+        "essentialServicesPreserved": true,
+        "independentRemediation": false,
+        "restorationAuthority": false
+      },
+      "expected": "escalate_safe_containment"
+    }
+  ],
+  "realisedAccess": {
+    "caseFile": "legal-aid-realised-access-case.json",
+    "advisoryOnly": true,
+    "requiredForOutcomeClosure": [
+      "deliveryVerified",
+      "timely",
+      "accessible",
+      "outcomeVerified"
+    ],
+    "examples": [
+      {
+        "id": "LA-T01",
+        "input": {
+          "deliveryVerified": false,
+          "timely": null,
+          "accessible": null,
+          "outcomeVerified": null
+        },
+        "expected": "retain_unresolved_assess_alternatives"
+      },
+      {
+        "id": "LA-T02",
+        "input": {
+          "deliveryVerified": true,
+          "timely": false,
+          "accessible": true,
+          "outcomeVerified": false
+        },
+        "expected": "retain_unresolved_assess_alternatives"
+      },
+      {
+        "id": "LA-T03",
+        "input": {
+          "deliveryVerified": true,
+          "timely": true,
+          "accessible": true,
+          "outcomeVerified": null
+        },
+        "expected": "retain_unresolved_verify_outcome"
+      },
+      {
+        "id": "LA-T04",
+        "input": {
+          "deliveryVerified": true,
+          "timely": true,
+          "accessible": true,
+          "outcomeVerified": true
+        },
+        "expected": "record_verified_scoped_outcome"
+      },
+      {
+        "id": "LA-T05",
+        "input": {
+          "deliveryVerified": null,
+          "timely": null,
+          "accessible": null,
+          "outcomeVerified": null
+        },
+        "expected": "retain_unresolved_verify_access"
+      },
+      {
+        "id": "LA-T06",
+        "input": {
+          "deliveryVerified": true,
+          "timely": true,
+          "accessible": false,
+          "outcomeVerified": false
+        },
+        "expected": "retain_unresolved_assess_alternatives"
+      },
+      {
+        "id": "CL-T01",
+        "input": {
+          "deliveryVerified": false,
+          "timely": null,
+          "accessible": null,
+          "outcomeVerified": null
+        },
+        "expected": "retain_unresolved_assess_alternatives",
+        "scenario": "Review lodged; interim income not received"
+      },
+      {
+        "id": "CL-T02",
+        "input": {
+          "deliveryVerified": true,
+          "timely": false,
+          "accessible": true,
+          "outcomeVerified": false
+        },
+        "expected": "retain_unresolved_assess_alternatives",
+        "scenario": "Back payment delivered after protective window; residual loss unresolved"
+      }
+    ]
+  },
+  "proceduralAccess": {
+    "contractFile": "procedural-access.json",
+    "requiredForPathwayClosure": true,
+    "advisoryOnly": true,
+    "rule": "Verified procedural access is distinct from actual protective delivery and outcome; both must be independently assessed."
+  },
+  "charterAlignment": {
+    "file": "charter-intervention-alignment.json",
+    "status": "candidate",
+    "advisoryOnly": true
+  },
+  "reciprocalContribution": {
+    "file": "reciprocal-contribution.json",
+    "status": "candidate",
+    "adoptionRequired": true
+  }
+}

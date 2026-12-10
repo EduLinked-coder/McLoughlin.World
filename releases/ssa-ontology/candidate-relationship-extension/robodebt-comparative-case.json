@@ -1,0 +1,199 @@
+{
+  "id": "AU-ROBODEBT",
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "jurisdiction": "Australia",
+  "period": {
+    "start": "2015-07",
+    "end": "2019-11"
+  },
+  "sources": [
+    {
+      "id": "RC",
+      "url": "https://robodebt.royalcommission.gov.au/publications/report",
+      "locator": "Recommendations 17.1 and 17.2; report dated 2023-07-07, corrected 2023-07-11",
+      "authority": "Royal Commission"
+    },
+    {
+      "id": "SA",
+      "url": "https://www.servicesaustralia.gov.au/information-about-robodebt?context=60271",
+      "locator": "What are robodebts; refunds; last updated 2023-09-28",
+      "authority": "Services Australia"
+    },
+    {
+      "id": "UNESCO",
+      "url": "https://www.unesco.org/ethics-ai/en/recommendation",
+      "locator": "Core principles",
+      "authority": "UNESCO"
+    },
+    {
+      "id": "UNESCO-TEXT",
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence?hub=1063",
+      "locator": "paragraphs 35–36, 43, 52–53",
+      "authority": "UNESCO"
+    }
+  ],
+  "observations": [
+    {
+      "id": "RD-01",
+      "source": "SA",
+      "fact": "Debts were raised using averaged ATO income in the Income Compliance Program; sole reliance ceased in November 2019.",
+      "status": "source_supported",
+      "predicates": [
+        "ssa:substitutesProxyForRequiredEvidence",
+        "ssa:scalesUnverifiedInference"
+      ],
+      "mappingStatus": "candidate",
+      "requiredCheck": "Trace applicable legal requirements and representative decision evidence."
+    },
+    {
+      "id": "RD-02",
+      "source": "RC",
+      "fact": "Recommendation 17.1 calls for review pathways, understandable disclosure of automation and availability of rules for independent scrutiny.",
+      "status": "source_supported",
+      "predicates": [
+        "ssa:requiresAccessibleExplanationOf",
+        "ssa:inhibitsEffectiveReviewOf"
+      ],
+      "mappingStatus": "candidate",
+      "requiredCheck": "Recommendation is not proof of implementation or every individual barrier."
+    },
+    {
+      "id": "RD-03",
+      "source": "RC",
+      "fact": "Recommendation 17.2 proposes independent monitoring and auditing including fairness, bias and usability.",
+      "status": "source_supported",
+      "predicates": [
+        "ssa:requiresIndependentAuditOf",
+        "ssa:requiresNonrecurrenceEvidence"
+      ],
+      "mappingStatus": "candidate",
+      "requiredCheck": "Verify actual oversight powers, operation and outcomes."
+    },
+    {
+      "id": "RD-04",
+      "source": "SA",
+      "fact": "Services Australia reports refunds and cancellation of unpaid robodebts, with some former customers still needing to update details.",
+      "status": "source_supported",
+      "predicates": [
+        "ssa:restoresEquitableValue",
+        "ssa:leavesResidualRiskOf",
+        "ssa:compensatesWithoutFullyRestoring"
+      ],
+      "mappingStatus": "candidate",
+      "requiredCheck": "Verify actual payments and residual losses before concluding restoration."
+    }
+  ],
+  "internationalAlignments": [
+    {
+      "source": "UNESCO",
+      "principles": [
+        "Proportionality and do no harm",
+        "Responsibility and accountability",
+        "Transparency and explainability",
+        "Human oversight and determination"
+      ],
+      "relation": "contextual_alignment_not_equivalence",
+      "predicates": [
+        "ssa:requiresProtectiveRestriction",
+        "ssa:requiresProtectiveSuspension",
+        "ssa:requiresAccessibleExplanationOf",
+        "ssa:requiresIndependentAuditOf"
+      ]
+    },
+    {
+      "source": "UNESCO-TEXT",
+      "paragraphs": [
+        35,
+        36,
+        43,
+        52,
+        53
+      ],
+      "relation": "contextual_alignment_not_equivalence",
+      "predicates": [
+        "ssa:requiresIndependentAuditOf",
+        "ssa:requiresNonrecurrenceEvidence"
+      ]
+    }
+  ],
+  "sdgTargets": [
+    "1.3",
+    "10.2",
+    "10.3",
+    "10.4",
+    "16.3",
+    "16.6",
+    "16.7",
+    "16.10",
+    "16.b"
+  ],
+  "futureChecks": [
+    {
+      "id": "FC-01",
+      "area": "Primary evidence",
+      "acceptance": "Verify exact report chapters, court orders, applicable law and chronology; distinguish findings from allegations.",
+      "status": "not_run"
+    },
+    {
+      "id": "FC-02",
+      "area": "Semantic equivalence",
+      "acceptance": "Reconcile provisional predicates against existing SSA, PROV-O, SKOS and other applicable standards; retain existing identifiers where equivalent.",
+      "status": "not_run"
+    },
+    {
+      "id": "FC-03",
+      "area": "International identity",
+      "acceptance": "Verify relevant Wikidata QIDs and source-backed statements; no publication or behavioural instructions in Wikidata.",
+      "status": "not_run"
+    },
+    {
+      "id": "FC-04",
+      "area": "SDG indicators",
+      "acceptance": "Verify official indicator definitions and denominators; distinguish relevance from measured contribution.",
+      "status": "not_run"
+    },
+    {
+      "id": "FC-05",
+      "area": "Implementation",
+      "acceptance": "Verify each relevant Royal Commission recommendation against current official implementation evidence and independent audit.",
+      "status": "not_run"
+    },
+    {
+      "id": "FC-06",
+      "area": "Restoration",
+      "acceptance": "Verify actual refunds, compensation, residual losses and affected-person outcomes; separate approval from receipt.",
+      "status": "not_run"
+    },
+    {
+      "id": "FC-07",
+      "area": "Comparative cases",
+      "acceptance": "Inspect Netherlands childcare benefits and Michigan MiDAS primary records; assess similarities, differences and counterexamples.",
+      "status": "not_run"
+    },
+    {
+      "id": "FC-08",
+      "area": "Machine behaviour",
+      "acceptance": "Test insufficient evidence, adverse findings, refusal, authorised restriction and safe restoration; preserve essential services and human review.",
+      "status": "not_run"
+    },
+    {
+      "id": "FC-09",
+      "area": "Public accessibility",
+      "acceptance": "Verify canonical URLs, accessible representations, licensing and multilingual semantics.",
+      "status": "not_run"
+    },
+    {
+      "id": "FC-10",
+      "area": "Downstream consumption",
+      "acceptance": "Verify actual independent consumers and harm-prevention outcomes rather than assume adoption from publication.",
+      "status": "not_run"
+    }
+  ],
+  "decisionBoundary": {
+    "noAutomaticLegalDetermination": true,
+    "noExternalEnforcementAuthority": true,
+    "essentialServicesPreserved": true,
+    "caseMappingIsNotCausalFinding": true
+  }
+}

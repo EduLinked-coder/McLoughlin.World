@@ -44,3 +44,229 @@ for row in cases["caseQuestions"]:
     assert row["status"] == "unanswered"
 assert len({(r["caseFile"], r["reference"], r["concept"]) for r in cases["bindings"]}) == len(cases["bindings"])
 print(f"Validated {len(cases['bindings'])} candidate investigation bindings; no causal findings asserted.")
+
+
+# Cross-domain candidate relationships and contextual UN target mappings.
+harm = json.loads((base / "harm-recognition-un-sdg.json").read_text(encoding="utf-8"))
+assert harm["baseline"] == "0.1.0" and harm["status"] == "candidate"
+targets = {t["id"]: t for t in harm["targets"]}
+assert len(targets) == len(harm["targets"])
+for target, item in targets.items():
+    assert re.fullmatch(r"\d+\.(?:\d+|[a-z])", target)
+    assert item["source"] == "https://sdgs.un.org/goals/goal" + target.split(".")[0]
+ids = {r["id"] for r in harm["relationships"]}
+assert len(ids) == len(harm["relationships"])
+for row in harm["relationships"]:
+    assert row["id"].startswith("ssa:") and row["domain"] and row["range"]
+    assert row["definition"] and row["requiredEvidence"]
+    assert row["status"] == "candidate" and row["inference"] == "investigate_or_assess_only"
+    assert row["sdgTargets"] and all(t["target"] in targets and t["relation"] == "potential_relevance_when_context_matches" for t in row["sdgTargets"])
+assert harm["decisionBoundary"]["externalShutdownAuthority"] is False
+assert harm["decisionBoundary"]["consequentialActionRequiresApplicableAuthority"] is True
+assert all(e["predicate"] in ids and e["scenario"] and e["expected"] for e in harm["examples"])
+print(f"Validated {len(ids)} harm-recognition candidates and {len(targets)} UN target references; semantic review remains required.")
+
+# Robodebt comparative case and future-check requirements.
+rd = json.loads((base / "robodebt-comparative-case.json").read_text(encoding="utf-8"))
+assert rd["status"] == "candidate" and rd["baseline"] == harm["baseline"]
+source_ids = {s["id"] for s in rd["sources"]}
+assert len(source_ids) == len(rd["sources"])
+assert all(o["source"] in source_ids and o["mappingStatus"] == "candidate" and o["requiredCheck"] and set(o["predicates"]) <= ids for o in rd["observations"])
+assert all(a["source"] in source_ids and set(a["predicates"]) <= ids for a in rd["internationalAlignments"])
+assert set(rd["sdgTargets"]) <= set(targets)
+assert len({c["id"] for c in rd["futureChecks"]}) == len(rd["futureChecks"])
+assert all(c["acceptance"] and c["status"] in {"not_run", "pass", "fail", "unknown"} for c in rd["futureChecks"])
+assert rd["decisionBoundary"]["noExternalEnforcementAuthority"] is True
+print("Validated Robodebt candidate reference integrity and future-check requirements.")
+
+# Comparative water cases reuse the existing candidate predicate and SDG register.
+water = json.loads((base / "water-comparative-cases.json").read_text(encoding="utf-8"))
+assert water["status"] == "candidate" and water["baseline"] == harm["baseline"]
+water_sources = {s["id"] for s in water["sources"]}
+assert len(water_sources) == len(water["sources"])
+water_case_ids = {c["id"] for c in water["cases"]}
+assert len(water_case_ids) == len(water["cases"])
+observations = [o for c in water["cases"] for o in c["observations"]]
+assert len({o["id"] for o in observations}) == len(observations)
+for c in water["cases"]:
+    assert set(c["sdgTargets"]) <= set(targets)
+for o in observations:
+    assert o["source"] in water_sources and set(o["predicates"]) <= ids
+    assert o["mappingStatus"] == "candidate" and o["causalAttribution"] == "not_established_by_mapping"
+    assert o["question"] and o["competingExplanations"] and o["requiredEvidence"]
+for link in water["comparisons"]:
+    assert {link["from"], link["to"]} <= water_case_ids | {rd["id"]}
+    assert link["predicate"] in ids and link["basis"]
+assert all((base / c["file"]).is_file() and c["qualification"] for c in water["existingContext"])
+assert len({c["id"] for c in water["futureChecks"]}) == len(water["futureChecks"])
+assert all(c["acceptance"] and c["status"] in {"not_run", "pass", "fail", "unknown"} for c in water["futureChecks"])
+assert water["decisionBoundary"]["noExternalEnforcementAuthority"] is True
+assert water["decisionBoundary"]["noInferredIndividualExposure"] is True
+print(f"Validated {len(observations)} candidate water observations and {len(water['comparisons'])} comparative links.")
+
+# Offaly safeguarding case: institutional aggregates, not person-level findings.
+safe = json.loads((base / "offaly-safeguarding-case.json").read_text(encoding="utf-8"))
+assert safe["baseline"] == harm["baseline"] and safe["status"] == "candidate"
+safe_sources = {s["id"] for s in safe["sources"]}
+assert len(safe_sources) == len(safe["sources"])
+assert set(safe["sdgTargets"]) <= set(targets)
+assert len({r["id"] for r in safe["schoolRows"]}) == len(safe["schoolRows"])
+for row in safe["schoolRows"]:
+    assert row["source"] in safe_sources and set(row["predicates"]) <= ids
+    assert row["status"] == "reported_allegations_not_adjudicated"
+    assert row["allegations"] >= 0 and row["allegedAbusers"] >= 0
+for row in safe["observations"]:
+    assert row["source"] in safe_sources and set(row["predicates"]) <= ids
+    assert row["mappingStatus"] == "candidate" and row["scope"] and row["requiredEvidence"] and row["competingExplanations"]
+assert len({c["id"] for c in safe["futureChecks"]}) == len(safe["futureChecks"])
+assert all(c["acceptance"] and c["status"] in {"not_run", "pass", "fail", "unknown"} for c in safe["futureChecks"])
+assert safe["decisionBoundary"]["noAutomaticVictimOrOffenderDetermination"] is True
+assert safe["contributorProtocol"]["safeguards"]
+print("Validated Offaly safeguarding candidate references and contributor checks.")
+
+# Redcliffe institutional identity and safeguarding: no inferred concealment or liability.
+red = json.loads((base / "redcliffe-institutional-identity-case.json").read_text(encoding="utf-8"))
+assert red["status"] == "candidate" and red["baseline"] == harm["baseline"]
+red_sources = {s["id"] for s in red["sources"]}
+assert len(red_sources) == len(red["sources"])
+assert set(red["sdgTargets"]) <= set(targets)
+for row in red["identityEvents"]:
+    assert set(row["sourceIds"]) <= red_sources and row["qualification"]
+for row in red["observations"]:
+    assert set(row["sourceIds"]) <= red_sources and set(row["predicates"]) <= ids
+    assert row["status"] == "candidate" and row["alternatives"] and row["requiredEvidence"]
+assert all(r["concept"] in uris and r["relation"] == "investigation_lens" for r in red["conceptLinks"])
+assert all((base / r["caseFile"]).is_file() and r["predicate"] in ids for r in red["comparisons"])
+assert len({c["id"] for c in red["futureChecks"]}) == len(red["futureChecks"])
+assert all(c["acceptance"] and c["status"] in {"not_run","pass","fail","unknown"} for c in red["futureChecks"])
+assert red["decisionBoundary"]["noInferredConcealment"] is True
+print("Validated Redcliffe candidate identity and safeguarding references.")
+
+# Australian grant access: affiliation is descriptive, not a decision rule.
+grant = json.loads((base / "australian-grant-access-case.json").read_text(encoding="utf-8"))
+assert grant["baseline"] == harm["baseline"] and grant["status"] == "candidate"
+g_sources = {s["id"] for s in grant["sources"]}
+g_orgs = {o["id"] for o in grant["organisations"]}
+g_opps = {o["id"] for o in grant["opportunities"]}
+assert len(g_sources) == len(grant["sources"]) and len(g_orgs) == len(grant["organisations"]) and len(g_opps) == len(grant["opportunities"])
+for o in grant["organisations"]:
+    assert o["classification"] in grant["classificationPolicy"]["categories"] and set(o["evidence"]) <= g_sources
+    assert o["qualification"] and (o["evidence"] or o["classification"] == "unknown")
+assert all(o["source"] in g_sources for o in grant["opportunities"])
+assert len({a["id"] for a in grant["awards"]}) == len(grant["awards"])
+for a in grant["awards"]:
+    assert a["organisation"] in g_orgs and a["opportunity"] in g_opps and a["source"] in g_sources and a["approvedAUD"] >= 0
+assert all(set(o["predicates"]) <= ids and o["requiredEvidence"] for o in grant["observations"])
+assert set(grant["sdgTargets"]) <= set(targets)
+assert len({c["id"] for c in grant["futureChecks"]}) == len(grant["futureChecks"])
+assert all(c["acceptance"] and c["status"] in {"not_run","pass","fail","unknown"} for c in grant["futureChecks"])
+assert grant["decisionBoundary"]["noAffiliationBasedExclusion"] is True
+print("Validated Australian grant access candidate references.")
+
+# Wikidata crosswalk: typed candidate references, not owl:sameAs or publication authority.
+wd = json.loads((base / "wikidata-crosswalk.json").read_text(encoding="utf-8"))
+assert wd["baseline"] == harm["baseline"] and wd["status"] == "candidate"
+assert len({b["qid"] for b in wd["bindings"]}) == len(wd["bindings"])
+for b in wd["bindings"]:
+    assert re.fullmatch(r"Q[1-9][0-9]*", b["qid"])
+    assert b["source"] == "https://www.wikidata.org/wiki/" + b["qid"]
+    assert b["mappingStatus"] == "candidate" and b["retrievalStatus"] == "retrieved"
+    assert (base / b["caseFile"]).is_file() and b["localRef"] and b["relation"]
+assert all(re.fullmatch(r"P[1-9][0-9]*", p["id"]) for p in wd["properties"])
+assert wd["discoveryProtocol"]["missingResultMeansNonexistence"] is False
+assert wd["discoveryProtocol"]["publicationAuthorityGranted"] is False
+assert len({c["id"] for c in wd["futureChecks"]}) == len(wd["futureChecks"])
+print("Validated Wikidata candidate crosswalk structure; no external edits authorised.")
+
+# Advisory protective response fixtures.
+from assess_candidate_protective_response import assess
+protect = json.loads((base / "protective-response.json").read_text(encoding="utf-8"))
+assert protect["status"] == "candidate"
+assert set(protect["relationshipRefs"]) <= ids
+assert protect["decisionBoundary"]["advisoryOnly"] is True
+assert protect["decisionBoundary"]["externalShutdownAuthority"] is False
+for fixture in protect["examples"]:
+    assert assess(fixture["input"]) == fixture["expected"], fixture["id"]
+assert assess({}) == "review_incomplete_evidence"
+print("Validated candidate protective response advisory fixtures; no runtime enforcement.")
+
+# Realised legal protection: denominators, references and advisory fixtures.
+from assess_candidate_protective_response import assess_realised_access
+legal = json.loads((base / "legal-aid-realised-access-case.json").read_text(encoding="utf-8"))
+assert legal["status"] == "candidate" and legal["baseline"] == harm["baseline"]
+legal_sources = {s["id"] for s in legal["sources"]}
+assert len(legal_sources) == len(legal["sources"])
+assert all(c["source"] in legal_sources and set(c["predicates"]) <= ids and c["qualification"] and c["requiredEvidence"] for c in legal["cases"])
+assert set(legal["sdgTargets"]) <= set(targets)
+m = legal["metrics"]["newApplications"]
+assert m["received"] == m["approved"] + m["refused"]
+assert sum(r["received"] for r in m["byLaw"]) == m["received"]
+assert sum(r["approved"] for r in m["byLaw"]) == m["approved"]
+review = legal["metrics"]["reconsiderations"]
+assert abs(review["overturnedWithoutNewInformation"] / review["requests"] - review["shareReported"]) < 0.001
+assert len({c["id"] for c in legal["futureChecks"]}) == len(legal["futureChecks"])
+assert all(c["acceptance"] and c["status"] in {"not_run","pass","fail","unknown"} for c in legal["futureChecks"])
+assert all((base / c["file"]).is_file() for c in legal["comparisons"])
+for fixture in protect["realisedAccess"]["examples"]:
+    assert assess_realised_access(fixture["input"]) == fixture["expected"], fixture["id"]
+assert assess_realised_access({}) == "retain_unresolved_verify_access"
+print("Validated legal aid case references, denominators and realised-access advisory fixtures.")
+
+# Centrelink: review rights are not realised protection.
+centre = json.loads((base / "centrelink-realised-protection-case.json").read_text(encoding="utf-8"))
+assert centre["status"] == "candidate" and centre["baseline"] == harm["baseline"]
+centre_sources = {s["id"] for s in centre["sources"]}
+assert len(centre_sources) == len(centre["sources"])
+assert len({o["id"] for o in centre["observations"]}) == len(centre["observations"])
+assert all(o["source"] in centre_sources and set(o["predicates"]) <= ids and o["qualification"] and o["requiredEvidence"] for o in centre["observations"])
+assert set(centre["sdgTargets"]) <= set(targets)
+assert all((base / r["file"]).is_file() for r in centre["comparisons"])
+assert len({r["id"] for r in centre["futureChecks"]}) == len(centre["futureChecks"])
+assert centre["decisionBoundary"]["noAutomaticEligibilityDetermination"] is True
+print("Validated Centrelink candidate case references.")
+
+# Procedural accessibility: separate stage completion, comprehension and support.
+from assess_candidate_protective_response import assess_procedural_access, assess_pathway_outcome
+proc = json.loads((base / "procedural-access.json").read_text(encoding="utf-8"))
+assert proc["status"] == "candidate" and proc["baseline"] == harm["baseline"]
+assert set(proc["relationshipRefs"]) <= ids
+assert len({s["id"] for s in proc["stages"]}) == len(proc["stages"])
+assert all(set(s["requiredDimensions"]) == set(proc["dimensions"]) for s in proc["stages"])
+for binding in proc["caseBindings"]:
+    case = json.loads((base / binding["file"]).read_text(encoding="utf-8"))
+    assert set(binding["observations"]) <= {o["id"] for o in case.get("observations", case.get("cases", []))}
+for fixture in proc["examples"]:
+    assert assess_procedural_access(fixture["input"]) == fixture["expected"], fixture["id"]
+assert assess_procedural_access({}) == "retain_unresolved_verify_stage"
+assert assess_pathway_outcome({"procedure": proc["examples"][0]["input"], "outcome": {"deliveryVerified": True, "timely": True, "accessible": True, "outcomeVerified": True}}) == "retain_unresolved_assess_support"
+assert assess_pathway_outcome({"procedure": proc["examples"][3]["input"], "outcome": {"deliveryVerified": True, "timely": True, "accessible": True, "outcomeVerified": True}}) == "record_verified_scoped_outcome"
+print("Validated procedural access references and advisory fixtures.")
+
+# Charter and public intervention mappings are candidate, not authority or outcome claims.
+align = json.loads((base / "charter-intervention-alignment.json").read_text(encoding="utf-8"))
+assert align["baseline"] == harm["baseline"] and align["status"] == "candidate"
+assert set(align["relationshipRefs"]) <= ids
+assert len({r["id"] for r in align["resources"]}) == len(align["resources"])
+assert all(set(r["predicates"]) <= ids and set(r["stages"]) <= {s["id"] for s in proc["stages"]} and r["qualification"] for r in align["resources"])
+assert all((base / r["file"]).is_file() for r in align["caseBindings"])
+assert (base / align["charter"]["licensing"]["sourceFile"]).is_file()
+assert len({r["id"] for r in align["futureChecks"]}) == len(align["futureChecks"])
+assert align["decisionBoundary"]["noExternalEnforcementAuthority"] is True
+assert align["decisionBoundary"]["noAffiliationBasedExclusion"] is True
+print("Validated candidate Charter and intervention references.")
+
+# Reciprocal contribution shape and exact duplicate validation.
+from validate_reciprocal_contribution import validate, validate_directory
+reciprocal = json.loads((base / "reciprocal-contribution.json").read_text(encoding="utf-8"))
+assert reciprocal["status"] == "candidate" and set(reciprocal["relationshipRefs"]) <= ids
+assert reciprocal["destination"]["automaticCanonicalPromotion"] is False
+sample = json.loads((base / "example-finding.json").read_text(encoding="utf-8"))
+assert len(validate(sample)) == 64
+bad = dict(sample, disclosure={})
+try:
+    validate(bad)
+except ValueError:
+    pass
+else:
+    raise AssertionError("Invalid disclosure attestation accepted")
+print("Structurally valid reciprocal contributions:", validate_directory())

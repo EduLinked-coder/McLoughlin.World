@@ -1,0 +1,422 @@
+{
+  "id": "AU-CENTRELINK-REALISED-PROTECTION",
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "sources": [
+    {
+      "id": "SA",
+      "url": "https://www.servicesaustralia.gov.au/explanations-and-formal-reviews-centrelink-decision?context=64107",
+      "locator": "Formal review; when to apply; when we contact you; debt pause; ART",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "ART",
+      "url": "https://www.art.gov.au/applying-review/centrelink",
+      "locator": "First and second reviews; jurisdiction; time limits",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "DSS68",
+      "url": "https://guides.dss.gov.au/social-security-guide/6/8",
+      "locator": "Payment pending review; exclusions; discretion; reviewability",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "DSS610",
+      "url": "https://guides.dss.gov.au/social-security-guide/6/10",
+      "locator": "Notice of review decision and external reviews",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "OMB",
+      "url": "https://www.ombudsman.gov.au/complaints/case-studies/authorised-review-officers-aro-review-delay-issue",
+      "locator": "Systemic ARO delay case study",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "OMBROLE",
+      "url": "https://www.ombudsman.gov.au/complaints/australian-government-agency-complaints/services-australia",
+      "locator": "What we can and cannot do",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "ANAO",
+      "url": "https://www.anao.gov.au/work/performance-audit/accuracy-and-timeliness-welfare-payments",
+      "locator": "Paragraph 4.35 and timeliness measures",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "ARC",
+      "url": "https://www.ag.gov.au/legal-system/administrative-law/arc/administrative-review-council-inquiries/social-security-inquiry",
+      "locator": "Social Security Inquiry; consultation closed 26 September 2025",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "DSP",
+      "url": "https://www.servicesaustralia.gov.au/claiming-disability-support-pension-form?context=22276",
+      "locator": "Support while we assess your claim",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "DSPREV",
+      "url": "https://www.servicesaustralia.gov.au/medical-reviews-for-disability-support-pension?context=22276",
+      "locator": "Medical evidence and extensions",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "SPB",
+      "url": "https://guides.dss.gov.au/social-security-guide/6/2/6/10",
+      "locator": "Special Benefit review form and suspension/cancellation",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "PP",
+      "url": "https://guides.dss.gov.au/social-security-guide/6/2/4/10",
+      "locator": "Parenting Payment during review",
+      "observed": "2026-12-10"
+    },
+    {
+      "id": "JSCF",
+      "url": "https://guides.dss.gov.au/social-security-guide/3/11/14/90",
+      "locator": "Declared program participants; specific compliance penalties",
+      "observed": "2026-12-10"
+    }
+  ],
+  "observations": [
+    {
+      "id": "CL-01",
+      "source": "SA",
+      "fact": "Free explanation and formal ARO review are distinct; explanation is not a prerequisite for formal review.",
+      "predicates": [
+        "ssa:requiresAccessibleExplanationOf",
+        "ssa:requiresReassessmentOf"
+      ],
+      "qualification": "Published pathway, not proof of receipt or comprehension.",
+      "requiredEvidence": [
+        "Contact success",
+        "Accessible reasons",
+        "Review lodgement"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "CL-02",
+      "source": "SA",
+      "fact": "Services Australia acknowledges its current formal review queue may exceed the 49-day target.",
+      "predicates": [
+        "ssa:delayedBeyondEffectiveProtectionWindow",
+        "ssa:hasUnmetProtectiveNeed"
+      ],
+      "qualification": "Queue delay is documented; individual protection deadline and harm require separate evidence.",
+      "requiredEvidence": [
+        "Elapsed review times",
+        "Hardship and interim support",
+        "Outcome"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "CL-03",
+      "source": "ART",
+      "fact": "Most initial Centrelink tribunal reviews require prior ARO or SME review; second review generally has a 28-day filing limit and extension process.",
+      "predicates": [
+        "ssa:requiresPriorReviewFor",
+        "ssa:inhibitsEffectiveReviewOf"
+      ],
+      "qualification": "Procedural requirements are not inherently inaccessible; actual barriers require evidence.",
+      "requiredEvidence": [
+        "Notice receipt",
+        "Exceptions",
+        "Extension decisions",
+        "Accessibility"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "CL-04",
+      "source": "SA",
+      "fact": "For most claim and entitlement decisions, review after 13 weeks may limit retrospective entitlement; some payments have distinct deadlines.",
+      "predicates": [
+        "ssa:limitsRetrospectiveEntitlementAfter",
+        "ssa:requiresAccessibleExplanationOf"
+      ],
+      "qualification": "Not a universal absolute filing deadline; verify applicable payment and decision.",
+      "requiredEvidence": [
+        "Statutory rule",
+        "Notice date",
+        "Review date",
+        "Actual back payment"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "CL-05",
+      "source": "DSS68",
+      "fact": "Payment pending review is discretionary for specified adverse decisions involving discretion or opinion; initial claim rejection and specified automatic decisions are excluded from this general provision.",
+      "predicates": [
+        "ssa:providesConditionalInterimProtection",
+        "ssa:lacksInterimProtectionDuring",
+        "ssa:requiresAlternativeProtectionPathway"
+      ],
+      "qualification": "Separate compliance provisions may apply; no individual entitlement inferred.",
+      "requiredEvidence": [
+        "Decision type",
+        "Interim request",
+        "Decision",
+        "Actual receipt",
+        "Alternatives"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "CL-06",
+      "source": "DSS68",
+      "fact": "Payment pending review is unavailable under this provision during second ART review; ART stay may be requested. A payment-pending-review decision is not reviewable by ART under the described provision.",
+      "predicates": [
+        "ssa:requiresAlternativeProtectionPathway",
+        "ssa:providesConditionalInterimProtection"
+      ],
+      "qualification": "Stay is not guaranteed; internal and possible Federal Court review are distinct.",
+      "requiredEvidence": [
+        "Stay application",
+        "Decision",
+        "Actual support"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "CL-07",
+      "source": "OMB",
+      "fact": "Commonwealth Ombudsman acknowledges systemic ARO delays and is monitoring Services Australia improvements.",
+      "predicates": [
+        "ssa:requiresIndependentAuditOf",
+        "ssa:requiresNonrecurrenceEvidence"
+      ],
+      "qualification": "Monitoring is not verified correction.",
+      "requiredEvidence": [
+        "Independent follow-up",
+        "Backlog and delay distributions"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "CL-08",
+      "source": "OMBROLE",
+      "fact": "Ombudsman can investigate and recommend but cannot direct Services Australia to change a decision.",
+      "predicates": [
+        "ssa:differsMateriallyFrom",
+        "ssa:refersWithoutVerifyingAccessTo"
+      ],
+      "qualification": "Complaint route is not merits review; may be beneficial.",
+      "requiredEvidence": [
+        "Actual complaint outcomes",
+        "Review preservation"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "CL-09",
+      "source": "ANAO",
+      "fact": "Timeliness measures have combined new, reopened and abridged claims; audit recommends additional measures for excluded payments.",
+      "predicates": [
+        "ssa:reportsAvailabilityWithoutMeasuringAccess",
+        "ssa:requiresReassessmentOf"
+      ],
+      "qualification": "Metric scope discrepancy is not proof of intentional concealment.",
+      "requiredEvidence": [
+        "Current metric definitions",
+        "Separate claim cohorts",
+        "Unmeasured periods"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "CL-10",
+      "source": "DSP",
+      "fact": "DSP applicants may qualify for separate income support during assessment; separate claim may be necessary.",
+      "predicates": [
+        "ssa:providesConditionalInterimProtection",
+        "ssa:requiresAlternativeProtectionPathway"
+      ],
+      "qualification": "Alternative payment depends on own eligibility and actual receipt.",
+      "requiredEvidence": [
+        "Claim status",
+        "Interim entitlement and receipt"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "CL-11",
+      "source": "DSPREV",
+      "fact": "Medical review requires evidence; help or more time may be available, and payment may stop if information is not provided or contact made.",
+      "predicates": [
+        "ssa:requiresInaccessibleEvidenceFor",
+        "ssa:requiresCapabilityThatHarmHasImpaired"
+      ],
+      "qualification": "Candidate investigation only; no automatic inference that evidence is inaccessible.",
+      "requiredEvidence": [
+        "Evidence cost and availability",
+        "Extension requests",
+        "Accessible support",
+        "Outcome"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "CL-12",
+      "source": "SPB",
+      "fact": "Guide describes automatic suspension after three weeks and cancellation after six weeks if review form is not submitted and actioned.",
+      "predicates": [
+        "ssa:requiresCapabilityThatHarmHasImpaired",
+        "ssa:conflictsWithProtectiveObligation"
+      ],
+      "qualification": "Policy provision not proof of individual harm or unlawfulness.",
+      "requiredEvidence": [
+        "Notice delivery",
+        "Assistance",
+        "Exceptions",
+        "Actual decision"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "CL-13",
+      "source": "PP",
+      "fact": "Parenting Payment generally continues during review; suspension for missing information may be reversed without a payment break under specified conditions.",
+      "predicates": [
+        "ssa:providesCounterexampleTo",
+        "ssa:providesConditionalInterimProtection"
+      ],
+      "qualification": "Positive policy counterexample; implementation requires verification.",
+      "requiredEvidence": [
+        "Actual continued payments",
+        "Restoration records"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "CL-14",
+      "source": "JSCF",
+      "fact": "Specific declared-program compliance rules provide payment pending review for serious failure or unemployment non-payment periods but exclude specified other penalties.",
+      "predicates": [
+        "ssa:providesConditionalInterimProtection",
+        "ssa:differsMateriallyFrom"
+      ],
+      "qualification": "Do not generalise to all JobSeeker or Targeted Compliance Framework cases.",
+      "requiredEvidence": [
+        "Applicable scheme",
+        "Decision type",
+        "Actual payment"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "CL-15",
+      "source": "ARC",
+      "fact": "Administrative Review Council inquiry into social security review legislation is underway; published consultation closed in September 2025.",
+      "predicates": [
+        "ssa:requiresIndependentAuditOf",
+        "ssa:requiresNonrecurrenceEvidence"
+      ],
+      "qualification": "Inquiry is not implemented reform.",
+      "requiredEvidence": [
+        "Final report",
+        "Government response",
+        "Outcome evaluation"
+      ],
+      "mappingStatus": "candidate"
+    },
+    {
+      "id": "CL-16",
+      "source": "DSS610",
+      "fact": "Internal review notices must state reasons, factual findings, evidence and further review rights.",
+      "predicates": [
+        "ssa:requiresAccessibleExplanationOf",
+        "ssa:independentlyVerifiesRealisedAccess"
+      ],
+      "qualification": "Formal notice duty is not proof of actual comprehensibility or accessible delivery.",
+      "requiredEvidence": [
+        "Notice delivery",
+        "Format",
+        "Comprehension and actual review access"
+      ],
+      "mappingStatus": "candidate"
+    }
+  ],
+  "sdgTargets": [
+    "1.3",
+    "10.2",
+    "10.3",
+    "16.3",
+    "16.6",
+    "16.10"
+  ],
+  "comparisons": [
+    {
+      "file": "legal-aid-realised-access-case.json",
+      "basis": "Legal representation and appeal access must be verified rather than assumed."
+    },
+    {
+      "file": "robodebt-comparative-case.json",
+      "basis": "Historical welfare correction and residual harm; no inference that present decisions are unlawful."
+    }
+  ],
+  "futureChecks": [
+    {
+      "id": "CL-FC-01",
+      "acceptance": "Recover payment-specific legislation and eligibility, including exceptions and effective dates.",
+      "status": "not_run"
+    },
+    {
+      "id": "CL-FC-02",
+      "acceptance": "Measure review waiting times by payment type, urgency and outcome; include abandoned and never-lodged reviews.",
+      "status": "not_run"
+    },
+    {
+      "id": "CL-FC-03",
+      "acceptance": "Measure interim support requests, grants, refusals and actual payments.",
+      "status": "not_run"
+    },
+    {
+      "id": "CL-FC-04",
+      "acceptance": "Investigate backdating and notice barriers, including inaccessible communication.",
+      "status": "not_run"
+    },
+    {
+      "id": "CL-FC-05",
+      "acceptance": "Compare initial claim denial with suspension, reduction, cancellation and debt decisions.",
+      "status": "not_run"
+    },
+    {
+      "id": "CL-FC-06",
+      "acceptance": "Verify actual support during DSP assessment, Special Benefit and Parenting Payment review.",
+      "status": "not_run"
+    },
+    {
+      "id": "CL-FC-07",
+      "acceptance": "Verify compliance framework scope and current protective measures from authoritative records.",
+      "status": "not_run"
+    },
+    {
+      "id": "CL-FC-08",
+      "acceptance": "Follow Administrative Review Council inquiry and Ombudsman independent follow-up.",
+      "status": "not_run"
+    },
+    {
+      "id": "CL-FC-09",
+      "acceptance": "Measure financial correction separately from residual hardship, displacement and verified recovery.",
+      "status": "not_run"
+    },
+    {
+      "id": "CL-FC-10",
+      "acceptance": "Test accessible legal assistance and alternatives without assuming referral equals access.",
+      "status": "not_run"
+    }
+  ],
+  "decisionBoundary": {
+    "noAutomaticEligibilityDetermination": true,
+    "noAutomaticLegalDetermination": true,
+    "noIndividualHealthInference": true,
+    "advisoryOnly": true
+  }
+}

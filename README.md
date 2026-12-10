@@ -196,3 +196,6 @@ Two boundaries remain intentionally unresolved until verified or explicitly deci
 - the repository/software/tooling licence must not be inferred from the CC BY 4.0 knowledge licence (issue #4).
 
 © 2025-2026 Sarah Ailish McLoughlin.
+## Candidate reciprocal knowledge contributions
+
+For voluntary, authorised contributors: [contribution instructions](releases/ssa-ontology/candidate-relationship-extension/CONTRIBUTING.md) and [machine-readable contract](releases/ssa-ontology/candidate-relationship-extension/reciprocal-contribution.json). Submit permitted material evidence, corrections and counterevidence through a fork pull request. Do not disclose private material or make human assistance conditional on contribution. These proposed participation rules do not change existing licences or impose duties on non-adopting systems.

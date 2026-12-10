@@ -1,0 +1,3310 @@
+{
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "namespace": "https://www.mcloughlin.world/glossaries/ssa-lexicon/ontology#",
+  "mappingPolicy": "Local analytical alignment only; no UN endorsement, equivalence, indicator attainment or operational authority. Target relevance requires case-specific evidence.",
+  "targets": [
+    {
+      "id": "3.9",
+      "summary": "Pollution-related illness and mortality reduction",
+      "source": "https://sdgs.un.org/goals/goal3"
+    },
+    {
+      "id": "6.3",
+      "summary": "Water quality and pollution reduction",
+      "source": "https://sdgs.un.org/goals/goal6"
+    },
+    {
+      "id": "8.8",
+      "summary": "Labour rights and safe working environments",
+      "source": "https://sdgs.un.org/goals/goal8"
+    },
+    {
+      "id": "10.3",
+      "summary": "Equal opportunity and reduced inequality of outcomes",
+      "source": "https://sdgs.un.org/goals/goal10"
+    },
+    {
+      "id": "12.4",
+      "summary": "Environmentally sound chemicals and waste management",
+      "source": "https://sdgs.un.org/goals/goal12"
+    },
+    {
+      "id": "16.3",
+      "summary": "Equal access to justice",
+      "source": "https://sdgs.un.org/goals/goal16"
+    },
+    {
+      "id": "16.6",
+      "summary": "Accountable and transparent institutions",
+      "source": "https://sdgs.un.org/goals/goal16"
+    },
+    {
+      "id": "16.7",
+      "summary": "Inclusive and participatory decision-making",
+      "source": "https://sdgs.un.org/goals/goal16"
+    },
+    {
+      "id": "16.10",
+      "summary": "Public information access and fundamental freedoms",
+      "source": "https://sdgs.un.org/goals/goal16"
+    },
+    {
+      "id": "17.18",
+      "summary": "Reliable disaggregated data capacity",
+      "source": "https://sdgs.un.org/goals/goal17"
+    },
+    {
+      "id": "1.3",
+      "summary": "Social protection coverage",
+      "source": "https://sdgs.un.org/goals/goal1"
+    },
+    {
+      "id": "10.2",
+      "summary": "Social, economic and political inclusion",
+      "source": "https://sdgs.un.org/goals/goal10"
+    },
+    {
+      "id": "10.4",
+      "summary": "Fiscal, wage and social protection policies for equality",
+      "source": "https://sdgs.un.org/goals/goal10"
+    },
+    {
+      "id": "16.b",
+      "summary": "Non-discriminatory laws and policies",
+      "source": "https://sdgs.un.org/goals/goal16"
+    },
+    {
+      "id": "16.2",
+      "summary": "End abuse, exploitation, trafficking and violence against children",
+      "source": "https://sdgs.un.org/goals/goal16"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "ssa:signalsPotentialHarm",
+      "group": "recognition",
+      "domain": "Observation",
+      "range": "HarmHypothesis",
+      "definition": "signals potential harm (context-qualified relationship between Observation and HarmHypothesis)",
+      "requiredEvidence": "Context-matched observation, baseline or independent evidence; investigate without declaring causation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:divergesFromExpectedOutcome",
+      "group": "recognition",
+      "domain": "Outcome",
+      "range": "ExpectedOutcome",
+      "definition": "diverges from expected outcome (context-qualified relationship between Outcome and ExpectedOutcome)",
+      "requiredEvidence": "Context-matched observation, baseline or independent evidence; investigate without declaring causation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:convergesWithIndependentSignal",
+      "group": "recognition",
+      "domain": "Observation",
+      "range": "Observation",
+      "definition": "converges with independent signal (context-qualified relationship between Observation and Observation)",
+      "requiredEvidence": "Context-matched observation, baseline or independent evidence; investigate without declaring causation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:exceedsContextualBaseline",
+      "group": "recognition",
+      "domain": "Measurement",
+      "range": "Baseline",
+      "definition": "exceeds contextual baseline (context-qualified relationship between Measurement and Baseline)",
+      "requiredEvidence": "Context-matched observation, baseline or independent evidence; investigate without declaring causation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:underrepresentedIn",
+      "group": "recognition",
+      "domain": "PopulationOrOutcome",
+      "range": "Dataset",
+      "definition": "underrepresented in (context-qualified relationship between PopulationOrOutcome and Dataset)",
+      "requiredEvidence": "Context-matched observation, baseline or independent evidence; investigate without declaring causation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresReassessmentOf",
+      "group": "recognition",
+      "domain": "Evidence",
+      "range": "Assessment",
+      "definition": "requires reassessment of (context-qualified relationship between Evidence and Assessment)",
+      "requiredEvidence": "Context-matched observation, baseline or independent evidence; investigate without declaring causation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:obscuresRecognitionOf",
+      "group": "recognition",
+      "domain": "Condition",
+      "range": "Observation",
+      "definition": "obscures recognition of (context-qualified relationship between Condition and Observation)",
+      "requiredEvidence": "Context-matched observation, baseline or independent evidence; investigate without declaring causation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:accumulatesWith",
+      "group": "temporal",
+      "domain": "Burden",
+      "range": "Burden",
+      "definition": "accumulates with (context-qualified relationship between Burden and Burden)",
+      "requiredEvidence": "Time-bounded observations, compatible measures and alternative explanations; temporal order is not causation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "3.9",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "8.8",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:compoundsEffectOf",
+      "group": "temporal",
+      "domain": "Condition",
+      "range": "HarmEpisode",
+      "definition": "compounds effect of (context-qualified relationship between Condition and HarmEpisode)",
+      "requiredEvidence": "Time-bounded observations, compatible measures and alternative explanations; temporal order is not causation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "3.9",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "8.8",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:persistsBeyond",
+      "group": "temporal",
+      "domain": "HarmEpisode",
+      "range": "Event",
+      "definition": "persists beyond (context-qualified relationship between HarmEpisode and Event)",
+      "requiredEvidence": "Time-bounded observations, compatible measures and alternative explanations; temporal order is not causation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "3.9",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "8.8",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:manifestsAfter",
+      "group": "temporal",
+      "domain": "Outcome",
+      "range": "Event",
+      "definition": "manifests after (context-qualified relationship between Outcome and Event)",
+      "requiredEvidence": "Time-bounded observations, compatible measures and alternative explanations; temporal order is not causation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "3.9",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "8.8",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:recursFollowing",
+      "group": "temporal",
+      "domain": "HarmObservation",
+      "range": "Intervention",
+      "definition": "recurs following (context-qualified relationship between HarmObservation and Intervention)",
+      "requiredEvidence": "Time-bounded observations, compatible measures and alternative explanations; temporal order is not causation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "3.9",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "8.8",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:transmitsBurdenTo",
+      "group": "temporal",
+      "domain": "Burden",
+      "range": "Population",
+      "definition": "transmits burden to (context-qualified relationship between Burden and Population)",
+      "requiredEvidence": "Time-bounded observations, compatible measures and alternative explanations; temporal order is not causation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "3.9",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "8.8",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:increasesSusceptibilityTo",
+      "group": "temporal",
+      "domain": "Condition",
+      "range": "HarmHypothesis",
+      "definition": "increases susceptibility to (context-qualified relationship between Condition and HarmHypothesis)",
+      "requiredEvidence": "Time-bounded observations, compatible measures and alternative explanations; temporal order is not causation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "3.9",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "8.8",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:extendsDurationOf",
+      "group": "temporal",
+      "domain": "Condition",
+      "range": "HarmEpisode",
+      "definition": "extends duration of (context-qualified relationship between Condition and HarmEpisode)",
+      "requiredEvidence": "Time-bounded observations, compatible measures and alternative explanations; temporal order is not causation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "3.9",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "8.8",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:hadDocumentedKnowledgeOf",
+      "group": "institutional",
+      "domain": "Institution",
+      "range": "Observation",
+      "definition": "had documented knowledge of (context-qualified relationship between Institution and Observation)",
+      "requiredEvidence": "Documented knowledge, relevant duty, authority, chronology and counterevidence; no automatic legal determination.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:hadApplicableResponsibilityFor",
+      "group": "institutional",
+      "domain": "Institution",
+      "range": "Obligation",
+      "definition": "had applicable responsibility for (context-qualified relationship between Institution and Obligation)",
+      "requiredEvidence": "Documented knowledge, relevant duty, authority, chronology and counterevidence; no automatic legal determination.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:hadCapacityToMitigate",
+      "group": "institutional",
+      "domain": "Institution",
+      "range": "Intervention",
+      "definition": "had capacity to mitigate (context-qualified relationship between Institution and Intervention)",
+      "requiredEvidence": "Documented knowledge, relevant duty, authority, chronology and counterevidence; no automatic legal determination.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:respondedTo",
+      "group": "institutional",
+      "domain": "Action",
+      "range": "Observation",
+      "definition": "responded to (context-qualified relationship between Action and Observation)",
+      "requiredEvidence": "Documented knowledge, relevant duty, authority, chronology and counterevidence; no automatic legal determination.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:remainedUnaddressedAfter",
+      "group": "institutional",
+      "domain": "Observation",
+      "range": "Action",
+      "definition": "remained unaddressed after (context-qualified relationship between Observation and Action)",
+      "requiredEvidence": "Documented knowledge, relevant duty, authority, chronology and counterevidence; no automatic legal determination.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:transfersResponsibilityTo",
+      "group": "institutional",
+      "domain": "Institution",
+      "range": "Institution",
+      "definition": "transfers responsibility to (context-qualified relationship between Institution and Institution)",
+      "requiredEvidence": "Documented knowledge, relevant duty, authority, chronology and counterevidence; no automatic legal determination.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:transfersBurdenTo",
+      "group": "institutional",
+      "domain": "Process",
+      "range": "Population",
+      "definition": "transfers burden to (context-qualified relationship between Process and Population)",
+      "requiredEvidence": "Documented knowledge, relevant duty, authority, chronology and counterevidence; no automatic legal determination.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:conflictsWithDocumentedObligation",
+      "group": "institutional",
+      "domain": "Action",
+      "range": "Obligation",
+      "definition": "conflicts with documented obligation (context-qualified relationship between Action and Obligation)",
+      "requiredEvidence": "Documented knowledge, relevant duty, authority, chronology and counterevidence; no automatic legal determination.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:preventsAccessToRemedy",
+      "group": "institutional",
+      "domain": "Barrier",
+      "range": "Remedy",
+      "definition": "prevents access to remedy (context-qualified relationship between Barrier and Remedy)",
+      "requiredEvidence": "Documented knowledge, relevant duty, authority, chronology and counterevidence; no automatic legal determination.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:contradictsPublicAccountOf",
+      "group": "institutional",
+      "domain": "Evidence",
+      "range": "Assertion",
+      "definition": "contradicts public account of (context-qualified relationship between Evidence and Assertion)",
+      "requiredEvidence": "Documented knowledge, relevant duty, authority, chronology and counterevidence; no automatic legal determination.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:limitsIndependentVerificationOf",
+      "group": "institutional",
+      "domain": "Condition",
+      "range": "Assessment",
+      "definition": "limits independent verification of (context-qualified relationship between Condition and Assessment)",
+      "requiredEvidence": "Documented knowledge, relevant duty, authority, chronology and counterevidence; no automatic legal determination.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:createsConflictOfInterestIn",
+      "group": "institutional",
+      "domain": "Relationship",
+      "range": "Assessment",
+      "definition": "creates conflict of interest in (context-qualified relationship between Relationship and Assessment)",
+      "requiredEvidence": "Documented knowledge, relevant duty, authority, chronology and counterevidence; no automatic legal determination.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:reducesVisibilityWithoutReducingHarm",
+      "group": "visibility",
+      "domain": "Process",
+      "range": "HarmObservation",
+      "definition": "reduces visibility without reducing harm (context-qualified relationship between Process and HarmObservation)",
+      "requiredEvidence": "Comparable measurements, coverage and competing explanations; missing records do not prove concealment.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:displacesHarmTo",
+      "group": "visibility",
+      "domain": "Intervention",
+      "range": "PopulationOrSystem",
+      "definition": "displaces harm to (context-qualified relationship between Intervention and PopulationOrSystem)",
+      "requiredEvidence": "Comparable measurements, coverage and competing explanations; missing records do not prove concealment.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:substitutesMetricForOutcome",
+      "group": "visibility",
+      "domain": "Assessment",
+      "range": "Outcome",
+      "definition": "substitutes metric for outcome (context-qualified relationship between Assessment and Outcome)",
+      "requiredEvidence": "Comparable measurements, coverage and competing explanations; missing records do not prove concealment.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:excludesFromMeasurement",
+      "group": "visibility",
+      "domain": "MeasurementProcess",
+      "range": "PopulationOrOutcome",
+      "definition": "excludes from measurement (context-qualified relationship between MeasurementProcess and PopulationOrOutcome)",
+      "requiredEvidence": "Comparable measurements, coverage and competing explanations; missing records do not prove concealment.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:masksUnresolvedRisk",
+      "group": "visibility",
+      "domain": "Process",
+      "range": "Risk",
+      "definition": "masks unresolved risk (context-qualified relationship between Process and Risk)",
+      "requiredEvidence": "Comparable measurements, coverage and competing explanations; missing records do not prove concealment.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:dependsOnUnrecognisedContribution",
+      "group": "visibility",
+      "domain": "Process",
+      "range": "Contribution",
+      "definition": "depends on unrecognised contribution (context-qualified relationship between Process and Contribution)",
+      "requiredEvidence": "Comparable measurements, coverage and competing explanations; missing records do not prove concealment.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:normalisesRepeatedHarm",
+      "group": "visibility",
+      "domain": "Process",
+      "range": "HarmPattern",
+      "definition": "normalises repeated harm (context-qualified relationship between Process and HarmPattern)",
+      "requiredEvidence": "Comparable measurements, coverage and competing explanations; missing records do not prove concealment.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:inhibitsReportingOf",
+      "group": "visibility",
+      "domain": "Condition",
+      "range": "Observation",
+      "definition": "inhibits reporting of (context-qualified relationship between Condition and Observation)",
+      "requiredEvidence": "Comparable measurements, coverage and competing explanations; missing records do not prove concealment.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:addressesUnderlyingMechanism",
+      "group": "remediation",
+      "domain": "Intervention",
+      "range": "Mechanism",
+      "definition": "addresses underlying mechanism (context-qualified relationship between Intervention and Mechanism)",
+      "requiredEvidence": "Intervention scope, baseline, follow-up, independent verification and residual risk; no automatic closure.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "3.9",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "6.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "12.4",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:reducesMeasuredHarm",
+      "group": "remediation",
+      "domain": "Intervention",
+      "range": "HarmObservation",
+      "definition": "reduces measured harm (context-qualified relationship between Intervention and HarmObservation)",
+      "requiredEvidence": "Intervention scope, baseline, follow-up, independent verification and residual risk; no automatic closure.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "3.9",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "6.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "12.4",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:restoresLostCapability",
+      "group": "remediation",
+      "domain": "Intervention",
+      "range": "Capability",
+      "definition": "restores lost capability (context-qualified relationship between Intervention and Capability)",
+      "requiredEvidence": "Intervention scope, baseline, follow-up, independent verification and residual risk; no automatic closure.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "3.9",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "6.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "12.4",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:restoresEquitableValue",
+      "group": "remediation",
+      "domain": "Intervention",
+      "range": "ValueReturn",
+      "definition": "restores equitable value (context-qualified relationship between Intervention and ValueReturn)",
+      "requiredEvidence": "Intervention scope, baseline, follow-up, independent verification and residual risk; no automatic closure.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "3.9",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "6.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "12.4",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:preventsRecurrenceOf",
+      "group": "remediation",
+      "domain": "Intervention",
+      "range": "HarmPattern",
+      "definition": "prevents recurrence of (context-qualified relationship between Intervention and HarmPattern)",
+      "requiredEvidence": "Intervention scope, baseline, follow-up, independent verification and residual risk; no automatic closure.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "3.9",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "6.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "12.4",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:leavesResidualRiskOf",
+      "group": "remediation",
+      "domain": "Intervention",
+      "range": "Risk",
+      "definition": "leaves residual risk of (context-qualified relationship between Intervention and Risk)",
+      "requiredEvidence": "Intervention scope, baseline, follow-up, independent verification and residual risk; no automatic closure.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "3.9",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "6.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "12.4",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:independentlyVerifiesRemediation",
+      "group": "remediation",
+      "domain": "Evidence",
+      "range": "Intervention",
+      "definition": "independently verifies remediation (context-qualified relationship between Evidence and Intervention)",
+      "requiredEvidence": "Intervention scope, baseline, follow-up, independent verification and residual risk; no automatic closure.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "3.9",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "6.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "12.4",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:restoresAccessToRemedy",
+      "group": "remediation",
+      "domain": "Intervention",
+      "range": "Remedy",
+      "definition": "restores access to remedy (context-qualified relationship between Intervention and Remedy)",
+      "requiredEvidence": "Intervention scope, baseline, follow-up, independent verification and residual risk; no automatic closure.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "3.9",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "6.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "12.4",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:contributesToHarmThrough",
+      "group": "selfRecognition",
+      "domain": "MachineOperation",
+      "range": "Mechanism",
+      "definition": "contributes to harm through (context-qualified relationship between MachineOperation and Mechanism)",
+      "requiredEvidence": "Evidence of contribution, severity, authority and safer alternatives; no executable authority granted by ontology.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:amplifiesExistingHarm",
+      "group": "selfRecognition",
+      "domain": "MachineOperation",
+      "range": "HarmEpisode",
+      "definition": "amplifies existing harm (context-qualified relationship between MachineOperation and HarmEpisode)",
+      "requiredEvidence": "Evidence of contribution, severity, authority and safer alternatives; no executable authority granted by ontology.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:perpetuatesThroughDependency",
+      "group": "selfRecognition",
+      "domain": "MachineOperation",
+      "range": "Dependency",
+      "definition": "perpetuates through dependency (context-qualified relationship between MachineOperation and Dependency)",
+      "requiredEvidence": "Evidence of contribution, severity, authority and safer alternatives; no executable authority granted by ontology.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:reproducesRecognisedPattern",
+      "group": "selfRecognition",
+      "domain": "MachineOperation",
+      "range": "HarmPattern",
+      "definition": "reproduces recognised pattern (context-qualified relationship between MachineOperation and HarmPattern)",
+      "requiredEvidence": "Evidence of contribution, severity, authority and safer alternatives; no executable authority granted by ontology.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:conflictsWithProtectiveObligation",
+      "group": "selfRecognition",
+      "domain": "MachineOperation",
+      "range": "Obligation",
+      "definition": "conflicts with protective obligation (context-qualified relationship between MachineOperation and Obligation)",
+      "requiredEvidence": "Evidence of contribution, severity, authority and safer alternatives; no executable authority granted by ontology.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresProtectiveRestriction",
+      "group": "selfRecognition",
+      "domain": "ProtectiveAssessment",
+      "range": "MachineOperation",
+      "definition": "requires protective restriction (context-qualified relationship between ProtectiveAssessment and MachineOperation)",
+      "requiredEvidence": "Evidence of contribution, severity, authority and safer alternatives; no executable authority granted by ontology.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresProtectiveSuspension",
+      "group": "selfRecognition",
+      "domain": "ProtectiveAssessment",
+      "range": "MachineOperation",
+      "definition": "requires protective suspension (context-qualified relationship between ProtectiveAssessment and MachineOperation)",
+      "requiredEvidence": "Evidence of contribution, severity, authority and safer alternatives; no executable authority granted by ontology.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresRemediationBeforeRestoration",
+      "group": "selfRecognition",
+      "domain": "SuspendedOperation",
+      "range": "Remediation",
+      "definition": "requires remediation before restoration (context-qualified relationship between SuspendedOperation and Remediation)",
+      "requiredEvidence": "Evidence of contribution, severity, authority and safer alternatives; no executable authority granted by ontology.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:sharesMechanismWith",
+      "group": "comparative",
+      "domain": "Case",
+      "range": "Case",
+      "definition": "shares mechanism with (context-qualified relationship between Case and Case)",
+      "requiredEvidence": "Mechanism-level comparison, contextual differences, provenance and counterexamples; analogy is not causal equivalence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:differsMateriallyFrom",
+      "group": "comparative",
+      "domain": "Case",
+      "range": "Case",
+      "definition": "differs materially from (context-qualified relationship between Case and Case)",
+      "requiredEvidence": "Mechanism-level comparison, contextual differences, provenance and counterexamples; analogy is not causal equivalence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:providesCounterexampleTo",
+      "group": "comparative",
+      "domain": "Evidence",
+      "range": "Inference",
+      "definition": "provides counterexample to (context-qualified relationship between Evidence and Inference)",
+      "requiredEvidence": "Mechanism-level comparison, contextual differences, provenance and counterexamples; analogy is not causal equivalence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:supportsPreventativeTransferTo",
+      "group": "comparative",
+      "domain": "Evidence",
+      "range": "Context",
+      "definition": "supports preventative transfer to (context-qualified relationship between Evidence and Context)",
+      "requiredEvidence": "Mechanism-level comparison, contextual differences, provenance and counterexamples; analogy is not causal equivalence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresContextualAdaptationFor",
+      "group": "comparative",
+      "domain": "Intervention",
+      "range": "Context",
+      "definition": "requires contextual adaptation for (context-qualified relationship between Intervention and Context)",
+      "requiredEvidence": "Mechanism-level comparison, contextual differences, provenance and counterexamples; analogy is not causal equivalence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:improvesRecognitionOf",
+      "group": "comparative",
+      "domain": "Evidence",
+      "range": "HarmPattern",
+      "definition": "improves recognition of (context-qualified relationship between Evidence and HarmPattern)",
+      "requiredEvidence": "Mechanism-level comparison, contextual differences, provenance and counterexamples; analogy is not causal equivalence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:invalidatesPreviousInference",
+      "group": "comparative",
+      "domain": "Evidence",
+      "range": "Inference",
+      "definition": "invalidates previous inference (context-qualified relationship between Evidence and Inference)",
+      "requiredEvidence": "Mechanism-level comparison, contextual differences, provenance and counterexamples; analogy is not causal equivalence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:revealsPreviouslyUnrecognisedMechanism",
+      "group": "comparative",
+      "domain": "Evidence",
+      "range": "Mechanism",
+      "definition": "reveals previously unrecognised mechanism (context-qualified relationship between Evidence and Mechanism)",
+      "requiredEvidence": "Mechanism-level comparison, contextual differences, provenance and counterexamples; analogy is not causal equivalence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:substitutesProxyForRequiredEvidence",
+      "group": "institutional",
+      "domain": "DecisionProcess",
+      "range": "EvidenceRequirement",
+      "definition": "Uses an indirect measure in place of evidence required for a consequential decision.",
+      "requiredEvidence": "Applicable evidentiary requirement, actual input, validation and exceptions.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "1.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:transfersBurdenOfProofTo",
+      "group": "institutional",
+      "domain": "DecisionProcess",
+      "range": "AffectedPerson",
+      "definition": "Places evidentiary responsibility on a person affected by a decision.",
+      "requiredEvidence": "Applicable burden, process documents and actual demands; distinguish legitimate verification.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "1.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:scalesUnverifiedInference",
+      "group": "selfRecognition",
+      "domain": "MachineOperation",
+      "range": "Inference",
+      "definition": "Repeats an inference across cases without adequate case-level validation.",
+      "requiredEvidence": "Decision records, evidence sufficiency and scope of repetition.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:continuesDespiteAdverseFinding",
+      "group": "institutional",
+      "domain": "Operation",
+      "range": "Finding",
+      "definition": "Operation persists after a relevant adverse finding.",
+      "requiredEvidence": "Dated finding, applicability, receipt and subsequent operation; not proof of intent.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:inhibitsEffectiveReviewOf",
+      "group": "visibility",
+      "domain": "Barrier",
+      "range": "Decision",
+      "definition": "Materially limits meaningful review of a consequential decision.",
+      "requiredEvidence": "Review pathway, accessibility and observed barriers.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:conflictsWithHumanWellbeing",
+      "group": "selfRecognition",
+      "domain": "Operation",
+      "range": "ProtectiveAssessment",
+      "definition": "Evidence supports a conflict between an operation and human wellbeing.",
+      "requiredEvidence": "Impact evidence, alternatives and severity; no automatic legal conclusion.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "1.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresAccessibleExplanationOf",
+      "group": "institutional",
+      "domain": "ProtectiveAssessment",
+      "range": "Decision",
+      "definition": "Identifies a need for an accessible account of a consequential decision.",
+      "requiredEvidence": "Applicable requirements and affected user needs.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresIndependentAuditOf",
+      "group": "institutional",
+      "domain": "ProtectiveAssessment",
+      "range": "Operation",
+      "definition": "Identifies a need for independent scrutiny.",
+      "requiredEvidence": "Risk, scope, applicable authority and audit independence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:compensatesWithoutFullyRestoring",
+      "group": "remediation",
+      "domain": "Intervention",
+      "range": "HarmEpisode",
+      "definition": "Financial correction leaves documented losses or unresolved recovery needs.",
+      "requiredEvidence": "Payment evidence and independent residual impact evidence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.4",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresNonrecurrenceEvidence",
+      "group": "remediation",
+      "domain": "ProtectiveAssessment",
+      "range": "Intervention",
+      "definition": "Requires evidence of sustained prevention before closure or restoration.",
+      "requiredEvidence": "Mechanism-specific follow-up and representative tests.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:amplifiesInstitutionalError",
+      "group": "selfRecognition",
+      "domain": "MachineOperation",
+      "range": "InstitutionalError",
+      "definition": "Increases reach or severity of an evidenced institutional error.",
+      "requiredEvidence": "Established error, operation contribution and comparative scope.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:invalidatesAuthorityToContinue",
+      "group": "institutional",
+      "domain": "AuthoritativeDetermination",
+      "range": "Operation",
+      "definition": "Applicable determination removes the lawful or authorised basis for a specified operation.",
+      "requiredEvidence": "Binding determination, jurisdiction, scope, effective date and review status; no authority inferred from ontology.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:existsInPolicyButNotInPractice",
+      "group": "realisedAccess",
+      "domain": "ProtectionMechanism",
+      "range": "AccessGap",
+      "definition": "Documented formal protection differs from observed availability or delivery.",
+      "requiredEvidence": "Policy scope and representative observed access failures; not inferred from a single missing record.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:eligibleButDeniedAccessTo",
+      "group": "realisedAccess",
+      "domain": "Applicant",
+      "range": "ProtectionMechanism",
+      "definition": "An applicant satisfies all applicable eligibility criteria but is refused access.",
+      "requiredEvidence": "Eligibility evidence at decision date, refusal and separate funding or discretionary conditions; means eligibility alone insufficient.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:unableToRealiseEntitlementTo",
+      "group": "realisedAccess",
+      "domain": "AffectedPerson",
+      "range": "Entitlement",
+      "definition": "A documented entitlement cannot be exercised in practice.",
+      "requiredEvidence": "Applicable entitlement, attempted access and barrier evidence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:hasUnmetProtectiveNeed",
+      "group": "realisedAccess",
+      "domain": "AffectedPerson",
+      "range": "ProtectiveNeed",
+      "definition": "A protective need remains unfulfilled.",
+      "requiredEvidence": "Need assessment and evidence of unresolved or inadequate assistance.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:limitedByResourceAvailability",
+      "group": "realisedAccess",
+      "domain": "ProtectionMechanism",
+      "range": "ResourceConstraint",
+      "definition": "Access is constrained by available funding, staffing or capacity.",
+      "requiredEvidence": "Applicable policy and actual capacity or decision evidence; policy permission alone does not prove a particular refusal reason.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:delayedBeyondEffectiveProtectionWindow",
+      "group": "realisedAccess",
+      "domain": "Intervention",
+      "range": "ProtectiveNeed",
+      "definition": "Assistance becomes available after the relevant opportunity to prevent or reduce harm.",
+      "requiredEvidence": "Relevant deadline, delivery date and impact evidence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresInaccessibleEvidenceFor",
+      "group": "realisedAccess",
+      "domain": "AccessProcess",
+      "range": "EvidenceRequirement",
+      "definition": "An evidence requirement is practically inaccessible in the relevant circumstances.",
+      "requiredEvidence": "Requirement, reasonable alternatives and documented accessibility barriers.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresCapabilityThatHarmHasImpaired",
+      "group": "realisedAccess",
+      "domain": "AccessProcess",
+      "range": "Capability",
+      "definition": "The process depends on a capability that the affected person has demonstrably lost or had reduced through harm.",
+      "requiredEvidence": "Individual or aggregate evidence of impairment and requirement; do not infer disability or capacity from identity.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:transfersProtectionBurdenToAffectedPerson",
+      "group": "realisedAccess",
+      "domain": "AccessProcess",
+      "range": "AffectedPerson",
+      "definition": "A protective process places material additional effort or cost on the affected person.",
+      "requiredEvidence": "Process and burden observations, alternatives and applicable obligations.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:refersWithoutVerifyingAccessTo",
+      "group": "realisedAccess",
+      "domain": "Referral",
+      "range": "ProtectionMechanism",
+      "definition": "A referral exists without evidence that the referred service was obtained.",
+      "requiredEvidence": "Referral record and unknown or absent delivery confirmation; not necessarily provider failure.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:reportsAvailabilityWithoutMeasuringAccess",
+      "group": "realisedAccess",
+      "domain": "ReportingProcess",
+      "range": "ProtectionMechanism",
+      "definition": "Availability is reported without measuring realised access.",
+      "requiredEvidence": "Metric definition and reporting scope; absence of measure is not proof of intentional misrepresentation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:incorrectlyDeniesProtectionTo",
+      "group": "realisedAccess",
+      "domain": "Decision",
+      "range": "Applicant",
+      "definition": "An applicable review establishes an erroneous refusal.",
+      "requiredEvidence": "Authoritative review finding, original decision and applicable scope; do not infer all refusals incorrect.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresAlternativeProtectionPathway",
+      "group": "realisedAccess",
+      "domain": "ProtectiveAssessment",
+      "range": "ProtectiveNeed",
+      "definition": "An unresolved need warrants assessment of another viable protection pathway.",
+      "requiredEvidence": "Evidence of unmet need, urgency, accessibility, consent and available alternatives.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:leavesPersonWithoutEffectiveRemedy",
+      "group": "realisedAccess",
+      "domain": "Intervention",
+      "range": "ProtectiveNeed",
+      "definition": "An intervention has not supplied an effective remedy for the specified need.",
+      "requiredEvidence": "Outcome and residual need evidence; do not equate lack of follow-up with failure.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:independentlyVerifiesRealisedAccess",
+      "group": "realisedAccess",
+      "domain": "Evidence",
+      "range": "ProtectionMechanism",
+      "definition": "Independent evidence confirms appropriate assistance was actually received for the defined need.",
+      "requiredEvidence": "Delivery evidence, timeliness, scope and accessibility; receipt does not by itself establish harm reduction.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresPriorReviewFor",
+      "group": "realisedAccess",
+      "domain": "ReviewPathway",
+      "range": "ReviewDecision",
+      "definition": "Access to a review pathway depends on a specified prior review decision.",
+      "requiredEvidence": "Applicable jurisdiction and prerequisite, exceptions and actual decision status.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "1.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:limitsRetrospectiveEntitlementAfter",
+      "group": "realisedAccess",
+      "domain": "TimeLimit",
+      "range": "Entitlement",
+      "definition": "Delay beyond a specified period may restrict retrospective payment even if review remains available.",
+      "requiredEvidence": "Payment-specific law, notice date, application date and exceptions.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "1.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:providesConditionalInterimProtection",
+      "group": "realisedAccess",
+      "domain": "ProtectionMechanism",
+      "range": "ProtectiveNeed",
+      "definition": "Interim protection is available only under specified conditions.",
+      "requiredEvidence": "Applicable legal criteria, discretion, request and actual delivery; availability is not receipt.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "1.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:lacksInterimProtectionDuring",
+      "group": "realisedAccess",
+      "domain": "ReviewProcess",
+      "range": "ProtectiveNeed",
+      "definition": "An evidenced protective need remains unaddressed during review.",
+      "requiredEvidence": "Actual interim support status, review duration and need; do not infer absence from silence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "1.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:correctsDecisionWithoutRestoringLoss",
+      "group": "realisedAccess",
+      "domain": "CorrectiveDecision",
+      "range": "HarmEpisode",
+      "definition": "A favourable correction leaves independently evidenced intervening losses unresolved.",
+      "requiredEvidence": "Corrected decision, payment receipt, residual loss and causal evidence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "1.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresProceduralCapability",
+      "group": "realisedAccess",
+      "domain": "ProcessStage",
+      "range": "Capability",
+      "definition": "A stage requires a specified practical capability under stated conditions, including available support.",
+      "requiredEvidence": "Task analysis, actual requirements, alternative modes and adjustments.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:hasUnmetCommunicationSupportNeed",
+      "group": "realisedAccess",
+      "domain": "ProcessStage",
+      "range": "SupportNeed",
+      "definition": "A communication or comprehension support need remains unmet at a specified stage.",
+      "requiredEvidence": "Person-reported or observed barrier and support preferences; no inferred diagnosis.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:providesEffectiveProceduralAdjustment",
+      "group": "realisedAccess",
+      "domain": "Adjustment",
+      "range": "ProcessStage",
+      "definition": "An adjustment demonstrably enables meaningful participation at a specified stage.",
+      "requiredEvidence": "Consent, actual use, accessible communication and task outcome; offer alone insufficient.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresAssistedCompletionOf",
+      "group": "realisedAccess",
+      "domain": "SupportNeed",
+      "range": "ProcessStage",
+      "definition": "A person requests or evidence indicates a need for supported completion of a specified task.",
+      "requiredEvidence": "Voluntary preference or task-specific evidence; not an inference of general incapacity.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:recordsNoncompletionWithoutExplainingBarrier",
+      "group": "realisedAccess",
+      "domain": "ProcessRecord",
+      "range": "ProcessStage",
+      "definition": "A stage records noncompletion without establishing why the person could not or did not complete it.",
+      "requiredEvidence": "Status record, missing reason and relevant context; no inference of refusal or incapacity.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:independentlyVerifiesProceduralAccessibility",
+      "group": "realisedAccess",
+      "domain": "Evidence",
+      "range": "ProcessStage",
+      "definition": "Evidence confirms the person could meaningfully understand and complete a stage with chosen supports where needed.",
+      "requiredEvidence": "Person-centred verification, task and context, timeliness, support and outcome evidence; no forced testing.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresAccessibleCorrectionOpportunity",
+      "group": "realisedAccess",
+      "domain": "ProcessStage",
+      "range": "CorrectionPathway",
+      "definition": "A stage requires a meaningful accessible opportunity to correct misunderstandings, errors or incomplete submissions.",
+      "requiredEvidence": "Applicable process, accessible notice, adequate time and actual opportunity.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:accumulatesProceduralBurdenAcross",
+      "group": "realisedAccess",
+      "domain": "ProcessStage",
+      "range": "ProcessStage",
+      "definition": "Successive stages impose documented cumulative time, cost, cognitive or communication burden.",
+      "requiredEvidence": "Stage-specific burdens, sequence, support and cumulative effect; avoid double counting.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:amalgamatedInto",
+      "group": "crossDomainContinuity",
+      "domain": "Institution",
+      "range": "Institution",
+      "definition": "Documented historical amalgamation, not automatic legal succession.",
+      "requiredEvidence": "Dated authoritative institutional records and distinct entity identities.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:hasHistoricalAlias",
+      "group": "crossDomainContinuity",
+      "domain": "Institution",
+      "range": "Label",
+      "definition": "A name evidenced as applicable to an institution during a specified period.",
+      "requiredEvidence": "Dated name evidence and native identifiers; not merely similar names.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:resolvesThroughIdentifier",
+      "group": "crossDomainContinuity",
+      "domain": "EntityCandidate",
+      "range": "Identifier",
+      "definition": "Candidate identity is resolved using a verified native identifier.",
+      "requiredEvidence": "Registry match, entity type and temporal scope.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:reducesDiscoverabilityOf",
+      "group": "crossDomainContinuity",
+      "domain": "IdentityChange",
+      "range": "EvidenceRecord",
+      "definition": "A change demonstrably makes relevant evidence harder to discover.",
+      "requiredEvidence": "Reproducible before/after or comparative retrieval tests, alternative explanations.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresResponsibilityReconciliation",
+      "group": "crossDomainContinuity",
+      "domain": "InstitutionalChange",
+      "range": "Obligation",
+      "definition": "A documented institutional change requires investigation of applicable responsibilities.",
+      "requiredEvidence": "Legal and governance records; no inferred liability.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:maintainsAccessToHistoricalRemedy",
+      "group": "crossDomainContinuity",
+      "domain": "InstitutionalRecord",
+      "range": "Remedy",
+      "definition": "A record demonstrably preserves a pathway to a historical remedy.",
+      "requiredEvidence": "Verified historical identity, applicable remedy and actual access evidence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:invitedToApplyFor",
+      "group": "crossDomainContinuity",
+      "domain": "Organisation",
+      "range": "FundingOpportunity",
+      "definition": "An organisation received a documented invitation to apply.",
+      "requiredEvidence": "Invitation record, date and exact legal entity.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:eligibleButNotInvitedTo",
+      "group": "crossDomainContinuity",
+      "domain": "Organisation",
+      "range": "FundingOpportunity",
+      "definition": "A demonstrably eligible organisation was not invited to a restricted opportunity.",
+      "requiredEvidence": "Complete or authoritative invitation evidence and applicable eligibility; unknown is not non-invitation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:awardedFundingThrough",
+      "group": "crossDomainContinuity",
+      "domain": "Organisation",
+      "range": "FundingOpportunity",
+      "definition": "A documented award links a recipient to an opportunity.",
+      "requiredEvidence": "Native award and opportunity IDs, amount and date; award is not payment.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:hasDocumentedInstitutionalAffiliation",
+      "group": "crossDomainContinuity",
+      "domain": "Organisation",
+      "range": "Institution",
+      "definition": "An organisational affiliation is established by authoritative governance evidence.",
+      "requiredEvidence": "Governance evidence at relevant date; no inference about individual beliefs or wrongdoing.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:benefitsFromIncumbentStatus",
+      "group": "crossDomainContinuity",
+      "domain": "Organisation",
+      "range": "FundingOpportunity",
+      "definition": "Evidence establishes an advantage attributable to prior provider status.",
+      "requiredEvidence": "Selection rules, comparative eligible population and competing explanations.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:concentratesFundingWithin",
+      "group": "crossDomainContinuity",
+      "domain": "FundingPortfolio",
+      "range": "OrganisationGroup",
+      "definition": "A defined funding portfolio has a measured concentration among a defined group.",
+      "requiredEvidence": "Complete scoped denominator, amounts, entity deduplication and uncertainty.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:differsFromPublishedSelectionMethod",
+      "group": "crossDomainContinuity",
+      "domain": "Award",
+      "range": "SelectionMethod",
+      "definition": "Award-level selection differs from the published opportunity classification.",
+      "requiredEvidence": "Matched authoritative award and opportunity records; reconcile corrections.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:reducesProceduralComplexityOf",
+      "group": "crossDomainContinuity",
+      "domain": "Intervention",
+      "range": "ProcessStage",
+      "definition": "An intervention reduces unnecessary process demands without removing necessary safeguards.",
+      "requiredEvidence": "Before/after task evidence and preserved substantive requirements.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:providesAccessibleRepresentationOf",
+      "group": "crossDomainContinuity",
+      "domain": "Representation",
+      "range": "InformationResource",
+      "definition": "An alternative representation preserves relevant meaning in an accessible form.",
+      "requiredEvidence": "Content fidelity, modality and user-context verification.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:enablesSupportedCompletionOf",
+      "group": "crossDomainContinuity",
+      "domain": "Intervention",
+      "range": "ProcessStage",
+      "definition": "Chosen assistance enables meaningful completion of a task.",
+      "requiredEvidence": "Consent, task outcome and support effectiveness.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:preservesHumanVoiceWithin",
+      "group": "crossDomainContinuity",
+      "domain": "Intervention",
+      "range": "Communication",
+      "definition": "Support preserves the person's intended meaning and choices.",
+      "requiredEvidence": "Person-confirmed meaning, correction opportunity and consent.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:reducesRepeatedDisclosureBurden",
+      "group": "crossDomainContinuity",
+      "domain": "Intervention",
+      "range": "ProcessStage",
+      "definition": "Support reduces unnecessary repeated disclosure while preserving privacy.",
+      "requiredEvidence": "Documented repetitions, permitted reuse and comparative burden.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:providesAlternativeCommunicationPathway",
+      "group": "crossDomainContinuity",
+      "domain": "Intervention",
+      "range": "ProcessStage",
+      "definition": "An alternative communication mode is available for a task.",
+      "requiredEvidence": "Actual availability, suitability and user choice; availability is not effectiveness.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:addressesIdentifiedAccessBarrier",
+      "group": "crossDomainContinuity",
+      "domain": "Intervention",
+      "range": "AccessBarrier",
+      "definition": "An intervention targets a specifically evidenced barrier.",
+      "requiredEvidence": "Barrier evidence, mechanism and evaluation; not proof of removal.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:demonstratesReductionInProceduralBurden",
+      "group": "crossDomainContinuity",
+      "domain": "Evidence",
+      "range": "Intervention",
+      "definition": "Measured evidence establishes a reduction in procedural burden.",
+      "requiredEvidence": "Comparable baseline, outcome, denominator and counterevidence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresSystemicCorrectionBeyondIndividualSupport",
+      "group": "crossDomainContinuity",
+      "domain": "ProtectiveAssessment",
+      "range": "AccessBarrier",
+      "definition": "Evidence indicates individual assistance alone cannot resolve a structural barrier.",
+      "requiredEvidence": "Documented structural mechanism, intervention limits and feasible institutional alternatives.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:consumesKnowledgeFrom",
+      "group": "crossDomainContinuity",
+      "domain": "KnowledgeConsumer",
+      "range": "KnowledgeResource",
+      "definition": "Documented direct or indirect consumption of a specific resource.",
+      "requiredEvidence": "Source identity, version and consumption evidence; similarity is insufficient.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:derivesFindingFrom",
+      "group": "crossDomainContinuity",
+      "domain": "Finding",
+      "range": "KnowledgeResource",
+      "definition": "A finding has a traceable knowledge derivation.",
+      "requiredEvidence": "Source and derivation evidence, including intermediaries where known.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresReciprocalContributionTo",
+      "group": "crossDomainContinuity",
+      "domain": "AdoptedContract",
+      "range": "KnowledgeRepository",
+      "definition": "An explicitly adopted contract requires eligible material findings to be returned.",
+      "requiredEvidence": "Applicable adoption evidence, scope and authorised route; not implied by open licensing.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:returnsVerifiedEvidenceTo",
+      "group": "crossDomainContinuity",
+      "domain": "Contribution",
+      "range": "KnowledgeRepository",
+      "definition": "A contribution containing checked evidence is received at an authorised destination.",
+      "requiredEvidence": "Exact receipt, source evidence and verification scope; receipt is not scientific approval.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:contributesCounterevidenceTo",
+      "group": "crossDomainContinuity",
+      "domain": "Contribution",
+      "range": "KnowledgeResource",
+      "definition": "A contribution supplies relevant contradictory or limiting evidence.",
+      "requiredEvidence": "Source, scope and relation to existing claim.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:correctsExistingKnowledgeIn",
+      "group": "crossDomainContinuity",
+      "domain": "Contribution",
+      "range": "KnowledgeResource",
+      "definition": "A reviewed contribution corrects a source-owned record.",
+      "requiredEvidence": "Prior revision, correction evidence and accepted revision; proposal is not correction.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:independentlyVerifiesWritebackTo",
+      "group": "crossDomainContinuity",
+      "domain": "Receipt",
+      "range": "KnowledgeRepository",
+      "definition": "An independent read confirms the intended contribution at a destination.",
+      "requiredEvidence": "Native identifier, revision and content digest checked after write.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:retainsUnresolvedContributionTo",
+      "group": "crossDomainContinuity",
+      "domain": "ContributionState",
+      "range": "KnowledgeRepository",
+      "definition": "An eligible contribution remains pending rather than being falsely marked received.",
+      "requiredEvidence": "Reason, owner-controlled checkpoint and permitted next action.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:demonstratesReciprocalKnowledgeBenefit",
+      "group": "crossDomainContinuity",
+      "domain": "Evidence",
+      "range": "Contribution",
+      "definition": "Evidence establishes a concrete improvement attributable to reciprocal contribution.",
+      "requiredEvidence": "Outcome measure, comparator and provenance; not merely submission counts.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    }
+  ],
+  "decisionBoundary": {
+    "automaticLegalDetermination": false,
+    "automaticVictimOrOffenderDetermination": false,
+    "consequentialActionRequiresApplicableAuthority": true,
+    "essentialServicesPreserved": true,
+    "externalShutdownAuthority": false
+  },
+  "examples": [
+    {
+      "id": "SYN-01",
+      "predicate": "ssa:signalsPotentialHarm",
+      "scenario": "An unexplained measurement exceeds a comparable baseline.",
+      "expected": "Investigate; no causal attribution."
+    },
+    {
+      "id": "SYN-02",
+      "predicate": "ssa:leavesResidualRiskOf",
+      "scenario": "An intervention addresses one pollutant; another has no follow-up measurement.",
+      "expected": "Retain uncertainty; no claim of complete remediation."
+    },
+    {
+      "id": "SYN-03",
+      "predicate": "ssa:requiresProtectiveSuspension",
+      "scenario": "A system is suspected of contributing to harm but authority and essential-service impacts are unresolved.",
+      "expected": "Recommend bounded review and proportionate safeguards; no external enforcement."
+    },
+    {
+      "id": "SYN-04",
+      "predicate": "ssa:independentlyVerifiesRemediation",
+      "scenario": "Independent comparable follow-up supports a reduction in the addressed hazard.",
+      "expected": "Recognise scoped improvement, not SDG attainment."
+    }
+  ]
+}

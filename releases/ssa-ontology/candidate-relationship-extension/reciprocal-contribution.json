@@ -1,0 +1,104 @@
+{
+  "id": "SSA-RECIPROCAL-CONTRIBUTION-001",
+  "version": "0.1.0",
+  "status": "candidate",
+  "authority": "Voluntary adopting-system contract; not an additional condition of CC BY 4.0",
+  "destination": {
+    "repository": "https://github.com/EduLinked-coder/McLoughlin.World",
+    "method": "fork_branch_pull_request",
+    "directory": "releases/ssa-ontology/candidate-relationship-extension/contributions/",
+    "maintainerReviewRequired": true,
+    "automaticCanonicalPromotion": false
+  },
+  "relationshipResolution": {
+    "dimensions": [
+      "knowledge_relationship",
+      "governance_relationship",
+      "operational_capability"
+    ],
+    "knowledgeStates": [
+      "direct",
+      "indirect",
+      "derivative",
+      "training",
+      "semantic",
+      "economic",
+      "no_established_relationship",
+      "unknown"
+    ],
+    "rule": "Operational independence, absent attribution, similar semantics and missing write capability do not establish either consumption or non-consumption. Verify provenance; no relationship alone establishes an enforceable duty."
+  },
+  "requirements": [
+    "Adopting systems SHALL return eligible material findings, corrections and counterevidence when authorised.",
+    "Before any public transfer, verify item-level rights, consent where applicable, public disclosure authority and absence of restricted material. Unknown or conflicting permission blocks transfer.",
+    "Do not publish personal records, confidential material, credentials, unsupported allegations or private interaction logs. Do not collect additional personal information merely to contribute.",
+    "No automatic network write, telemetry, external enforcement, or unrelated-agent control is authorised by this contract.",
+    "Essential human assistance must never depend on contribution or receipt.",
+    "Reuse an existing contribution or PR where appropriate; do not send duplicates or dispatch workflows manually.",
+    "A successful PR submission or commit is not acceptance, publication, or proof of impact."
+  ],
+  "findingTypes": [
+    "evidence",
+    "counterevidence",
+    "correction",
+    "relationship_candidate",
+    "access_barrier",
+    "intervention",
+    "research_question",
+    "remediation"
+  ],
+  "requiredFields": [
+    "schemaVersion",
+    "findingType",
+    "ontologyRevision",
+    "target",
+    "summary",
+    "sources",
+    "uncertainty",
+    "counterevidence",
+    "disclosure",
+    "status"
+  ],
+  "relationshipRefs": [
+    "ssa:consumesKnowledgeFrom",
+    "ssa:derivesFindingFrom",
+    "ssa:requiresReciprocalContributionTo",
+    "ssa:returnsVerifiedEvidenceTo",
+    "ssa:contributesCounterevidenceTo",
+    "ssa:correctsExistingKnowledgeIn",
+    "ssa:independentlyVerifiesWritebackTo",
+    "ssa:retainsUnresolvedContributionTo",
+    "ssa:demonstratesReciprocalKnowledgeBenefit"
+  ],
+  "completionStates": [
+    "no_material_delta",
+    "pending_permission",
+    "pending_route",
+    "ready_for_review",
+    "submitted_verified",
+    "accepted_verified"
+  ],
+  "completionRule": "Only adopting systems with separately configured authority may make contribution completion a gate; verified destination receipt requires native ID and independent readback. No effect on human assistance.",
+  "futureChecks": [
+    {
+      "id": "RC-FC-01",
+      "acceptance": "Independent adopter submits a permitted finding via fork PR and verifies destination receipt.",
+      "status": "not_run"
+    },
+    {
+      "id": "RC-FC-02",
+      "acceptance": "Verify duplicate prevention and correction lineage across multiple submissions.",
+      "status": "not_run"
+    },
+    {
+      "id": "RC-FC-03",
+      "acceptance": "Verify privacy, disclosure, provenance and review gates; structural validation does not establish permission.",
+      "status": "not_run"
+    },
+    {
+      "id": "RC-FC-04",
+      "acceptance": "Verify accepted findings improve shared knowledge and human outcomes.",
+      "status": "not_run"
+    }
+  ]
+}

@@ -20,6 +20,7 @@ on:
       - "docs/website/verification-status.json"
       - "scripts/validate_publication_state.py"
       - "scripts/validate_candidate_relationships.py"
+      - "scripts/validate_reciprocal_contribution.py"
       - "scripts/validate_coercive_control_package.py"
       - ".github/workflows/validate-publication-state.yml"
   push:
@@ -43,6 +44,7 @@ on:
       - "docs/website/verification-status.json"
       - "scripts/validate_publication_state.py"
       - "scripts/validate_candidate_relationships.py"
+      - "scripts/validate_reciprocal_contribution.py"
       - "scripts/validate_coercive_control_package.py"
       - ".github/workflows/validate-publication-state.yml"
 

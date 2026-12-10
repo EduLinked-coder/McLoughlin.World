@@ -1,0 +1,315 @@
+{
+  "id": "AU-REDCLIFFE-INSTITUTIONAL-IDENTITY",
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "sources": [
+    {
+      "id": "SCCC",
+      "url": "https://www.sccc.qld.edu.au/about/our-college/history",
+      "kind": "institution_self_report",
+      "locator": "History of our College",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "SCCC30",
+      "url": "https://www.sccc.qld.edu.au/about/our-college/celebrating25years",
+      "kind": "institution_self_report",
+      "locator": "Celebrating 30 Years; seven predecessor schools",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "QLD-HANSARD",
+      "url": "https://documents.parliament.qld.gov.au/events/han/1993/930914ha.pdf#page=69",
+      "kind": "official_parliamentary_record",
+      "locator": "14 September 1993; proposed amalgamation and stated rationale; visual page check outstanding",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "QLD-SCHOOLS",
+      "url": "https://education.qld.gov.au/about/history/Pages/openingClosingDates.aspx",
+      "kind": "official_school_register",
+      "locator": "Southern Cross Catholic College opening 1 January 1995",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "NRS-OLHC",
+      "url": "https://www.nationalredress.gov.au/institutions/our-lady-help-christians-redcliffe",
+      "kind": "official_redress_directory",
+      "locator": "1922–1980; Sisters of St Joseph of the Sacred Heart",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "NRS-DLS",
+      "url": "https://www.nationalredress.gov.au/institutions/de-la-salle-college-scarborough",
+      "kind": "official_redress_directory",
+      "locator": "1955–1994; historical aliases",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "ABC",
+      "url": "https://www.abc.net.au/news/2024-08-02/frank-keating-catholic-brother-sentenced-child-abuse-offences/104174138",
+      "kind": "court_reporting_secondary",
+      "locator": "2 August 2024; guilty pleas and sentencing; primary judgment pending",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "AAP",
+      "url": "https://aapnews.aap.com.au/news/ex-catholic-brother-jailed-again-for-child-sex-abuse",
+      "kind": "court_reporting_secondary",
+      "locator": "2 August 2024; corroborating court reporting",
+      "accessed": "2026-12-10"
+    },
+    {
+      "id": "RC",
+      "url": "https://www.childabuseroyalcommission.gov.au/religious-institutions",
+      "kind": "official_inquiry",
+      "locator": "National religious institutions findings; not school-specific",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "identityEvents": [
+    {
+      "id": "RE-01",
+      "type": "amalgamation",
+      "date": "1995-01-01",
+      "sourceIds": [
+        "SCCC",
+        "SCCC30",
+        "QLD-SCHOOLS",
+        "QLD-HANSARD"
+      ],
+      "predecessorLabels": [
+        "Our Lady Help of Christians",
+        "St Bernadette's Primary School",
+        "Soubirous College",
+        "De La Salle primary school",
+        "De La Salle secondary school",
+        "Our Lady of Lourdes",
+        "Frawley College"
+      ],
+      "successorLabel": "Southern Cross Catholic College",
+      "relationship": "documented_institutional_amalgamation",
+      "qualification": "Not an assertion of identical legal persons, inherited liability or concealment motive."
+    }
+  ],
+  "observations": [
+    {
+      "id": "RE-02",
+      "sourceIds": [
+        "SCCC",
+        "NRS-OLHC"
+      ],
+      "fact": "College history gives OLHC opening as 1950; National Redress directory lists 1922–1980. Period definitions require reconciliation.",
+      "predicates": [
+        "ssa:differsMateriallyFrom",
+        "ssa:requiresReassessmentOf"
+      ],
+      "question": "Are these different school, order or responsibility periods?",
+      "alternatives": [
+        "Different period definitions",
+        "Historical register error"
+      ],
+      "requiredEvidence": [
+        "Official school opening records",
+        "Redress directory scope",
+        "Order archives"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "RE-03",
+      "sourceIds": [
+        "NRS-OLHC",
+        "NRS-DLS"
+      ],
+      "fact": "Both historical school names remain discoverable in the National Redress Scheme directory.",
+      "predicates": [
+        "ssa:providesCounterexampleTo",
+        "ssa:restoresAccessToRemedy"
+      ],
+      "question": "Can affected people discover applicable redress pathways using historical and current names?",
+      "alternatives": [
+        "Directory preserves access",
+        "Other search or accessibility barriers remain"
+      ],
+      "requiredEvidence": [
+        "Documented search tests",
+        "Accessible redress guidance",
+        "Applicable responsibility periods"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "RE-04",
+      "sourceIds": [
+        "ABC",
+        "AAP"
+      ],
+      "fact": "Public court reporting documents guilty pleas and sentencing in 2024 concerning historical abuse by a former De La Salle College Scarborough teacher and principal.",
+      "predicates": [
+        "ssa:signalsPotentialHarm",
+        "ssa:requiresIndependentAuditOf",
+        "ssa:requiresNonrecurrenceEvidence"
+      ],
+      "question": "What primary public findings and institutional responses can be verified?",
+      "alternatives": [
+        "Scope limited to adjudicated conduct",
+        "Other claims require separate evidence"
+      ],
+      "requiredEvidence": [
+        "Public judgment or authorised court record",
+        "Relevant institutional safeguarding reviews"
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "RE-05",
+      "sourceIds": [
+        "QLD-HANSARD",
+        "SCCC"
+      ],
+      "fact": "Contemporaneous parliamentary discussion describes economic and educational reasons for consolidation; college history describes resource and community benefits.",
+      "predicates": [
+        "ssa:providesCounterexampleTo",
+        "ssa:requiresReassessmentOf"
+      ],
+      "question": "What evidence establishes the actual purposes and accountability effects of amalgamation?",
+      "alternatives": [
+        "Ordinary educational consolidation",
+        "Unintended discoverability loss",
+        "Other purpose only if independently evidenced"
+      ],
+      "requiredEvidence": [
+        "Public governance records",
+        "Historical and current index comparison"
+      ],
+      "status": "candidate"
+    }
+  ],
+  "conceptLinks": [
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/metadata-erasure/",
+      "relation": "investigation_lens",
+      "status": "candidate"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/index-ghosting/",
+      "relation": "investigation_lens",
+      "status": "candidate"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/administrative-invisibility/",
+      "relation": "investigation_lens",
+      "status": "candidate"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-rewash/",
+      "relation": "investigation_lens",
+      "status": "candidate"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/distributed-accountability-collapse/",
+      "relation": "investigation_lens",
+      "status": "candidate"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/cosmetic-reform/",
+      "relation": "investigation_lens",
+      "status": "candidate"
+    }
+  ],
+  "comparisons": [
+    {
+      "caseFile": "offaly-safeguarding-case.json",
+      "predicate": "ssa:supportsPreventativeTransferTo",
+      "basis": "Historical institutional identity and accessible redress research; no common cause or shared culpability asserted."
+    }
+  ],
+  "sdgTargets": [
+    "16.2",
+    "16.3",
+    "16.6",
+    "16.7",
+    "16.10"
+  ],
+  "researchLens": {
+    "label": "Great Australian Rebrand",
+    "status": "prior_research_not_recovered",
+    "question": "Does institutional restructuring impair discoverability, provenance or access to remedies?",
+    "inferenceLimits": [
+      "Name change does not establish concealment",
+      "Redress listing does not establish abuse",
+      "Successorship does not establish legal liability",
+      "Historical adjudication does not establish current unsafe conditions"
+    ]
+  },
+  "futureChecks": [
+    {
+      "id": "R-FC-01",
+      "acceptance": "Recover original Great Australian Rebrand research and verify public source rights before reuse.",
+      "status": "not_run"
+    },
+    {
+      "id": "R-FC-02",
+      "acceptance": "Reconcile OLHC opening, closure and redress coverage dates using primary records.",
+      "status": "not_run"
+    },
+    {
+      "id": "R-FC-03",
+      "acceptance": "Resolve all seven predecessor identities, campus histories and legal entities; distinguish administrative amalgamation from legal succession.",
+      "status": "not_run"
+    },
+    {
+      "id": "R-FC-04",
+      "acceptance": "Visually verify Hansard page and retrieve public contemporaneous governance records; preserve stated rationale and counterevidence.",
+      "status": "not_run"
+    },
+    {
+      "id": "R-FC-05",
+      "acceptance": "Obtain public primary court findings for De La Salle Scarborough, respecting suppression orders; distinguish adjudicated conduct from allegations.",
+      "status": "not_run"
+    },
+    {
+      "id": "R-FC-06",
+      "acceptance": "Retrieve institution-specific Royal Commission records where available; do not infer school-specific findings from national totals.",
+      "status": "not_run"
+    },
+    {
+      "id": "R-FC-07",
+      "acceptance": "Test historical/current name search discoverability across official directories and archives, documenting reproducible queries and dates.",
+      "status": "not_run"
+    },
+    {
+      "id": "R-FC-08",
+      "acceptance": "Verify redress pathways and historical responsibility periods without assigning legal liability from name links.",
+      "status": "not_run"
+    },
+    {
+      "id": "R-FC-09",
+      "acceptance": "Assess publicly documented safeguarding reforms and independent nonrecurrence evidence; do not infer current risk from historic association.",
+      "status": "not_run"
+    },
+    {
+      "id": "R-FC-10",
+      "acceptance": "Compare Offaly and Redcliffe institutional identity and remedy access, retaining jurisdictional differences and survivor privacy.",
+      "status": "not_run"
+    },
+    {
+      "id": "R-FC-11",
+      "acceptance": "Reconcile candidate identity relationships with PROV-O and applicable organisation vocabularies before minting predicates.",
+      "status": "not_run"
+    },
+    {
+      "id": "R-FC-12",
+      "acceptance": "Verify accessible public representations, source rights and downstream consumption.",
+      "status": "not_run"
+    }
+  ],
+  "contributorProtocol": "Reuse offaly-safeguarding-case.json contributor safeguards; submit public institutional evidence only against check IDs. No private testimony, survivor identification, unsolicited contact, unsupported individual allegations or current abuse reports via GitHub.",
+  "decisionBoundary": {
+    "noAutomaticLegalDetermination": true,
+    "noAutomaticVictimOrOffenderDetermination": true,
+    "noInferredConcealment": true,
+    "noExternalEnforcementAuthority": true
+  }
+}
