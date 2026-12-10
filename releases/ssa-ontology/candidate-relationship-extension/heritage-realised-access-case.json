@@ -1,0 +1,234 @@
+{
+  "id": "SSA-HERITAGE-REALISED-ACCESS-001",
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "provenance": {
+    "origin": "Founder-supplied research synthesis, 2026-12-10",
+    "sourceVerification": "External case publications not independently retrieved in this execution; all case leads remain unverified."
+  },
+  "scope": "Formal heritage designation is distinct from actual meaningful participation; no entitlement to unrestricted access or finding of wrongdoing inferred.",
+  "inherits": [
+    "procedural-access.json",
+    "legal-aid-realised-access-case.json",
+    "centrelink-realised-protection-case.json",
+    "protective-response.json",
+    "wikidata-crosswalk.json",
+    "reciprocal-contribution.json",
+    "harm-recognition-un-sdg.json"
+  ],
+  "relationshipRefs": [
+    "ssa:existsInPolicyButNotInPractice",
+    "ssa:reportsAvailabilityWithoutMeasuringAccess",
+    "ssa:independentlyVerifiesRealisedAccess",
+    "ssa:requiresProceduralCapability",
+    "ssa:independentlyVerifiesProceduralAccessibility",
+    "ssa:requiresAlternativeProtectionPathway",
+    "ssa:substitutesProxyForRequiredEvidence",
+    "ssa:independentlyVerifiesRemediation",
+    "ssa:requiresSystemicCorrectionBeyondIndividualSupport",
+    "ssa:returnsVerifiedEvidenceTo"
+  ],
+  "conceptRefs": [
+    "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-inclusion/",
+    "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-as-compliance/",
+    "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/barrier-redecoration/",
+    "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/constructive-exclusion/"
+  ],
+  "journeyStages": [
+    "discover",
+    "understand",
+    "plan_and_book",
+    "travel",
+    "enter",
+    "navigate",
+    "access_interpretation",
+    "participate",
+    "leave_safely",
+    "request_correction"
+  ],
+  "dimensions": [
+    "physical",
+    "transport",
+    "sensory",
+    "cognitive",
+    "communication",
+    "digital",
+    "affordability",
+    "cultural_safety",
+    "visitor_support"
+  ],
+  "evidenceFields": [
+    "nativePlaceIdentifier",
+    "featureOrRouteIdentifier",
+    "accessRequirement",
+    "stage",
+    "observationDate",
+    "validityInterval",
+    "environmentalConditions",
+    "method",
+    "sourceLocator",
+    "verificationStatus",
+    "counterevidence",
+    "consentAndDisclosure",
+    "responsibleInstitution",
+    "outcome"
+  ],
+  "statementTypes": [
+    "formal_designation",
+    "institutional_assertion",
+    "observed_condition",
+    "experienced_access",
+    "remediation_action",
+    "verified_outcome"
+  ],
+  "rules": [
+    "Assess applicable stages and dimensions separately; inherit procedural-access assessment rules and chosen support equivalence.",
+    "Unknown is not inaccessible or accessible. Formal designation, policy, isolated facility and lack of complaints do not prove realised access.",
+    "Alternative provision is not equivalent participation without evidence of suitability for the person's purpose; respect informed choice and legitimate conservation and community restrictions.",
+    "Preserve conflicting evidence, temporal scope, Indigenous and community knowledge authority, privacy and consent. No blanket entitlement to restricted sites or public disclosure of sensitive locations.",
+    "Route permitted evidence through existing contribution contract; verify institutional receipt separately from public data publication and realised remediation."
+  ],
+  "crosswalk": [
+    {
+      "system": "CIDOC CRM",
+      "url": "https://www.cidoc-crm.org/",
+      "use": "Place, activity and temporal evidence; candidate E53 Place and E7 Activity mappings; verify version and semantics."
+    },
+    {
+      "system": "Europeana EDM",
+      "url": "https://pro.europeana.eu/page/edm-documentation",
+      "use": "Digital heritage object and contextual metadata; vocabulary submission subject to review."
+    },
+    {
+      "system": "Getty AAT",
+      "url": "https://www.getty.edu/research/tools/vocabularies/",
+      "use": "Architectural terminology; resolve native identifiers before mapping."
+    },
+    {
+      "system": "Wikidata",
+      "url": "https://www.wikidata.org/",
+      "use": "Identity, designation and sourced statements; inherit existing QID resolution protocol."
+    },
+    {
+      "system": "OpenStreetMap",
+      "url": "https://wiki.openstreetmap.org/wiki/Disabilities",
+      "use": "Feature and route geometry; candidate tags wheelchair, surface, smoothness, tactile_paving; verify current tagging and licence."
+    },
+    {
+      "system": "Schema.org",
+      "url": "https://schema.org/accessibilitySummary",
+      "use": "Digital-resource accessibility descriptions; not proof of physical access."
+    },
+    {
+      "system": "Protected Planet",
+      "url": "https://www.protectedplanet.net/",
+      "use": "Protected-area native identifiers and boundaries; do not infer visitor access."
+    },
+    {
+      "system": "Australian Heritage Database",
+      "url": "https://www.dcceew.gov.au/parks-heritage/heritage/places/australian-heritage-database",
+      "use": "Designation and management authority; route management concerns separately."
+    },
+    {
+      "system": "WCAG",
+      "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "use": "Digital accessibility criteria; not whole-journey proof."
+    }
+  ],
+  "caseLeads": [
+    {
+      "id": "HER-01",
+      "case": "Kraków museums",
+      "lead": "Accessibility of Cultural Heritage Sites for People with Disabilities: A Case Study on Krakow Museums (2024)",
+      "status": "source_resolution_required",
+      "findingAccepted": false
+    },
+    {
+      "id": "HER-02",
+      "case": "Cyprus UNESCO sites",
+      "lead": "Heritage for All? Accessibility, Conservation and Governance at UNESCO World Heritage Sites in Cyprus (2026)",
+      "status": "source_resolution_required",
+      "findingAccepted": false
+    },
+    {
+      "id": "HER-03",
+      "case": "NSW national parks",
+      "lead": "NSW Accessible Parks Policy",
+      "url": "https://www.nationalparks.nsw.gov.au/",
+      "status": "source_resolution_required",
+      "findingAccepted": false
+    },
+    {
+      "id": "HER-04",
+      "case": "National Gallery of Australia",
+      "lead": "Heritage Management Plan; sculpture garden surface and maintenance observations",
+      "url": "https://nga.gov.au/",
+      "status": "source_resolution_required",
+      "findingAccepted": false
+    }
+  ],
+  "examples": [
+    {
+      "id": "HER-T01",
+      "synthetic": true,
+      "scenario": "Designated site with accessible entrance but inaccessible required internal route",
+      "expected": "retain_unresolved_access_barrier"
+    },
+    {
+      "id": "HER-T02",
+      "synthetic": true,
+      "scenario": "Digital photograph offered instead of desired physical experience",
+      "expected": "verify_alternative_suitability_not_equivalence"
+    },
+    {
+      "id": "HER-T03",
+      "synthetic": true,
+      "scenario": "Historical audit conflicts with recent route observation",
+      "expected": "preserve_conflict_and_verify_current_conditions"
+    },
+    {
+      "id": "HER-T04",
+      "synthetic": true,
+      "scenario": "Visitor freely chooses support and achieves intended participation",
+      "expected": "record_scoped_realised_benefit_if_verified"
+    },
+    {
+      "id": "HER-T05",
+      "synthetic": true,
+      "scenario": "Community restricts disclosure of culturally sensitive site",
+      "expected": "respect_governance_and_do_not_publish_sensitive_data"
+    }
+  ],
+  "futureChecks": [
+    {
+      "id": "HER-FC-01",
+      "acceptance": "Resolve original study URLs and publication metadata; review methods and counterevidence.",
+      "status": "not_run"
+    },
+    {
+      "id": "HER-FC-02",
+      "acceptance": "Resolve native heritage and geospatial identifiers without asserting equivalence.",
+      "status": "not_run"
+    },
+    {
+      "id": "HER-FC-03",
+      "acceptance": "Verify crosswalk properties, version and licence; distinguish direct mapping from candidate extension.",
+      "status": "not_run"
+    },
+    {
+      "id": "HER-FC-04",
+      "acceptance": "Test journey assessment with consenting disabled people and relevant communities.",
+      "status": "not_run"
+    },
+    {
+      "id": "HER-FC-05",
+      "acceptance": "Verify alternative suitability, temporal changes and actual remediation.",
+      "status": "not_run"
+    },
+    {
+      "id": "HER-FC-06",
+      "acceptance": "Submit only permitted material findings using existing contribution route; independently verify destination and human outcome.",
+      "status": "not_run"
+    }
+  ]
+}
