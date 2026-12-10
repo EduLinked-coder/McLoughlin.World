@@ -189,3 +189,25 @@ for fixture in protect["examples"]:
     assert assess(fixture["input"]) == fixture["expected"], fixture["id"]
 assert assess({}) == "review_incomplete_evidence"
 print("Validated candidate protective response advisory fixtures; no runtime enforcement.")
+
+# Realised legal protection: denominators, references and advisory fixtures.
+from assess_candidate_protective_response import assess_realised_access
+legal = json.loads((base / "legal-aid-realised-access-case.json").read_text(encoding="utf-8"))
+assert legal["status"] == "candidate" and legal["baseline"] == harm["baseline"]
+legal_sources = {s["id"] for s in legal["sources"]}
+assert len(legal_sources) == len(legal["sources"])
+assert all(c["source"] in legal_sources and set(c["predicates"]) <= ids and c["qualification"] and c["requiredEvidence"] for c in legal["cases"])
+assert set(legal["sdgTargets"]) <= set(targets)
+m = legal["metrics"]["newApplications"]
+assert m["received"] == m["approved"] + m["refused"]
+assert sum(r["received"] for r in m["byLaw"]) == m["received"]
+assert sum(r["approved"] for r in m["byLaw"]) == m["approved"]
+review = legal["metrics"]["reconsiderations"]
+assert abs(review["overturnedWithoutNewInformation"] / review["requests"] - review["shareReported"]) < 0.001
+assert len({c["id"] for c in legal["futureChecks"]}) == len(legal["futureChecks"])
+assert all(c["acceptance"] and c["status"] in {"not_run","pass","fail","unknown"} for c in legal["futureChecks"])
+assert all((base / c["file"]).is_file() for c in legal["comparisons"])
+for fixture in protect["realisedAccess"]["examples"]:
+    assert assess_realised_access(fixture["input"]) == fixture["expected"], fixture["id"]
+assert assess_realised_access({}) == "retain_unresolved_verify_access"
+print("Validated legal aid case references, denominators and realised-access advisory fixtures.")

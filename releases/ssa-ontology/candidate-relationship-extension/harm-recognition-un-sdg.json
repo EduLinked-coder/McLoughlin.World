@@ -1680,6 +1680,426 @@
           "relation": "potential_relevance_when_context_matches"
         }
       ]
+    },
+    {
+      "id": "ssa:existsInPolicyButNotInPractice",
+      "group": "realisedAccess",
+      "domain": "ProtectionMechanism",
+      "range": "AccessGap",
+      "definition": "Documented formal protection differs from observed availability or delivery.",
+      "requiredEvidence": "Policy scope and representative observed access failures; not inferred from a single missing record.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:eligibleButDeniedAccessTo",
+      "group": "realisedAccess",
+      "domain": "Applicant",
+      "range": "ProtectionMechanism",
+      "definition": "An applicant satisfies all applicable eligibility criteria but is refused access.",
+      "requiredEvidence": "Eligibility evidence at decision date, refusal and separate funding or discretionary conditions; means eligibility alone insufficient.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:unableToRealiseEntitlementTo",
+      "group": "realisedAccess",
+      "domain": "AffectedPerson",
+      "range": "Entitlement",
+      "definition": "A documented entitlement cannot be exercised in practice.",
+      "requiredEvidence": "Applicable entitlement, attempted access and barrier evidence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:hasUnmetProtectiveNeed",
+      "group": "realisedAccess",
+      "domain": "AffectedPerson",
+      "range": "ProtectiveNeed",
+      "definition": "A protective need remains unfulfilled.",
+      "requiredEvidence": "Need assessment and evidence of unresolved or inadequate assistance.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:limitedByResourceAvailability",
+      "group": "realisedAccess",
+      "domain": "ProtectionMechanism",
+      "range": "ResourceConstraint",
+      "definition": "Access is constrained by available funding, staffing or capacity.",
+      "requiredEvidence": "Applicable policy and actual capacity or decision evidence; policy permission alone does not prove a particular refusal reason.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:delayedBeyondEffectiveProtectionWindow",
+      "group": "realisedAccess",
+      "domain": "Intervention",
+      "range": "ProtectiveNeed",
+      "definition": "Assistance becomes available after the relevant opportunity to prevent or reduce harm.",
+      "requiredEvidence": "Relevant deadline, delivery date and impact evidence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresInaccessibleEvidenceFor",
+      "group": "realisedAccess",
+      "domain": "AccessProcess",
+      "range": "EvidenceRequirement",
+      "definition": "An evidence requirement is practically inaccessible in the relevant circumstances.",
+      "requiredEvidence": "Requirement, reasonable alternatives and documented accessibility barriers.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresCapabilityThatHarmHasImpaired",
+      "group": "realisedAccess",
+      "domain": "AccessProcess",
+      "range": "Capability",
+      "definition": "The process depends on a capability that the affected person has demonstrably lost or had reduced through harm.",
+      "requiredEvidence": "Individual or aggregate evidence of impairment and requirement; do not infer disability or capacity from identity.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:transfersProtectionBurdenToAffectedPerson",
+      "group": "realisedAccess",
+      "domain": "AccessProcess",
+      "range": "AffectedPerson",
+      "definition": "A protective process places material additional effort or cost on the affected person.",
+      "requiredEvidence": "Process and burden observations, alternatives and applicable obligations.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:refersWithoutVerifyingAccessTo",
+      "group": "realisedAccess",
+      "domain": "Referral",
+      "range": "ProtectionMechanism",
+      "definition": "A referral exists without evidence that the referred service was obtained.",
+      "requiredEvidence": "Referral record and unknown or absent delivery confirmation; not necessarily provider failure.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:reportsAvailabilityWithoutMeasuringAccess",
+      "group": "realisedAccess",
+      "domain": "ReportingProcess",
+      "range": "ProtectionMechanism",
+      "definition": "Availability is reported without measuring realised access.",
+      "requiredEvidence": "Metric definition and reporting scope; absence of measure is not proof of intentional misrepresentation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:incorrectlyDeniesProtectionTo",
+      "group": "realisedAccess",
+      "domain": "Decision",
+      "range": "Applicant",
+      "definition": "An applicable review establishes an erroneous refusal.",
+      "requiredEvidence": "Authoritative review finding, original decision and applicable scope; do not infer all refusals incorrect.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresAlternativeProtectionPathway",
+      "group": "realisedAccess",
+      "domain": "ProtectiveAssessment",
+      "range": "ProtectiveNeed",
+      "definition": "An unresolved need warrants assessment of another viable protection pathway.",
+      "requiredEvidence": "Evidence of unmet need, urgency, accessibility, consent and available alternatives.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:leavesPersonWithoutEffectiveRemedy",
+      "group": "realisedAccess",
+      "domain": "Intervention",
+      "range": "ProtectiveNeed",
+      "definition": "An intervention has not supplied an effective remedy for the specified need.",
+      "requiredEvidence": "Outcome and residual need evidence; do not equate lack of follow-up with failure.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:independentlyVerifiesRealisedAccess",
+      "group": "realisedAccess",
+      "domain": "Evidence",
+      "range": "ProtectionMechanism",
+      "definition": "Independent evidence confirms appropriate assistance was actually received for the defined need.",
+      "requiredEvidence": "Delivery evidence, timeliness, scope and accessibility; receipt does not by itself establish harm reduction.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
     }
   ],
   "decisionBoundary": {

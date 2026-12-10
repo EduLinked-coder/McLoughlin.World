@@ -17,3 +17,17 @@ def assess(record):
     if state == "established_contribution" and record["serious"]:
         return "recommend_cease_implicated_operation"
     return "recommend_scoped_restriction"
+
+
+def assess_realised_access(record):
+    """Advisory only: never equate referral or approval with effective protection."""
+    keys = ("deliveryVerified", "timely", "accessible", "outcomeVerified")
+    if any(k not in record or (record[k] is not None and type(record[k]) is not bool) for k in keys):
+        return "retain_unresolved_verify_access"
+    if any(record[k] is False for k in keys):
+        return "retain_unresolved_assess_alternatives"
+    if any(record[k] is None for k in keys[:3]):
+        return "retain_unresolved_verify_access"
+    if record["outcomeVerified"] is None:
+        return "retain_unresolved_verify_outcome"
+    return "record_verified_scoped_outcome"

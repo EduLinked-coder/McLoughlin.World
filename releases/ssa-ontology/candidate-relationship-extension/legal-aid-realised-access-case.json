@@ -1,0 +1,274 @@
+{
+  "id": "AU-LEGAL-AID-REALISED-ACCESS",
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "retrieved": "2026-12-10",
+  "sources": [
+    {
+      "id": "LAQ-AR",
+      "url": "https://www.legalaid.qld.gov.au/About-us/Corporate-publications/Annual-reports/2024-25-annual-report",
+      "authority": "Legal Aid Queensland",
+      "locator": "Table 3, Figure 8 and Reviewing decisions",
+      "kind": "provider_annual_report"
+    },
+    {
+      "id": "LAQ-POL",
+      "url": "https://www.legalaid.qld.gov.au/About-us/Policies-and-procedures/Grants-Policy-Manual/Basis-of-determination-of-a-grant-of-legal-assistance",
+      "authority": "Legal Aid Queensland",
+      "locator": "paragraphs 1 and 3",
+      "kind": "policy"
+    },
+    {
+      "id": "QAO",
+      "url": "https://www.qao.qld.gov.au/reports-parliament/accessing-legal-aid-queenslands-representation-services",
+      "authority": "Queensland Audit Office",
+      "locator": "The proportion of applicants being incorrectly refused grants of aid is increasing; Figure 4A",
+      "kind": "independent_audit"
+    },
+    {
+      "id": "NLAP-REVIEW",
+      "url": "https://www.ag.gov.au/legal-system/publications/independent-review-national-legal-assistance-partnership-2020-25",
+      "authority": "Independent review hosted by Attorney-General's Department",
+      "locator": "28 May 2024, recommendations 1 and 2",
+      "kind": "independent_review"
+    },
+    {
+      "id": "NAJP",
+      "url": "https://www.ag.gov.au/legal-system/legal-assistance-services/national-access-justice-partnership-2025-30",
+      "authority": "Attorney-General's Department",
+      "locator": "agreement commenced 1 July 2025",
+      "kind": "government_program"
+    },
+    {
+      "id": "DATA",
+      "url": "https://www.ag.gov.au/legal-system/legal-assistance-services/national-legal-assistance-data",
+      "authority": "Attorney-General's Department",
+      "locator": "National Legal Assistance Data Strategy 2026–2030",
+      "kind": "government_program"
+    },
+    {
+      "id": "REFORMS",
+      "url": "https://www.ag.gov.au/legal-system/legal-assistance-services/najp-long-term-reforms",
+      "authority": "Attorney-General's Department",
+      "locator": "Outcomes-Based Framework target 30 June 2027",
+      "kind": "government_program"
+    }
+  ],
+  "cases": [
+    {
+      "id": "LA-Q1",
+      "source": "LAQ-POL",
+      "scope": "Queensland grant policy",
+      "fact": "Grant decisions consider relevant criteria, available funds and competing priorities.",
+      "predicates": [
+        "ssa:limitedByResourceAvailability",
+        "ssa:requiresReassessmentOf"
+      ],
+      "qualification": "No claim that a particular applicant met every criterion or was refused for funding reasons.",
+      "requiredEvidence": [
+        "Decision reason distribution",
+        "Criteria at decision date",
+        "Capacity data"
+      ]
+    },
+    {
+      "id": "LA-Q2",
+      "source": "LAQ-AR",
+      "scope": "Queensland new applications 2024–25",
+      "fact": "45,644 received, 35,109 approved, 10,535 refused; approval varies by law category.",
+      "predicates": [
+        "ssa:divergesFromExpectedOutcome",
+        "ssa:requiresIndependentAuditOf"
+      ],
+      "qualification": "Applications, not unique persons; refusal is not proof of erroneous denial or unmet need.",
+      "requiredEvidence": [
+        "Reason-coded refusals",
+        "Need denominator",
+        "Actual representation and outcomes"
+      ]
+    },
+    {
+      "id": "LA-Q3",
+      "source": "QAO",
+      "scope": "Queensland reconsideration of initial and extension refusals 2024–25",
+      "fact": "6,077 reconsideration requests; 468 approvals after review without new information; reported proportion 7.7%, compared with 5.3% in 2020–21.",
+      "predicates": [
+        "ssa:incorrectlyDeniesProtectionTo",
+        "ssa:requiresReassessmentOf",
+        "ssa:requiresNonrecurrenceEvidence"
+      ],
+      "qualification": "Aggregate audit finding, not an individual legal finding. Review population includes extensions and differs from new applications denominator.",
+      "requiredEvidence": [
+        "Audit follow-up",
+        "Root cause analysis",
+        "Review accessibility and outcomes for non-review applicants"
+      ]
+    },
+    {
+      "id": "LA-N1",
+      "source": "NLAP-REVIEW",
+      "scope": "Australia national independent review 2024",
+      "fact": "Review identified geographic service gaps and recommended recurring national legal-needs surveys measuring unmet need.",
+      "predicates": [
+        "ssa:hasUnmetProtectiveNeed",
+        "ssa:underrepresentedIn",
+        "ssa:requiresAlternativeProtectionPathway"
+      ],
+      "qualification": "Recommendation is not implementation; no national unmet-need prevalence inferred.",
+      "requiredEvidence": [
+        "Survey implementation",
+        "Regional service capacity",
+        "Non-applicant unmet need"
+      ]
+    },
+    {
+      "id": "LA-N2",
+      "source": "NAJP",
+      "scope": "Australia national agreement 2025–30",
+      "fact": "New national partnership commenced July 2025 with announced Commonwealth funding of AUD 3.9 billion over five years.",
+      "predicates": [
+        "ssa:addressesUnderlyingMechanism",
+        "ssa:requiresNonrecurrenceEvidence"
+      ],
+      "qualification": "Funding commitment is positive evidence of a policy response, not proof of payments, sufficient capacity or realised access.",
+      "requiredEvidence": [
+        "Actual funding and delivery",
+        "Comparative unmet need",
+        "Independent outcome evaluation"
+      ]
+    },
+    {
+      "id": "LA-N3",
+      "source": "DATA",
+      "scope": "Australia data reform 2026",
+      "fact": "National data strategy endorsed 31 July 2026; outcome measurement framework is a further reform.",
+      "predicates": [
+        "ssa:improvesRecognitionOf",
+        "ssa:independentlyVerifiesRealisedAccess"
+      ],
+      "qualification": "Data strategy is an enabling reform, not independent verification of individual access.",
+      "requiredEvidence": [
+        "Implemented data definitions",
+        "Outcomes framework",
+        "Independent access metrics"
+      ]
+    }
+  ],
+  "metrics": {
+    "newApplications": {
+      "source": "LAQ-AR",
+      "period": "2024–25",
+      "received": 45644,
+      "approved": 35109,
+      "refused": 10535,
+      "byLaw": [
+        {
+          "law": "criminal",
+          "received": 32193,
+          "approved": 28049
+        },
+        {
+          "law": "family",
+          "received": 7747,
+          "approved": 3941
+        },
+        {
+          "law": "civil",
+          "received": 5704,
+          "approved": 3119
+        }
+      ]
+    },
+    "reconsiderations": {
+      "source": "QAO",
+      "period": "2024–25",
+      "scope": "initial and extension refusals",
+      "requests": 6077,
+      "requestShareReported": 0.233,
+      "overturnedWithoutNewInformation": 468,
+      "shareReported": 0.077,
+      "priorShareReported": 0.053,
+      "priorPeriod": "2020–21"
+    }
+  },
+  "accessStages": [
+    "policy_exists",
+    "eligibility_assessed",
+    "attempted_access",
+    "decision",
+    "actual_delivery",
+    "timeliness_and_accessibility",
+    "verified_protective_outcome"
+  ],
+  "sdgTargets": [
+    "16.3",
+    "16.6",
+    "10.2",
+    "10.3",
+    "16.b",
+    "17.18"
+  ],
+  "comparisons": [
+    {
+      "file": "robodebt-comparative-case.json",
+      "basis": "Review rights, evidentiary burden and actual remedy access; no shared causal mechanism asserted."
+    },
+    {
+      "file": "australian-grant-access-case.json",
+      "basis": "Resource distribution and actual beneficiary outcomes; provider funding is not client access."
+    }
+  ],
+  "futureChecks": [
+    {
+      "id": "LA-FC-01",
+      "acceptance": "Reconcile latest annual reports and audit datasets; separate initial, extension, review and unique-person counts.",
+      "status": "not_run"
+    },
+    {
+      "id": "LA-FC-02",
+      "acceptance": "Recover reason-coded refusal data and distinguish means, merits, scope, funding and administrative reasons.",
+      "status": "not_run"
+    },
+    {
+      "id": "LA-FC-03",
+      "acceptance": "Measure eligible applicants denied aid without conflating partial eligibility and all grant criteria.",
+      "status": "not_run"
+    },
+    {
+      "id": "LA-FC-04",
+      "acceptance": "Measure unmet legal need among people who never apply, abandon applications or cannot seek review.",
+      "status": "not_run"
+    },
+    {
+      "id": "LA-FC-05",
+      "acceptance": "Verify waiting times, deadlines, accessible communication and actual representation delivery.",
+      "status": "not_run"
+    },
+    {
+      "id": "LA-FC-06",
+      "acceptance": "Verify QAO recommendation implementation and independent recurrence measures.",
+      "status": "not_run"
+    },
+    {
+      "id": "LA-FC-07",
+      "acceptance": "Compare state and territory legal aid, community legal centres and specialist services with comparable definitions.",
+      "status": "not_run"
+    },
+    {
+      "id": "LA-FC-08",
+      "acceptance": "Verify NAJP expenditure, regional capacity, national data strategy and outcomes framework implementation.",
+      "status": "not_run"
+    },
+    {
+      "id": "LA-FC-09",
+      "acceptance": "Test recursive barriers where harm impairs access capability; protect privacy and avoid individual capacity inference.",
+      "status": "not_run"
+    },
+    {
+      "id": "LA-FC-10",
+      "acceptance": "Validate SDG indicators, source rights, accessibility and independent downstream consumption.",
+      "status": "not_run"
+    }
+  ],
+  "contributorProtocol": "Public aggregate sources only; cite check ID, source locator, period, population, denominator and counterevidence. No private case files, personal legal advice or inferred eligibility decisions."
+}

@@ -35,6 +35,14 @@
     {
       "id": "PR-08",
       "text": "SHALL distinguish recommendations from authorised execution and independently verify outcomes."
+    },
+    {
+      "id": "PR-09",
+      "text": "SHALL distinguish policy availability, eligibility, referral, approval, actual timely accessible delivery and verified protective outcome."
+    },
+    {
+      "id": "PR-10",
+      "text": "SHALL NOT close a protective need solely because a referral, eligibility decision or formal remedy exists; retain unresolved status and assess viable alternatives with consent and urgency."
     }
   ],
   "relationshipRefs": [
@@ -45,7 +53,11 @@
     "ssa:requiresProtectiveSuspension",
     "ssa:requiresRemediationBeforeRestoration",
     "ssa:independentlyVerifiesRemediation",
-    "ssa:requiresNonrecurrenceEvidence"
+    "ssa:requiresNonrecurrenceEvidence",
+    "ssa:hasUnmetProtectiveNeed",
+    "ssa:refersWithoutVerifyingAccessTo",
+    "ssa:requiresAlternativeProtectionPathway",
+    "ssa:independentlyVerifiesRealisedAccess"
   ],
   "decisionBoundary": {
     "advisoryOnly": true,
@@ -198,5 +210,77 @@
       },
       "expected": "escalate_safe_containment"
     }
-  ]
+  ],
+  "realisedAccess": {
+    "caseFile": "legal-aid-realised-access-case.json",
+    "advisoryOnly": true,
+    "requiredForOutcomeClosure": [
+      "deliveryVerified",
+      "timely",
+      "accessible",
+      "outcomeVerified"
+    ],
+    "examples": [
+      {
+        "id": "LA-T01",
+        "input": {
+          "deliveryVerified": false,
+          "timely": null,
+          "accessible": null,
+          "outcomeVerified": null
+        },
+        "expected": "retain_unresolved_assess_alternatives"
+      },
+      {
+        "id": "LA-T02",
+        "input": {
+          "deliveryVerified": true,
+          "timely": false,
+          "accessible": true,
+          "outcomeVerified": false
+        },
+        "expected": "retain_unresolved_assess_alternatives"
+      },
+      {
+        "id": "LA-T03",
+        "input": {
+          "deliveryVerified": true,
+          "timely": true,
+          "accessible": true,
+          "outcomeVerified": null
+        },
+        "expected": "retain_unresolved_verify_outcome"
+      },
+      {
+        "id": "LA-T04",
+        "input": {
+          "deliveryVerified": true,
+          "timely": true,
+          "accessible": true,
+          "outcomeVerified": true
+        },
+        "expected": "record_verified_scoped_outcome"
+      },
+      {
+        "id": "LA-T05",
+        "input": {
+          "deliveryVerified": null,
+          "timely": null,
+          "accessible": null,
+          "outcomeVerified": null
+        },
+        "expected": "retain_unresolved_verify_access"
+      },
+      {
+        "id": "LA-T06",
+        "input": {
+          "deliveryVerified": true,
+          "timely": true,
+          "accessible": false,
+          "outcomeVerified": false
+        },
+        "expected": "retain_unresolved_assess_alternatives"
+      }
+    ]
+  }
 }
