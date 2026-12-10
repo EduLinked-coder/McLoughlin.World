@@ -270,3 +270,43 @@ except ValueError:
 else:
     raise AssertionError("Invalid disclosure attestation accepted")
 print("Structurally valid reciprocal contributions:", validate_directory())
+
+
+# Semantic maturation: closed local vocabulary, explicit non-entailment and advisory boundaries.
+policy = harm["executionAssessmentPolicy"]
+types = policy["typePolicy"]
+catalog = types["catalog"]
+type_ids = {t["id"] for t in catalog}
+assert len(type_ids) == len(catalog)
+assert type_ids == {r[k] for r in harm["relationships"] for k in ("domain", "range")}
+assert all(t["definition"].strip() and t["family"] and t["status"] == "candidate"
+           and t["formalEntailment"] is False for t in catalog)
+assert all(types[k] is False for k in ("automaticSubclassInference", "automaticUnionInference", "automaticEquivalence"))
+distinctions = harm["semanticDistinctions"]
+assert distinctions["status"] == "candidate" and distinctions["automaticEntailment"] is False
+pairs = distinctions["pairs"]
+assert len({frozenset((p["left"], p["right"])) for p in pairs}) == len(pairs)
+assert all(p["left"] != p["right"] and {p["left"], p["right"]} <= ids and p["reason"].strip() for p in pairs)
+assert policy["unknownIsNotFalse"] is True
+assert all(policy[k] is False for k in ("automaticPredicateAssertion", "automaticEnforcement", "canonicalReleasePromotion"))
+import assess_candidate_protective_response as advisory
+for row in harm["relationships"]:
+    e = row["executionAssessment"]
+    assert e["predicateTruthEstablished"] is False and e["externalActionAuthority"] is False
+    assert e["classification"] in ("descriptive_candidate", "advisory_binding_partial")
+    if e["classification"] == "advisory_binding_partial":
+        assert e["function"] in ("assess", "assess_realised_access", "assess_procedural_access")
+        assert callable(getattr(advisory, e["function"]))
+        assert e["bindingKind"] in ("recommendation", "supplied_evidence_flag", "partial_input_proxy")
+    else:
+        assert "function" not in e and "bindingKind" not in e
+# Negative cases exercise actual existing advisory functions, not factual entailment.
+complete = dict(deliveryVerified=True, timely=True, accessible=True, outcomeVerified=True)
+for key in complete:
+    for value in (None, False):
+        assert assess_realised_access(dict(complete, **{key: value})) != "record_verified_scoped_outcome"
+assert assess_realised_access({"referral": True, "approved": True}) == "retain_unresolved_verify_access"
+assert assess_pathway_outcome({"procedure": {}, "outcome": complete}) == "retain_unresolved_verify_stage"
+assert assess_procedural_access({"requiredStages": ["a", "a"], "stages": []}) == "retain_unresolved_verify_stage"
+assert assess_procedural_access({"requiredStages": ["a"], "stages": [{"id": "a"}, {"id": "a"}]}) == "retain_unresolved_verify_stage"
+print(f"Validated {len(type_ids)} local type definitions, {len(pairs)} non-entailment declarations and negative advisory fixtures; no formal inference authorised.")
