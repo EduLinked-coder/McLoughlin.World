@@ -1,0 +1,289 @@
+{
+  "id": "SSA-CHARTER-INTERVENTION-001",
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "charter": {
+    "source": "https://www.mcloughlin.world/charter/",
+    "sourceStatus": "public_page_text_retrieved",
+    "observed": "2026-12-10",
+    "sections": [
+      "Purpose",
+      "Use Conditions",
+      "Scope",
+      "License",
+      "Enforcement & Tracking"
+    ],
+    "interpretation": "Candidate ethical alignment for voluntary adopters; does not modify the Charter, applicable licence, statutory rights or external system authority.",
+    "licensing": {
+      "sourceFile": "../../../docs/LICENSING.md",
+      "publishedKnowledge": "CC BY 4.0 where explicitly designated",
+      "charterDefault": "Custom terms based on CC BY-NC-ND 4.0 unless otherwise stated",
+      "software": "unresolved repository-level licence",
+      "rule": "Resolve item-specific licence and consent where applicable; do not add restrictions to CC BY 4.0 or infer software reuse rights. Third-party rights remain separate."
+    },
+    "ledger": {
+      "label": "SSA Institutional Memory Ledger",
+      "source": "https://www.mcloughlin.world/charter/",
+      "status": "referenced_by_charter_implementation_unverified",
+      "rule": "Evidence and fair correction; no automatic public accusations or personal dossiers."
+    }
+  },
+  "resources": [
+    {
+      "id": "SAA-RADAR",
+      "url": "https://www.strategicadvocacy.com.au/get-advocacy-support/ai-advocacy-hub/inclusion-radar-using-ai-to-scan-policies-plans-and-paperwork-for-red-flags/",
+      "status": "public_text_retrieved",
+      "stages": [
+        "understand",
+        "interpret_questions",
+        "receive_decision",
+        "request_review"
+      ],
+      "predicates": [
+        "ssa:addressesIdentifiedAccessBarrier",
+        "ssa:requiresAccessibleExplanationOf"
+      ],
+      "qualification": "Document screening and advocacy questions; not legal determination or verified outcomes."
+    },
+    {
+      "id": "SAA-AI",
+      "url": "https://www.strategicadvocacy.com.au/get-advocacy-support/ai-advocacy-hub/neurodivergent-and-disability-friendly-ways-to-use-ai-for-advocacy-tasks/",
+      "status": "public_text_retrieved",
+      "stages": [
+        "understand",
+        "complete_forms",
+        "submit"
+      ],
+      "predicates": [
+        "ssa:enablesSupportedCompletionOf",
+        "ssa:reducesProceduralComplexityOf"
+      ],
+      "qualification": "Published guidance, not proven individual assistance."
+    },
+    {
+      "id": "SAA-JOURNEY",
+      "url": "https://www.strategicadvocacy.com.au/",
+      "status": "public_text_retrieved",
+      "stages": [
+        "discover",
+        "understand",
+        "request_review",
+        "participate"
+      ],
+      "predicates": [
+        "ssa:addressesIdentifiedAccessBarrier",
+        "ssa:demonstratesReductionInProceduralBurden"
+      ],
+      "qualification": "Published journey mapping and evaluation approach; advertised results not independently verified."
+    },
+    {
+      "id": "EL-TOOLKIT",
+      "url": "https://www.edulinked.com.au/free-toolkit/",
+      "status": "public_page_retrieved",
+      "stages": [
+        "discover",
+        "obtain_forms",
+        "interpret_questions",
+        "complete_forms",
+        "submit"
+      ],
+      "predicates": [
+        "ssa:providesAccessibleRepresentationOf",
+        "ssa:enablesSupportedCompletionOf"
+      ],
+      "qualification": "Candidate positive access example; exact resource and actual usability checks outstanding."
+    },
+    {
+      "id": "EL-HOME",
+      "url": "https://www.edulinked.com.au/",
+      "status": "public_text_retrieved",
+      "stages": [
+        "discover",
+        "understand",
+        "participate"
+      ],
+      "predicates": [
+        "ssa:providesAlternativeCommunicationPathway",
+        "ssa:addressesIdentifiedAccessBarrier"
+      ],
+      "qualification": "Published assistive technology, accessible learning and lending initiatives; availability, cost and delivery require confirmation."
+    },
+    {
+      "id": "SAA-LEDGER",
+      "url": "https://www.strategicadvocacy.com.au/get-advocacy-support/accountability-tools/ndis-ledger-of-denial/",
+      "status": "navigation_only_content_unavailable",
+      "stages": [],
+      "predicates": [],
+      "qualification": "Do not infer contents or implementation; distinct from Charter ledger unless verified."
+    },
+    {
+      "id": "SAA-REBRAND",
+      "url": "https://www.strategicadvocacy.com.au/get-advocacy-support/accountability-tools/rebrand-scorecard/",
+      "status": "navigation_only_content_unavailable",
+      "stages": [],
+      "predicates": [],
+      "qualification": "Original research and content not recovered."
+    }
+  ],
+  "relationshipRefs": [
+    "ssa:amalgamatedInto",
+    "ssa:hasHistoricalAlias",
+    "ssa:resolvesThroughIdentifier",
+    "ssa:reducesDiscoverabilityOf",
+    "ssa:requiresResponsibilityReconciliation",
+    "ssa:maintainsAccessToHistoricalRemedy",
+    "ssa:invitedToApplyFor",
+    "ssa:eligibleButNotInvitedTo",
+    "ssa:awardedFundingThrough",
+    "ssa:hasDocumentedInstitutionalAffiliation",
+    "ssa:benefitsFromIncumbentStatus",
+    "ssa:concentratesFundingWithin",
+    "ssa:differsFromPublishedSelectionMethod",
+    "ssa:reducesProceduralComplexityOf",
+    "ssa:providesAccessibleRepresentationOf",
+    "ssa:enablesSupportedCompletionOf",
+    "ssa:preservesHumanVoiceWithin",
+    "ssa:reducesRepeatedDisclosureBurden",
+    "ssa:providesAlternativeCommunicationPathway",
+    "ssa:addressesIdentifiedAccessBarrier",
+    "ssa:demonstratesReductionInProceduralBurden",
+    "ssa:requiresSystemicCorrectionBeyondIndividualSupport"
+  ],
+  "caseBindings": [
+    {
+      "file": "redcliffe-institutional-identity-case.json",
+      "relation": "candidate_investigation_or_intervention_context"
+    },
+    {
+      "file": "australian-grant-access-case.json",
+      "relation": "candidate_investigation_or_intervention_context"
+    },
+    {
+      "file": "wikidata-crosswalk.json",
+      "relation": "candidate_investigation_or_intervention_context"
+    },
+    {
+      "file": "procedural-access.json",
+      "relation": "candidate_investigation_or_intervention_context"
+    },
+    {
+      "file": "legal-aid-realised-access-case.json",
+      "relation": "candidate_investigation_or_intervention_context"
+    },
+    {
+      "file": "centrelink-realised-protection-case.json",
+      "relation": "candidate_investigation_or_intervention_context"
+    }
+  ],
+  "reconciliation": {
+    "status": "provisional_not_semantic_equivalence_review",
+    "reuse": [
+      "ssa:providesEffectiveProceduralAdjustment",
+      "ssa:restoresLostCapability",
+      "ssa:restoresAccessToRemedy",
+      "ssa:transfersBurdenTo",
+      "ssa:requiresReassessmentOf",
+      "ssa:requiresContextualAdaptationFor"
+    ],
+    "rule": "Retain original proposals in existing chat scope through this reconciliation; do not mint synonymous identity, funding or intervention predicates without definition-level review. Identity discovery protocol remains in wikidata-crosswalk.json."
+  },
+  "futureChecks": [
+    {
+      "id": "CH-FC-01",
+      "acceptance": "Verify Charter source version and applicability per resource.",
+      "status": "not_run"
+    },
+    {
+      "id": "CH-FC-02",
+      "acceptance": "Resolve software and candidate release licensing; preserve CC BY rights.",
+      "status": "not_run"
+    },
+    {
+      "id": "CH-FC-03",
+      "acceptance": "Recover Institutional Memory Ledger and distinguish it from Ledger of Denial.",
+      "status": "not_run"
+    },
+    {
+      "id": "CH-FC-04",
+      "acceptance": "Verify Strategic Advocacy tool content and governance.",
+      "status": "not_run"
+    },
+    {
+      "id": "CH-FC-05",
+      "acceptance": "Verify EduLinked resource-level support mappings.",
+      "status": "not_run"
+    },
+    {
+      "id": "CH-FC-06",
+      "acceptance": "Test actual access, availability, cost and consent.",
+      "status": "not_run"
+    },
+    {
+      "id": "CH-FC-07",
+      "acceptance": "Measure human benefit and systemic barrier removal.",
+      "status": "not_run"
+    },
+    {
+      "id": "CH-FC-08",
+      "acceptance": "Test attribution, permissions, correction and safe protective reasoning.",
+      "status": "not_run"
+    },
+    {
+      "id": "CH-FC-09",
+      "acceptance": "Verify independent adoption and human outcomes.",
+      "status": "not_run"
+    },
+    {
+      "id": "INT-PA-01",
+      "acceptance": "Recover Ledger of Denial public evidence structure.",
+      "status": "not_run"
+    },
+    {
+      "id": "INT-PA-02",
+      "acceptance": "Recover original Rebrand research and scorecard.",
+      "status": "not_run"
+    },
+    {
+      "id": "INT-PA-03",
+      "acceptance": "Verify Inclusion Radar mappings with positive and negative examples.",
+      "status": "not_run"
+    },
+    {
+      "id": "INT-PA-04",
+      "acceptance": "Map actual EduLinked resources to all applicable stages.",
+      "status": "not_run"
+    },
+    {
+      "id": "INT-PA-05",
+      "acceptance": "Inspect public NDIS Navigator capabilities and reuse rights.",
+      "status": "not_run"
+    },
+    {
+      "id": "INT-PA-06",
+      "acceptance": "Verify availability, accessibility, costs and support capacity.",
+      "status": "not_run"
+    },
+    {
+      "id": "INT-PA-07",
+      "acceptance": "Test Free Toolkit request with consenting participants.",
+      "status": "not_run"
+    },
+    {
+      "id": "INT-PA-08",
+      "acceptance": "Evaluate adaptation to Centrelink and legal aid without claiming existing service coverage.",
+      "status": "not_run"
+    },
+    {
+      "id": "INT-PA-09",
+      "acceptance": "Measure actual reductions in procedural burden and unmet need.",
+      "status": "not_run"
+    }
+  ],
+  "decisionBoundary": {
+    "advisoryOnly": true,
+    "noExternalEnforcementAuthority": true,
+    "noAutomaticLegalDetermination": true,
+    "noAffiliationBasedExclusion": true,
+    "noPrivateDataPublication": true
+  }
+}

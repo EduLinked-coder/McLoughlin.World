@@ -55,3 +55,7 @@ Run `python scripts/validate_candidate_relationships.py` for structural and refe
 ### Realised procedural accessibility
 
 [Procedural accessibility contract](procedural-access.json) adds eight candidate relationships (99 total), eleven stage types, five task-specific dimensions, eight synthetic stage fixtures, two combined pathway/outcome checks and seven contributor investigations. It binds existing Centrelink and legal aid observations as investigation lenses, not individual capacity findings. Voluntary chosen support counts equally with independent completion. Noncompletion is not evidence of ineligibility or incapacity. The pure advisory evaluator requires verified stage access and separately verified outcomes for pathway closure; no runtime enforcement or personal data collection is authorised.
+
+### Charter alignment, identity continuity, funding and practical interventions
+
+[Charter and intervention alignment](charter-intervention-alignment.json) connects public source references to stage-level accessibility, with explicit permission and evidence boundaries. Twenty-two additional candidate predicates extend the registry to 121. Existing case studies remain source-owned. Eighteen outstanding checks include inaccessible source pages and actual delivery/outcome verification. These are proposed semantics, not legal licence changes or operational enforcement. The canonical release remains unchanged.

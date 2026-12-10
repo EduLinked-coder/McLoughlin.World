@@ -2476,6 +2476,622 @@
           "relation": "potential_relevance_when_context_matches"
         }
       ]
+    },
+    {
+      "id": "ssa:amalgamatedInto",
+      "group": "crossDomainContinuity",
+      "domain": "Institution",
+      "range": "Institution",
+      "definition": "Documented historical amalgamation, not automatic legal succession.",
+      "requiredEvidence": "Dated authoritative institutional records and distinct entity identities.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:hasHistoricalAlias",
+      "group": "crossDomainContinuity",
+      "domain": "Institution",
+      "range": "Label",
+      "definition": "A name evidenced as applicable to an institution during a specified period.",
+      "requiredEvidence": "Dated name evidence and native identifiers; not merely similar names.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:resolvesThroughIdentifier",
+      "group": "crossDomainContinuity",
+      "domain": "EntityCandidate",
+      "range": "Identifier",
+      "definition": "Candidate identity is resolved using a verified native identifier.",
+      "requiredEvidence": "Registry match, entity type and temporal scope.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:reducesDiscoverabilityOf",
+      "group": "crossDomainContinuity",
+      "domain": "IdentityChange",
+      "range": "EvidenceRecord",
+      "definition": "A change demonstrably makes relevant evidence harder to discover.",
+      "requiredEvidence": "Reproducible before/after or comparative retrieval tests, alternative explanations.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresResponsibilityReconciliation",
+      "group": "crossDomainContinuity",
+      "domain": "InstitutionalChange",
+      "range": "Obligation",
+      "definition": "A documented institutional change requires investigation of applicable responsibilities.",
+      "requiredEvidence": "Legal and governance records; no inferred liability.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:maintainsAccessToHistoricalRemedy",
+      "group": "crossDomainContinuity",
+      "domain": "InstitutionalRecord",
+      "range": "Remedy",
+      "definition": "A record demonstrably preserves a pathway to a historical remedy.",
+      "requiredEvidence": "Verified historical identity, applicable remedy and actual access evidence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:invitedToApplyFor",
+      "group": "crossDomainContinuity",
+      "domain": "Organisation",
+      "range": "FundingOpportunity",
+      "definition": "An organisation received a documented invitation to apply.",
+      "requiredEvidence": "Invitation record, date and exact legal entity.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:eligibleButNotInvitedTo",
+      "group": "crossDomainContinuity",
+      "domain": "Organisation",
+      "range": "FundingOpportunity",
+      "definition": "A demonstrably eligible organisation was not invited to a restricted opportunity.",
+      "requiredEvidence": "Complete or authoritative invitation evidence and applicable eligibility; unknown is not non-invitation.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:awardedFundingThrough",
+      "group": "crossDomainContinuity",
+      "domain": "Organisation",
+      "range": "FundingOpportunity",
+      "definition": "A documented award links a recipient to an opportunity.",
+      "requiredEvidence": "Native award and opportunity IDs, amount and date; award is not payment.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:hasDocumentedInstitutionalAffiliation",
+      "group": "crossDomainContinuity",
+      "domain": "Organisation",
+      "range": "Institution",
+      "definition": "An organisational affiliation is established by authoritative governance evidence.",
+      "requiredEvidence": "Governance evidence at relevant date; no inference about individual beliefs or wrongdoing.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:benefitsFromIncumbentStatus",
+      "group": "crossDomainContinuity",
+      "domain": "Organisation",
+      "range": "FundingOpportunity",
+      "definition": "Evidence establishes an advantage attributable to prior provider status.",
+      "requiredEvidence": "Selection rules, comparative eligible population and competing explanations.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:concentratesFundingWithin",
+      "group": "crossDomainContinuity",
+      "domain": "FundingPortfolio",
+      "range": "OrganisationGroup",
+      "definition": "A defined funding portfolio has a measured concentration among a defined group.",
+      "requiredEvidence": "Complete scoped denominator, amounts, entity deduplication and uncertainty.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:differsFromPublishedSelectionMethod",
+      "group": "crossDomainContinuity",
+      "domain": "Award",
+      "range": "SelectionMethod",
+      "definition": "Award-level selection differs from the published opportunity classification.",
+      "requiredEvidence": "Matched authoritative award and opportunity records; reconcile corrections.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:reducesProceduralComplexityOf",
+      "group": "crossDomainContinuity",
+      "domain": "Intervention",
+      "range": "ProcessStage",
+      "definition": "An intervention reduces unnecessary process demands without removing necessary safeguards.",
+      "requiredEvidence": "Before/after task evidence and preserved substantive requirements.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:providesAccessibleRepresentationOf",
+      "group": "crossDomainContinuity",
+      "domain": "Representation",
+      "range": "InformationResource",
+      "definition": "An alternative representation preserves relevant meaning in an accessible form.",
+      "requiredEvidence": "Content fidelity, modality and user-context verification.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:enablesSupportedCompletionOf",
+      "group": "crossDomainContinuity",
+      "domain": "Intervention",
+      "range": "ProcessStage",
+      "definition": "Chosen assistance enables meaningful completion of a task.",
+      "requiredEvidence": "Consent, task outcome and support effectiveness.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:preservesHumanVoiceWithin",
+      "group": "crossDomainContinuity",
+      "domain": "Intervention",
+      "range": "Communication",
+      "definition": "Support preserves the person's intended meaning and choices.",
+      "requiredEvidence": "Person-confirmed meaning, correction opportunity and consent.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:reducesRepeatedDisclosureBurden",
+      "group": "crossDomainContinuity",
+      "domain": "Intervention",
+      "range": "ProcessStage",
+      "definition": "Support reduces unnecessary repeated disclosure while preserving privacy.",
+      "requiredEvidence": "Documented repetitions, permitted reuse and comparative burden.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:providesAlternativeCommunicationPathway",
+      "group": "crossDomainContinuity",
+      "domain": "Intervention",
+      "range": "ProcessStage",
+      "definition": "An alternative communication mode is available for a task.",
+      "requiredEvidence": "Actual availability, suitability and user choice; availability is not effectiveness.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:addressesIdentifiedAccessBarrier",
+      "group": "crossDomainContinuity",
+      "domain": "Intervention",
+      "range": "AccessBarrier",
+      "definition": "An intervention targets a specifically evidenced barrier.",
+      "requiredEvidence": "Barrier evidence, mechanism and evaluation; not proof of removal.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:demonstratesReductionInProceduralBurden",
+      "group": "crossDomainContinuity",
+      "domain": "Evidence",
+      "range": "Intervention",
+      "definition": "Measured evidence establishes a reduction in procedural burden.",
+      "requiredEvidence": "Comparable baseline, outcome, denominator and counterevidence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresSystemicCorrectionBeyondIndividualSupport",
+      "group": "crossDomainContinuity",
+      "domain": "ProtectiveAssessment",
+      "range": "AccessBarrier",
+      "definition": "Evidence indicates individual assistance alone cannot resolve a structural barrier.",
+      "requiredEvidence": "Documented structural mechanism, intervention limits and feasible institutional alternatives.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
     }
   ],
   "decisionBoundary": {

@@ -241,3 +241,16 @@ assert assess_procedural_access({}) == "retain_unresolved_verify_stage"
 assert assess_pathway_outcome({"procedure": proc["examples"][0]["input"], "outcome": {"deliveryVerified": True, "timely": True, "accessible": True, "outcomeVerified": True}}) == "retain_unresolved_assess_support"
 assert assess_pathway_outcome({"procedure": proc["examples"][3]["input"], "outcome": {"deliveryVerified": True, "timely": True, "accessible": True, "outcomeVerified": True}}) == "record_verified_scoped_outcome"
 print("Validated procedural access references and advisory fixtures.")
+
+# Charter and public intervention mappings are candidate, not authority or outcome claims.
+align = json.loads((base / "charter-intervention-alignment.json").read_text(encoding="utf-8"))
+assert align["baseline"] == harm["baseline"] and align["status"] == "candidate"
+assert set(align["relationshipRefs"]) <= ids
+assert len({r["id"] for r in align["resources"]}) == len(align["resources"])
+assert all(set(r["predicates"]) <= ids and set(r["stages"]) <= {s["id"] for s in proc["stages"]} and r["qualification"] for r in align["resources"])
+assert all((base / r["file"]).is_file() for r in align["caseBindings"])
+assert (base / align["charter"]["licensing"]["sourceFile"]).is_file()
+assert len({r["id"] for r in align["futureChecks"]}) == len(align["futureChecks"])
+assert align["decisionBoundary"]["noExternalEnforcementAuthority"] is True
+assert align["decisionBoundary"]["noAffiliationBasedExclusion"] is True
+print("Validated candidate Charter and intervention references.")

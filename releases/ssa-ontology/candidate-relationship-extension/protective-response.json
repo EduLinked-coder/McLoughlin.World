@@ -55,6 +55,14 @@
     {
       "id": "PR-13",
       "text": "SHALL retain unresolved protection where procedural access is blocked or unknown; offer proportionate accessible explanation, supported completion, correction or viable alternatives with consent and without fabricating answers or overriding human agency."
+    },
+    {
+      "id": "PR-14",
+      "text": "SHALL preserve attribution, provenance, applicable resource-specific permissions and human agency; SHALL NOT imply that ethical alignment imposes additional restrictions on an existing open licence."
+    },
+    {
+      "id": "PR-15",
+      "text": "SHALL assess intervention availability, consent, suitability, actual delivery and outcomes; SHALL NOT treat individual support or referral as a substitute for required systemic correction."
     }
   ],
   "relationshipRefs": [
@@ -87,7 +95,29 @@
     "ssa:requiresCapabilityThatHarmHasImpaired",
     "ssa:requiresAccessibleExplanationOf",
     "ssa:inhibitsEffectiveReviewOf",
-    "ssa:transfersProtectionBurdenToAffectedPerson"
+    "ssa:transfersProtectionBurdenToAffectedPerson",
+    "ssa:amalgamatedInto",
+    "ssa:hasHistoricalAlias",
+    "ssa:resolvesThroughIdentifier",
+    "ssa:reducesDiscoverabilityOf",
+    "ssa:requiresResponsibilityReconciliation",
+    "ssa:maintainsAccessToHistoricalRemedy",
+    "ssa:invitedToApplyFor",
+    "ssa:eligibleButNotInvitedTo",
+    "ssa:awardedFundingThrough",
+    "ssa:hasDocumentedInstitutionalAffiliation",
+    "ssa:benefitsFromIncumbentStatus",
+    "ssa:concentratesFundingWithin",
+    "ssa:differsFromPublishedSelectionMethod",
+    "ssa:reducesProceduralComplexityOf",
+    "ssa:providesAccessibleRepresentationOf",
+    "ssa:enablesSupportedCompletionOf",
+    "ssa:preservesHumanVoiceWithin",
+    "ssa:reducesRepeatedDisclosureBurden",
+    "ssa:providesAlternativeCommunicationPathway",
+    "ssa:addressesIdentifiedAccessBarrier",
+    "ssa:demonstratesReductionInProceduralBurden",
+    "ssa:requiresSystemicCorrectionBeyondIndividualSupport"
   ],
   "decisionBoundary": {
     "advisoryOnly": true,
@@ -340,5 +370,10 @@
     "requiredForPathwayClosure": true,
     "advisoryOnly": true,
     "rule": "Verified procedural access is distinct from actual protective delivery and outcome; both must be independently assessed."
+  },
+  "charterAlignment": {
+    "file": "charter-intervention-alignment.json",
+    "status": "candidate",
+    "advisoryOnly": true
   }
 }
