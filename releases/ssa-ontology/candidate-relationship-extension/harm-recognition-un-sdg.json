@@ -53,6 +53,26 @@
       "id": "17.18",
       "summary": "Reliable disaggregated data capacity",
       "source": "https://sdgs.un.org/goals/goal17"
+    },
+    {
+      "id": "1.3",
+      "summary": "Social protection coverage",
+      "source": "https://sdgs.un.org/goals/goal1"
+    },
+    {
+      "id": "10.2",
+      "summary": "Social, economic and political inclusion",
+      "source": "https://sdgs.un.org/goals/goal10"
+    },
+    {
+      "id": "10.4",
+      "summary": "Fiscal, wage and social protection policies for equality",
+      "source": "https://sdgs.un.org/goals/goal10"
+    },
+    {
+      "id": "16.b",
+      "summary": "Non-discriminatory laws and policies",
+      "source": "https://sdgs.un.org/goals/goal16"
     }
   ],
   "relationships": [
@@ -1424,6 +1444,234 @@
         },
         {
           "target": "17.18",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:substitutesProxyForRequiredEvidence",
+      "group": "institutional",
+      "domain": "DecisionProcess",
+      "range": "EvidenceRequirement",
+      "definition": "Uses an indirect measure in place of evidence required for a consequential decision.",
+      "requiredEvidence": "Applicable evidentiary requirement, actual input, validation and exceptions.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "1.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:transfersBurdenOfProofTo",
+      "group": "institutional",
+      "domain": "DecisionProcess",
+      "range": "AffectedPerson",
+      "definition": "Places evidentiary responsibility on a person affected by a decision.",
+      "requiredEvidence": "Applicable burden, process documents and actual demands; distinguish legitimate verification.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "1.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:scalesUnverifiedInference",
+      "group": "selfRecognition",
+      "domain": "MachineOperation",
+      "range": "Inference",
+      "definition": "Repeats an inference across cases without adequate case-level validation.",
+      "requiredEvidence": "Decision records, evidence sufficiency and scope of repetition.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:continuesDespiteAdverseFinding",
+      "group": "institutional",
+      "domain": "Operation",
+      "range": "Finding",
+      "definition": "Operation persists after a relevant adverse finding.",
+      "requiredEvidence": "Dated finding, applicability, receipt and subsequent operation; not proof of intent.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:inhibitsEffectiveReviewOf",
+      "group": "visibility",
+      "domain": "Barrier",
+      "range": "Decision",
+      "definition": "Materially limits meaningful review of a consequential decision.",
+      "requiredEvidence": "Review pathway, accessibility and observed barriers.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:conflictsWithHumanWellbeing",
+      "group": "selfRecognition",
+      "domain": "Operation",
+      "range": "ProtectiveAssessment",
+      "definition": "Evidence supports a conflict between an operation and human wellbeing.",
+      "requiredEvidence": "Impact evidence, alternatives and severity; no automatic legal conclusion.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "1.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresAccessibleExplanationOf",
+      "group": "institutional",
+      "domain": "ProtectiveAssessment",
+      "range": "Decision",
+      "definition": "Identifies a need for an accessible account of a consequential decision.",
+      "requiredEvidence": "Applicable requirements and affected user needs.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.10",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresIndependentAuditOf",
+      "group": "institutional",
+      "domain": "ProtectiveAssessment",
+      "range": "Operation",
+      "definition": "Identifies a need for independent scrutiny.",
+      "requiredEvidence": "Risk, scope, applicable authority and audit independence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:compensatesWithoutFullyRestoring",
+      "group": "remediation",
+      "domain": "Intervention",
+      "range": "HarmEpisode",
+      "definition": "Financial correction leaves documented losses or unresolved recovery needs.",
+      "requiredEvidence": "Payment evidence and independent residual impact evidence.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.4",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresNonrecurrenceEvidence",
+      "group": "remediation",
+      "domain": "ProtectiveAssessment",
+      "range": "Intervention",
+      "definition": "Requires evidence of sustained prevention before closure or restoration.",
+      "requiredEvidence": "Mechanism-specific follow-up and representative tests.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:amplifiesInstitutionalError",
+      "group": "selfRecognition",
+      "domain": "MachineOperation",
+      "range": "InstitutionalError",
+      "definition": "Increases reach or severity of an evidenced institutional error.",
+      "requiredEvidence": "Established error, operation contribution and comparative scope.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:invalidatesAuthorityToContinue",
+      "group": "institutional",
+      "domain": "AuthoritativeDetermination",
+      "range": "Operation",
+      "definition": "Applicable determination removes the lawful or authorised basis for a specified operation.",
+      "requiredEvidence": "Binding determination, jurisdiction, scope, effective date and review status; no authority inferred from ontology.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
           "relation": "potential_relevance_when_context_matches"
         }
       ]

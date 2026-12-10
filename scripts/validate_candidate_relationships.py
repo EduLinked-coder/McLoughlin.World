@@ -52,7 +52,7 @@ assert harm["baseline"] == "0.1.0" and harm["status"] == "candidate"
 targets = {t["id"]: t for t in harm["targets"]}
 assert len(targets) == len(harm["targets"])
 for target, item in targets.items():
-    assert re.fullmatch(r"\d+\.\d+", target)
+    assert re.fullmatch(r"\d+\.(?:\d+|[a-z])", target)
     assert item["source"] == "https://sdgs.un.org/goals/goal" + target.split(".")[0]
 ids = {r["id"] for r in harm["relationships"]}
 assert len(ids) == len(harm["relationships"])
@@ -65,3 +65,16 @@ assert harm["decisionBoundary"]["externalShutdownAuthority"] is False
 assert harm["decisionBoundary"]["consequentialActionRequiresApplicableAuthority"] is True
 assert all(e["predicate"] in ids and e["scenario"] and e["expected"] for e in harm["examples"])
 print(f"Validated {len(ids)} harm-recognition candidates and {len(targets)} UN target references; semantic review remains required.")
+
+# Robodebt comparative case and future-check requirements.
+rd = json.loads((base / "robodebt-comparative-case.json").read_text(encoding="utf-8"))
+assert rd["status"] == "candidate" and rd["baseline"] == harm["baseline"]
+source_ids = {s["id"] for s in rd["sources"]}
+assert len(source_ids) == len(rd["sources"])
+assert all(o["source"] in source_ids and o["mappingStatus"] == "candidate" and o["requiredCheck"] and set(o["predicates"]) <= ids for o in rd["observations"])
+assert all(a["source"] in source_ids and set(a["predicates"]) <= ids for a in rd["internationalAlignments"])
+assert set(rd["sdgTargets"]) <= set(targets)
+assert len({c["id"] for c in rd["futureChecks"]}) == len(rd["futureChecks"])
+assert all(c["acceptance"] and c["status"] in {"not_run", "pass", "fail", "unknown"} for c in rd["futureChecks"])
+assert rd["decisionBoundary"]["noExternalEnforcementAuthority"] is True
+print("Validated Robodebt candidate reference integrity and future-check requirements.")
