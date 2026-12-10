@@ -1,0 +1,199 @@
+{
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "relationDefinitions": {
+    "investigation_lens": "A concept may guide a proportionate investigation of a source-linked observation; it does not classify the observation as an established instance of harm.",
+    "research_context": "Noncausal contextual relation between distinct evidence records."
+  },
+  "evidenceDistinctions": [
+    "hazard versus exposure versus outcome versus causal attribution",
+    "recognition delay versus biological latency",
+    "cumulative burden versus cumulative exposure",
+    "missing observation versus lost record",
+    "recommended correction versus implemented correction versus verified outcome",
+    "archival catalogue description versus original item inspection",
+    "proposal versus actual implementation",
+    "positive preservation or protective response versus proof of complete remedy"
+  ],
+  "bindings": [
+    {
+      "caseFile": "offaly-archival-mappings.json",
+      "reference": "P10/6",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Does institutional administration of workers' collective contributions create a dependency or inequitable value return?",
+      "competingExplanations": "Voluntary mutual aid with appropriate disbursement; compulsory or inequitable administration.",
+      "requiredEvidence": "Contribution terms, receipts, disbursement records and beneficiary evidence.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-archival-mappings.json",
+      "reference": "P10/8",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Were fines or dismissal disproportionate or used to enforce dependency?",
+      "competingExplanations": "Legitimate workplace safety rule; arbitrary or disproportionate enforcement.",
+      "requiredEvidence": "Safety rationale, applicable rules, enforcement records and worker outcomes.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-archival-mappings.json",
+      "reference": "P68/F/1/8",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/process-as-obstruction/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Did compensation procedures obstruct access to remedies?",
+      "competingExplanations": "Effective claims administration; delay or denial through procedural barriers.",
+      "requiredEvidence": "Claim chronology, eligibility, decisions, payments and appeals.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-archival-mappings.json",
+      "reference": "P68/D/9/3",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/distributed-accountability-collapse/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Did fragmented responsibility prevent compensation or corrective action?",
+      "competingExplanations": "Accountability fulfilled; responsibility gaps or unmet obligations.",
+      "requiredEvidence": "Case-specific responsibility, decisions, settlements and verified safety improvements.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-archival-mappings.json",
+      "reference": "P68 scope and content",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/data-disappearance/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Did deterioration or loss of provenance impair reconstruction of historical contributions and obligations?",
+      "competingExplanations": "Records survive but require cataloguing; actual loss; incomplete original collection.",
+      "requiredEvidence": "Original inventories, surviving records, conservation and access history.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-chernobyl-1986.json",
+      "reference": "EPA-CHERNOBYL",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/distributed-accountability-collapse/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Were monitoring, local communication and protective responsibilities fulfilled?",
+      "competingExplanations": "Effective proportionate response; incomplete local coverage or communication.",
+      "requiredEvidence": "Contemporaneous responsibilities, local notices, monitoring and implementation evidence.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-chernobyl-1986.json",
+      "reference": "RPII-1987 Appendix 3 p.39",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/administrative-invisibility/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Could aggregate reporting obscure materially different local exposure circumstances?",
+      "competingExplanations": "National estimates adequate for intended decision; heterogeneous exposures warrant finer analysis.",
+      "requiredEvidence": "Verify original table, sampling coverage, local diet and exposure reconstruction; distinguish measurements from dose.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "ireland-thyroid-cancer-1994-2019.json",
+      "reference": "PMID:39379266",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Can registry categories answer historical exposure questions without distorting their scope?",
+      "competingExplanations": "Diagnostic ascertainment, demographic change, environmental exposure or other factors; registry may be suitable for its original purpose.",
+      "requiredEvidence": "Full text, age and location denominators, diagnostic practices, dose reconstruction, comparators and uncertainty.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-chernobyl-1986.json",
+      "reference": "RPII/notification",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-governance-drift/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Did conflicting information impair timely recognition or response?",
+      "competingExplanations": "Early uncertainty in an evolving incident; preventable communication failure.",
+      "requiredEvidence": "Contemporaneous notifications, timing, information available and response decisions.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-chernobyl-1986.json",
+      "reference": "RPII/deposition",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Were geographic differences adequately represented in reporting?",
+      "competingExplanations": "Aggregation appropriate to purpose; material local variation obscured.",
+      "requiredEvidence": "Sampling design, maps, reporting categories and decision context.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-chernobyl-1986.json",
+      "reference": "RPII/monitoring",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/compliance-fragmentation/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Were coordination recommendations implemented and effective?",
+      "competingExplanations": "Existing arrangements adequate or subsequently improved; unresolved coordination gaps.",
+      "requiredEvidence": "Dated implementation records, responsible bodies, exercises and measured outcomes.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-archival-mappings.json",
+      "reference": "P10/2",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Did employment selection exclude eligible applicants?",
+      "competingExplanations": "Legitimate selection; exclusionary criteria.",
+      "requiredEvidence": "Original diary, selection criteria and outcomes.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-archival-mappings.json",
+      "reference": "P10/42",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Did housing tenure create employment-linked dependency?",
+      "competingExplanations": "Ordinary lease arrangements; coercive dependency.",
+      "requiredEvidence": "Tenancy terms, employment linkage and eviction evidence.",
+      "causalAttribution": "not_established"
+    },
+    {
+      "caseFile": "offaly-archival-mappings.json",
+      "reference": "P68/D/1/11/3",
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/",
+      "relation": "investigation_lens",
+      "status": "candidate",
+      "question": "Did guarantor requirements impede apprenticeship access?",
+      "competingExplanations": "Legitimate security requirements; disproportionate exclusion.",
+      "requiredEvidence": "Original agreement, applicant outcomes and alternatives.",
+      "causalAttribution": "not_established"
+    }
+  ],
+  "caseQuestions": [
+    {
+      "caseFile": "offaly-chernobyl-1986.json",
+      "reference": "RPII-1987 Appendix 3 p.39",
+      "question": "Could delayed musculoskeletal outcomes be associated with historical environmental exposures at relevant doses?",
+      "competingExplanations": [
+        "age-related degeneration",
+        "genetic susceptibility",
+        "occupational or mechanical load",
+        "inflammatory or metabolic disease",
+        "environmental exposure",
+        "no association"
+      ],
+      "requiredEvidence": [
+        "dose-specific epidemiology",
+        "appropriate comparator populations",
+        "age and diagnostic definitions",
+        "confounding and latency assessment",
+        "null and adverse evidence"
+      ],
+      "status": "unanswered",
+      "causalAttribution": "not_established"
+    }
+  ],
+  "reviewGate": "Candidate investigation semantics only; no individual medical, legal, or institutional finding. Verify primary data before promotion."
+}

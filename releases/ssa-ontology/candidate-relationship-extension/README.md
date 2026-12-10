@@ -6,3 +6,8 @@ A reviewable supplement to SSA Ontology v0.1.0. The published release, definitio
 - `examples.json`: synthetic conformance scenarios.
 
 Run `python scripts/validate_candidate_relationships.py` for structural and referential checks. Passing does not approve semantic meaning or publication.
+
+- `offaly-archival-mappings.json`: historical industrial observations and qualified mappings.
+- `offaly-chernobyl-1986.json`: candidate environmental monitoring evidence.
+- `ireland-thyroid-cancer-1994-2019.json`: national epidemiological context, not an exposure attribution.
+- `case-study-investigation-bindings.json`: source-linked investigation lenses, competing explanations and evidence requirements. These candidate relations do not change published concept definitions.
