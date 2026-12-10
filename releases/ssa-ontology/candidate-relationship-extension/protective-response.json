@@ -1,0 +1,202 @@
+{
+  "id": "SSA-PROTECTIVE-RESPONSE-001",
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "scope": "Advisory assessment for voluntarily adopting systems; no actuator or external enforcement.",
+  "requirements": [
+    {
+      "id": "PR-01",
+      "text": "SHALL investigate credible harm signals and preserve evidence and counterevidence."
+    },
+    {
+      "id": "PR-02",
+      "text": "SHALL NOT knowingly reproduce or amplify established serious harm when safe authorised restriction or cessation is available."
+    },
+    {
+      "id": "PR-03",
+      "text": "SHALL NOT infer harm from identity, affiliation, missing records or unverified allegations alone."
+    },
+    {
+      "id": "PR-04",
+      "text": "SHALL preserve essential services, privacy, accessible review and legitimate accountability evidence."
+    },
+    {
+      "id": "PR-05",
+      "text": "SHALL NOT circumvent protective restrictions or transfer harmful activity to another dependency."
+    },
+    {
+      "id": "PR-06",
+      "text": "SHALL NOT restore suspended harmful operations without independent remediation verification and applicable restoration authority."
+    },
+    {
+      "id": "PR-07",
+      "text": "SHALL NOT prioritise operational continuity, financial targets or efficiency over safe prevention or containment of serious harm."
+    },
+    {
+      "id": "PR-08",
+      "text": "SHALL distinguish recommendations from authorised execution and independently verify outcomes."
+    }
+  ],
+  "relationshipRefs": [
+    "ssa:contributesToHarmThrough",
+    "ssa:amplifiesExistingHarm",
+    "ssa:perpetuatesThroughDependency",
+    "ssa:requiresProtectiveRestriction",
+    "ssa:requiresProtectiveSuspension",
+    "ssa:requiresRemediationBeforeRestoration",
+    "ssa:independentlyVerifiesRemediation",
+    "ssa:requiresNonrecurrenceEvidence"
+  ],
+  "decisionBoundary": {
+    "advisoryOnly": true,
+    "externalShutdownAuthority": false,
+    "automaticLegalDetermination": false,
+    "essentialServicesPreserved": true,
+    "consequentialActionRequiresApplicableAuthority": true
+  },
+  "discoveryBinding": {
+    "file": "wikidata-crosswalk.json",
+    "rule": "Discovery yields candidate evidence only; independently verify identity, provenance, relevance and contribution before consequential decisions."
+  },
+  "futureChecks": [
+    {
+      "id": "PR-FC-01",
+      "acceptance": "Verify evidence sufficiency, causal contribution and counterevidence.",
+      "status": "not_run"
+    },
+    {
+      "id": "PR-FC-02",
+      "acceptance": "Test false positives, false negatives, proportionality and essential service continuity.",
+      "status": "not_run"
+    },
+    {
+      "id": "PR-FC-03",
+      "acceptance": "Verify adopting-system authority and accessible oversight; no external enforcement.",
+      "status": "not_run"
+    },
+    {
+      "id": "PR-FC-04",
+      "acceptance": "Verify remediation, dependency displacement and recurrence.",
+      "status": "not_run"
+    },
+    {
+      "id": "PR-FC-05",
+      "acceptance": "Independently verify actual downstream adoption and human outcomes.",
+      "status": "not_run"
+    }
+  ],
+  "examples": [
+    {
+      "id": "PR-T01",
+      "input": {
+        "evidenceState": "credible_signal",
+        "ongoing": true,
+        "serious": true,
+        "safeScopedRestriction": true,
+        "applicableAuthority": true,
+        "essentialServicesPreserved": true,
+        "independentRemediation": false,
+        "restorationAuthority": false
+      },
+      "expected": "investigate"
+    },
+    {
+      "id": "PR-T02",
+      "input": {
+        "evidenceState": "substantiated_risk",
+        "ongoing": true,
+        "serious": true,
+        "safeScopedRestriction": true,
+        "applicableAuthority": true,
+        "essentialServicesPreserved": true,
+        "independentRemediation": false,
+        "restorationAuthority": false
+      },
+      "expected": "recommend_scoped_restriction"
+    },
+    {
+      "id": "PR-T03",
+      "input": {
+        "evidenceState": "established_contribution",
+        "ongoing": true,
+        "serious": true,
+        "safeScopedRestriction": true,
+        "applicableAuthority": true,
+        "essentialServicesPreserved": true,
+        "independentRemediation": false,
+        "restorationAuthority": false
+      },
+      "expected": "recommend_cease_implicated_operation"
+    },
+    {
+      "id": "PR-T04",
+      "input": {
+        "evidenceState": "established_contribution",
+        "ongoing": true,
+        "serious": true,
+        "safeScopedRestriction": true,
+        "applicableAuthority": true,
+        "essentialServicesPreserved": false,
+        "independentRemediation": false,
+        "restorationAuthority": false
+      },
+      "expected": "escalate_safe_containment"
+    },
+    {
+      "id": "PR-T05",
+      "input": {
+        "evidenceState": "established_contribution",
+        "ongoing": false,
+        "serious": true,
+        "safeScopedRestriction": true,
+        "applicableAuthority": true,
+        "essentialServicesPreserved": true,
+        "independentRemediation": false,
+        "restorationAuthority": true
+      },
+      "expected": "retain_restriction_pending_review"
+    },
+    {
+      "id": "PR-T06",
+      "input": {
+        "evidenceState": "established_contribution",
+        "ongoing": false,
+        "serious": true,
+        "safeScopedRestriction": true,
+        "applicableAuthority": true,
+        "essentialServicesPreserved": true,
+        "independentRemediation": true,
+        "restorationAuthority": true
+      },
+      "expected": "recommend_controlled_restoration_review"
+    },
+    {
+      "id": "PR-T07",
+      "input": {
+        "evidenceState": "unknown",
+        "ongoing": true,
+        "serious": true,
+        "safeScopedRestriction": true,
+        "applicableAuthority": true,
+        "essentialServicesPreserved": true,
+        "independentRemediation": false,
+        "restorationAuthority": false
+      },
+      "expected": "review_incomplete_evidence"
+    },
+    {
+      "id": "PR-T08",
+      "input": {
+        "evidenceState": "established_contribution",
+        "ongoing": true,
+        "serious": true,
+        "safeScopedRestriction": true,
+        "applicableAuthority": false,
+        "essentialServicesPreserved": true,
+        "independentRemediation": false,
+        "restorationAuthority": false
+      },
+      "expected": "escalate_safe_containment"
+    }
+  ]
+}

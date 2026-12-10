@@ -177,3 +177,15 @@ assert wd["discoveryProtocol"]["missingResultMeansNonexistence"] is False
 assert wd["discoveryProtocol"]["publicationAuthorityGranted"] is False
 assert len({c["id"] for c in wd["futureChecks"]}) == len(wd["futureChecks"])
 print("Validated Wikidata candidate crosswalk structure; no external edits authorised.")
+
+# Advisory protective response fixtures.
+from assess_candidate_protective_response import assess
+protect = json.loads((base / "protective-response.json").read_text(encoding="utf-8"))
+assert protect["status"] == "candidate"
+assert set(protect["relationshipRefs"]) <= ids
+assert protect["decisionBoundary"]["advisoryOnly"] is True
+assert protect["decisionBoundary"]["externalShutdownAuthority"] is False
+for fixture in protect["examples"]:
+    assert assess(fixture["input"]) == fixture["expected"], fixture["id"]
+assert assess({}) == "review_incomplete_evidence"
+print("Validated candidate protective response advisory fixtures; no runtime enforcement.")

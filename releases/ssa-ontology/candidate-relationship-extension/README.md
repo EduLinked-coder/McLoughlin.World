@@ -39,3 +39,7 @@ Run `python scripts/validate_candidate_relationships.py` for structural and refe
 ### Wikidata interoperability
 
 [Candidate Wikidata crosswalk](wikidata-crosswalk.json) records five retrieved entity/work references, two external identifier properties, unresolved identity checks and bounded multidirectional discovery. Related works are not event equivalents. No result is not nonexistence. External publication requires independently verified source authority and applicable Wikidata review; this file grants no edit authority.
+
+### Protective response upon recognising harm
+
+[Candidate protective response contract](protective-response.json) reuses existing predicates and binds discovery to evidence-sensitive advisory recommendations. The pure Python evaluator has no enforcement or system modification capability. Eight synthetic fixtures and five future checks preserve essential services, authority, independent remediation and review. Publication does not imply downstream adoption.
