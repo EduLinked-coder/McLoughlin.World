@@ -199,3 +199,15 @@ Two boundaries remain intentionally unresolved until verified or explicitly deci
 ## Candidate reciprocal knowledge contributions
 
 For voluntary, authorised contributors: [contribution instructions](releases/ssa-ontology/candidate-relationship-extension/CONTRIBUTING.md) and [machine-readable contract](releases/ssa-ontology/candidate-relationship-extension/reciprocal-contribution.json). Submit permitted material evidence, corrections and counterevidence through a fork pull request. Do not disclose private material or make human assistance conditional on contribution. These proposed participation rules do not change existing licences or impose duties on non-adopting systems.
+
+## Distributed public knowledge discovery (candidate)
+
+[Source-side DOKS v0.3 discovery binding](releases/ssa-ontology/candidate-relationship-extension/doks-discovery-binding.jsonld) preserves the existing DOKS website and ontology identities and points to existing authority, verification, identity-resolution and contribution resources. This is a discovery lead, not independent unauthenticated admission, live-site publication or a licence grant. The restricted DOKS working package is not published here.
+
+## Contribute a public source
+
+[Prepare a DOI, URL or QID contribution](contribute/index.html) using the [identifier-first intake contract](releases/ssa-ontology/candidate-relationship-extension/public-evidence-intake.json). This candidate page prepares text locally for manual submission through the existing contact page. No automatic submission, crawling or execution access is enabled. The website publication and contact delivery must be verified separately.
+
+## Authority-to-concept discovery
+
+[Candidate DOKS concept discovery index](releases/ssa-ontology/candidate-relationship-extension/doks-concept-discovery.json) supports traversal from UN authority references and identified Wikidata items to the 93 registered SSA concept URLs. Contextual mappings are not equivalence or endorsement. Live concept URLs remain individually unverified; the index does not modify Wikidata or the canonical release.

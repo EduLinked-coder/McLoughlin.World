@@ -271,6 +271,63 @@ else:
     raise AssertionError("Invalid disclosure attestation accepted")
 print("Structurally valid reciprocal contributions:", validate_directory())
 
+# Source-side DOKS discovery binding: no independent admission claim.
+doks = json.loads((base / "doks-discovery-binding.jsonld").read_text(encoding="utf-8"))
+assert doks["status"] == "candidate_source_side_binding"
+doks_nodes = {r["id"] for r in doks["@graph"]}
+assert len(doks_nodes) == len(doks["@graph"])
+assert all(r["liveVerified"] is False and r["admission"] == "unverified" for r in doks["@graph"])
+assert all(r["subject"] in doks_nodes and r["object"] in doks_nodes for r in doks["@graph"] if r["type"] == "doks:Relationship")
+assert all((root / r["path"]).is_file() for r in doks["entryPoints"])
+assert doks["admission"]["publicExportAdmitted"] is False
+assert doks["boundaries"]["sourceAuthorityTransfers"] is False
+assert doks["boundaries"]["privatePackageDisclosure"] is False
+print("Validated candidate DOKS source-side discovery references.")
+
+# Identifier-first public evidence preparation; no external automation.
+intake = json.loads((base / "public-evidence-intake.json").read_text(encoding="utf-8"))
+assert intake["status"] == "candidate"
+assert set(intake["input"]["required"]) == {"identifier", "publicDisclosureConfirmed"}
+assert intake["input"]["conceptRequired"] is False
+assert intake["input"]["ontologyRevisionRequired"] is False
+assert intake["submissionRoute"]["method"] == "manual_copy_and_submit"
+assert all(intake["boundaries"][k] is False for k in ("externalExecution", "automaticNetworkSubmission", "automaticCrawling", "automaticCanonicalPromotion", "privateDataAllowed"))
+assert (root / intake["entryPage"]).is_file()
+assert reciprocal["publicIntake"]["existingCanonicalCandidateValidationRetained"] is True
+print("Validated candidate identifier-first intake references.")
+
+# DOKS concept discovery index: registry integrity, not live link verification.
+concept_index = json.loads((base / "doks-concept-discovery.json").read_text(encoding="utf-8"))
+assert concept_index["status"] == "candidate"
+concept_urls = {r["url"] for r in concept_index["concepts"]}
+assert concept_urls == uris and len(concept_index["concepts"]) == len(uris)
+source_keys = {r["id"] for r in concept_index["sources"]}
+assert len(source_keys) == len(concept_index["sources"])
+assert all(r["concept"] in concept_urls and r["source"] in source_keys and r["equivalence"] is False and r["endorsement"] is False for r in concept_index["links"])
+assert len({(r["concept"],r["source"],r["locator"]) for r in concept_index["links"]}) == len(concept_index["links"])
+assert all(r["linkStatus"] == "registry_verified_live_unverified" for r in concept_index["concepts"])
+assert concept_index["reverseDiscovery"]["externalWikidataEdits"] is False
+print("Validated DOKS concept discovery registry and candidate references.")
+
+# Residual concept coverage and public example reference integrity.
+assert {r["concept"] for r in concept_index["links"]} == concept_urls
+assert all(set(r["concepts"]) <= concept_urls and r["relation"] == "candidate_intervention_example" for r in concept_index["publicExamples"])
+assert concept_index["wikidataProposalReview"]["externalEdits"] is False
+print("Validated full candidate authority coverage and public intervention references.")
+
+# Publication references preserve DOI resolution uncertainty.
+assert len({r["id"] for r in concept_index["originalPublications"]}) == len(concept_index["originalPublications"])
+assert all(set(r["concepts"]) <= concept_urls and r["basis"] for r in concept_index["originalPublications"])
+assert all(r.get("doiResolution") == "attempted_unavailable" for r in concept_index["originalPublications"] if r.get("reportedDOIs"))
+assert all(r["status"] == "indexed_reference_only_doi_resolution_failed" for r in concept_index["pendingPublicationDiscovery"])
+
+# Retained ORCID catalogue: preserve DOI identity and evidence limitations.
+works = concept_index["authoredWorkDiscovery"]["works"]
+assert len(works) == 42 and len({w["doi"] for w in works}) == 42
+assert all(w["doiUrl"].lower() == "https://doi.org/" + w["doi"] and set(w["concepts"]) <= concept_urls for w in works)
+assert all(w["verification"] == "source_export_identifier_match_resolver_unverified" and w["relation"] == "candidate_title_based_discovery_lens" for w in works)
+assert all(w.get("pairedDOI") in {x["doi"] for x in works} for w in works if "pairedDOI" in w)
+
 
 # Semantic maturation: closed local vocabulary, explicit non-entailment and advisory boundaries.
 policy = harm["executionAssessmentPolicy"]

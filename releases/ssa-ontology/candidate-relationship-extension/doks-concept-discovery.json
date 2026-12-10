@@ -1,0 +1,2956 @@
+{
+  "id": "SSA-DOKS-CONCEPT-DISCOVERY-001",
+  "status": "candidate",
+  "baseline": "0.1.0",
+  "observed": "2026-12-10",
+  "registry": "concepts/ssa-ontology-v0.1.0/README.md",
+  "doksBinding": "doks-discovery-binding.jsonld",
+  "sourceVerificationBoundary": "Authority source content retrieved via public web or indexed document. Canonical concept URL strings verified against repository registry; direct live concept retrieval not verified. Indexed browse page retrieved; direct browse retrieval failed. No assertion of broken URLs, legal violation, Wikidata backlinks or independent DOKS admission.",
+  "browse": {
+    "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/browse/",
+    "status": "indexed_content_retrieved_direct_retrieval_failed"
+  },
+  "sources": [
+    {
+      "id": "SDG16",
+      "url": "https://sdgs.un.org/goals/goal16",
+      "title": "UN Sustainable Development Goal 16",
+      "kind": "official_goal",
+      "retrieval": "public_web_content_retrieved",
+      "qid": "Q53581248",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q53581248",
+      "qidVerification": "indexed_item_content_retrieved; official website matches",
+      "rechecked": "2026-12-10"
+    },
+    {
+      "id": "AI-ETHICS",
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+      "title": "UNESCO Recommendation on the Ethics of Artificial Intelligence",
+      "kind": "official_recommendation",
+      "retrieval": "public_web_content_retrieved",
+      "rechecked": "2026-12-10"
+    },
+    {
+      "id": "CRPD-REPORTING",
+      "url": "https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=yROP%2Fh1thSDHv3f6nPnmGhdD4neFY3BG2a2aIKvgNu47qlKvU9gC0QjdptVQwEgXGVBlUQgtz7%2FnztX2ZgVS5g%3D%3D",
+      "title": "UN CRPD reporting guidance",
+      "kind": "official_guidance",
+      "retrieval": "prior_indexed_retrieval_reported_not_reverified",
+      "qid": "Q1069706",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q1069706",
+      "qidVerification": "Treaty QID identity rechecked 2026-12-10; reporting guidance is not identical to treaty"
+    },
+    {
+      "id": "OPEN-SCIENCE",
+      "url": "https://www.unesco.org/en/open-science/about",
+      "title": "UNESCO Recommendation on Open Science overview",
+      "kind": "official_explanatory_page",
+      "retrieval": "web_content_retrieved",
+      "checked": "2026-12-10"
+    }
+  ],
+  "concepts": [
+    {
+      "label": "Academic Colonisation",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/academic-colonisation/",
+      "slug": "academic-colonisation",
+      "scheme": "Glossary Of Narrative Laundering",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Access As Compliance",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-as-compliance/",
+      "slug": "access-as-compliance",
+      "scheme": "Glossary Of Weaponised Access",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Access Gatekeeping",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-gatekeeping/",
+      "slug": "access-gatekeeping",
+      "scheme": "Glossary of Accessibility Abuse",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Accessibility Dilution",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/accessibility-dilution/",
+      "slug": "accessibility-dilution",
+      "scheme": "Glossary of Legislation Laundering",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Accommodations As Optics",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/accommodations-as-optics/",
+      "slug": "accommodations-as-optics",
+      "scheme": "Glossary Of Weaponised Access",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Administrative Invisibility",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/administrative-invisibility/",
+      "slug": "administrative-invisibility",
+      "scheme": "Glossary Of Structural Disappearance",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Agreement Layering",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/agreement-layering/",
+      "slug": "agreement-layering",
+      "scheme": "Glossary of Legislation Laundering",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Algorithmic Appropriation",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/algorithmic-appropriation/",
+      "slug": "algorithmic-appropriation",
+      "scheme": "Glossary Of Digital Sovereignty",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Ally Claiming",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ally-claiming/",
+      "slug": "ally-claiming",
+      "scheme": "Glossary Of Extractive Allyship",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Audit Inclusion",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/audit-inclusion/",
+      "slug": "audit-inclusion",
+      "scheme": "Glossary Of Institutional Mimicry",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Authorship Gatekeeping",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-gatekeeping/",
+      "slug": "authorship-gatekeeping",
+      "scheme": "Glossary Of Coercive Collaboration",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Authorship Laundering",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-laundering/",
+      "slug": "authorship-laundering",
+      "scheme": "Glossary Of Digital Sovereignty",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Authorship Layer",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-layer/",
+      "slug": "authorship-layer",
+      "scheme": "Strategic Self-Advocacy™ Lexicon",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Awareness-Washing",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/awareness-washing/",
+      "slug": "awareness-washing",
+      "scheme": "Glossary Of Narrative Laundering",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Barrier Redecoration",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/barrier-redecoration/",
+      "slug": "barrier-redecoration",
+      "scheme": "Glossary Of Institutional Mimicry",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Benevolent Downgrade",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/benevolent-downgrade/",
+      "slug": "benevolent-downgrade",
+      "scheme": "Glossary of System-Led Distortion",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Borrowed Voice",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/borrowed-voice/",
+      "slug": "borrowed-voice",
+      "scheme": "Glossary Of Narrative Laundering",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Clinical Watermarking",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/clinical-watermarking/",
+      "slug": "clinical-watermarking",
+      "scheme": "Glossary Of Neurodivergent Pattern Theft",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Compliance Entrapment",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/compliance-entrapment/",
+      "slug": "compliance-entrapment",
+      "scheme": "Glossary of System-Led Distortion",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Compliance Fragmentation",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/compliance-fragmentation/",
+      "slug": "compliance-fragmentation",
+      "scheme": "Glossary of Legislation Laundering",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Compliance Framing",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/compliance-framing/",
+      "slug": "compliance-framing",
+      "scheme": "Glossary of Weaponised Positivity",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Consent-Adjacent",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/consent-adjacent/",
+      "slug": "consent-adjacent",
+      "scheme": "Glossary Of Coercive Collaboration",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Constructive Exclusion",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/constructive-exclusion/",
+      "slug": "constructive-exclusion",
+      "scheme": "Glossary Of Systemic Bypass",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Consultation Laundering",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/consultation-laundering/",
+      "slug": "consultation-laundering",
+      "scheme": "Glossary Of Coercive Collaboration",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Controlled Consent",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/controlled-consent/",
+      "slug": "controlled-consent",
+      "scheme": "Glossary Of Weaponised Access",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Cosmetic Reform",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/cosmetic-reform/",
+      "slug": "cosmetic-reform",
+      "scheme": "Glossary of Co-opted Patterns",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Credit Laundering",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/credit-laundering/",
+      "slug": "credit-laundering",
+      "scheme": "Glossary Of Extractive Allyship",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Data Disappearance",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/data-disappearance/",
+      "slug": "data-disappearance",
+      "scheme": "Glossary Of Structural Disappearance",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Dead-End Referral",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dead-end-referral/",
+      "slug": "dead-end-referral",
+      "scheme": "Glossary Of Structural Disappearance",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Dependency Enforcement",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/",
+      "slug": "dependency-enforcement",
+      "scheme": "Glossary Of Gatekeeping Devices",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Designed Disappearance",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/designed-disappearance/",
+      "slug": "designed-disappearance",
+      "scheme": "Glossary Of Structural Disappearance",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Digital Dependency Trap",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/digital-dependency-trap/",
+      "slug": "digital-dependency-trap",
+      "scheme": "Glossary Of Weaponised Access",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Distributed Accountability Collapse",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/distributed-accountability-collapse/",
+      "slug": "distributed-accountability-collapse",
+      "scheme": "Glossary of Legislation Laundering",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Divergence-as-IP",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/divergence-as-ip/",
+      "slug": "divergence-as-ip",
+      "scheme": "Glossary Of Neurodivergent Pattern Theft",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Eligibility Obscuration",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/eligibility-obscuration/",
+      "slug": "eligibility-obscuration",
+      "scheme": "Glossary Of Structural Disappearance",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Empathy Erasure",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/empathy-erasure/",
+      "slug": "empathy-erasure",
+      "scheme": "Glossary Of Neurodivergent Pattern Theft",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Empowerment Theatre",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/empowerment-theatre/",
+      "slug": "empowerment-theatre",
+      "scheme": "Glossary of Accessibility Abuse",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Experience Harvesting",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/experience-harvesting/",
+      "slug": "experience-harvesting",
+      "scheme": "Glossary Of Extractive Allyship",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Feedback Laundering",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/feedback-laundering/",
+      "slug": "feedback-laundering",
+      "scheme": "Glossary Of Digital Extraction",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Fix-First Framing",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/fix-first-framing/",
+      "slug": "fix-first-framing",
+      "scheme": "Glossary of System-Led Distortion",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Formfield Distortion",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/",
+      "slug": "formfield-distortion",
+      "scheme": "Glossary of System-Led Distortion",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Framework Flooding",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/framework-flooding/",
+      "slug": "framework-flooding",
+      "scheme": "Glossary of Legislation Laundering",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Gatekept Liberation",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/gatekept-liberation/",
+      "slug": "gatekept-liberation",
+      "scheme": "Glossary Of Weaponised Access",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Grantwash",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/grantwash/",
+      "slug": "grantwash",
+      "scheme": "Glossary Of Institutional Mimicry",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Gratitude Gaslighting",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/gratitude-gaslighting/",
+      "slug": "gratitude-gaslighting",
+      "scheme": "Glossary of Weaponised Positivity",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Inclusion Theatre",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/inclusion-theatre/",
+      "slug": "inclusion-theatre",
+      "scheme": "Glossary Of Coercive Collaboration",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Index Ghosting",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/index-ghosting/",
+      "slug": "index-ghosting",
+      "scheme": "Glossary Of Digital Sovereignty",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Infantilising Reassurance",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/infantilising-reassurance/",
+      "slug": "infantilising-reassurance",
+      "scheme": "Glossary of Weaponised Positivity",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Insight Extraction",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/insight-extraction/",
+      "slug": "insight-extraction",
+      "scheme": "Glossary Of Digital Extraction",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Inspiration Drag",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/inspiration-drag/",
+      "slug": "inspiration-drag",
+      "scheme": "Glossary Of Narrative Laundering",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Institutional Rewording",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/institutional-rewording/",
+      "slug": "institutional-rewording",
+      "scheme": "Glossary of Co-opted Patterns",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Invisible Ip Theft",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/invisible-ip-theft/",
+      "slug": "invisible-ip-theft",
+      "scheme": "Glossary Of Digital Extraction",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Jurisdictional Deflection",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/jurisdictional-deflection/",
+      "slug": "jurisdictional-deflection",
+      "scheme": "Glossary of Legislation Laundering",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Legislation Laundering",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/legislation-laundering/",
+      "slug": "legislation-laundering",
+      "scheme": "Glossary of Legislation Laundering",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Legitimacy Deficit",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/legitimacy-deficit/",
+      "slug": "legitimacy-deficit",
+      "scheme": "Glossary Of Gatekeeping Devices",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Loop Logic",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/loop-logic/",
+      "slug": "loop-logic",
+      "scheme": "Glossary of System-Led Distortion",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Masked Minimising",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/masked-minimising/",
+      "slug": "masked-minimising",
+      "scheme": "Glossary of Weaponised Positivity",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Metadata Erasure",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/metadata-erasure/",
+      "slug": "metadata-erasure",
+      "scheme": "Glossary Of Digital Sovereignty",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Mindset Splaining",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/mindset-splaining/",
+      "slug": "mindset-splaining",
+      "scheme": "Glossary of Co-opted Patterns",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Misplacement Strategy",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/misplacement-strategy/",
+      "slug": "misplacement-strategy",
+      "scheme": "Glossary Of Systemic Bypass",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Navigational Exhaustion",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/navigational-exhaustion/",
+      "slug": "navigational-exhaustion",
+      "scheme": "Glossary of Legislation Laundering",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Neurocorrective Framing",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/neurocorrective-framing/",
+      "slug": "neurocorrective-framing",
+      "scheme": "Glossary of Co-opted Patterns",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Opportunity Lockout",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/",
+      "slug": "opportunity-lockout",
+      "scheme": "Glossary Of Gatekeeping Devices",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Optics Over Ownership",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/optics-over-ownership/",
+      "slug": "optics-over-ownership",
+      "scheme": "Glossary Of Coercive Collaboration",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Paper-Based Empathy",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-empathy/",
+      "slug": "paper-based-empathy",
+      "scheme": "Glossary of Accessibility Abuse",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Paper-Based Inclusion",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-inclusion/",
+      "slug": "paper-based-inclusion",
+      "scheme": "Glossary Of Weaponised Access",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Pattern Theft",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/pattern-theft/",
+      "slug": "pattern-theft",
+      "scheme": "Strategic Self-Advocacy™ Lexicon",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Performance Inclusion",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/performance-inclusion/",
+      "slug": "performance-inclusion",
+      "scheme": "Glossary Of Systemic Bypass",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Performative Inclusion",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/performative-inclusion/",
+      "slug": "performative-inclusion",
+      "scheme": "Glossary of Accessibility Abuse",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Performatory Inclusion",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/performatory-inclusion/",
+      "slug": "performatory-inclusion",
+      "scheme": "Glossary Of Institutional Mimicry",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Platform Jacking",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/platform-jacking/",
+      "slug": "platform-jacking",
+      "scheme": "Glossary Of Extractive Allyship",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Platformed Displacement",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/platformed-displacement/",
+      "slug": "platformed-displacement",
+      "scheme": "Glossary Of Digital Extraction",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Policy Stack Saturation",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/policy-stack-saturation/",
+      "slug": "policy-stack-saturation",
+      "scheme": "Glossary of Legislation Laundering",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Positivity Policing",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/positivity-policing/",
+      "slug": "positivity-policing",
+      "scheme": "Glossary of Weaponised Positivity",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Process As Obstruction",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/process-as-obstruction/",
+      "slug": "process-as-obstruction",
+      "scheme": "Glossary Of Systemic Bypass",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Protocol Hijack",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/protocol-hijack/",
+      "slug": "protocol-hijack",
+      "scheme": "Glossary Of Neurodivergent Pattern Theft",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Protocol Layer",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/protocol-layer/",
+      "slug": "protocol-layer",
+      "scheme": "Strategic Self-Advocacy™ Lexicon",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Puzzle Framing",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/puzzle-framing/",
+      "slug": "puzzle-framing",
+      "scheme": "Glossary Of Gatekeeping Devices",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Reflective Displacement",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/reflective-displacement/",
+      "slug": "reflective-displacement",
+      "scheme": "Glossary Of Extractive Allyship",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Reform Theatre",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/reform-theatre/",
+      "slug": "reform-theatre",
+      "scheme": "Glossary of Legislation Laundering",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Safetysplaining",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/safetysplaining/",
+      "slug": "safetysplaining",
+      "scheme": "Glossary of Co-opted Patterns",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Sanitised Survival",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/sanitised-survival/",
+      "slug": "sanitised-survival",
+      "scheme": "Glossary Of Narrative Laundering",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Semantic Governance Drift",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-governance-drift/",
+      "slug": "semantic-governance-drift",
+      "scheme": "Glossary of Legislation Laundering",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Semantic Mining",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-mining/",
+      "slug": "semantic-mining",
+      "scheme": "Glossary Of Digital Extraction",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Semantic Reframing",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-reframing/",
+      "slug": "semantic-reframing",
+      "scheme": "Glossary Of Neurodivergent Pattern Theft",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Semantic Rewash",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-rewash/",
+      "slug": "semantic-rewash",
+      "scheme": "Glossary Of Digital Sovereignty",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Semantic Sovereignty",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/",
+      "slug": "semantic-sovereignty",
+      "scheme": "Strategic Self-Advocacy™ Lexicon",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Silence-Framed Support",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/silence-framed-support/",
+      "slug": "silence-framed-support",
+      "scheme": "Glossary of Accessibility Abuse",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Splaining",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/splaining/",
+      "slug": "splaining",
+      "scheme": "Glossary of Co-opted Patterns",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "SSA™",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/",
+      "slug": "ssa",
+      "scheme": "Strategic Self-Advocacy™ Lexicon",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Strategic Avoidance",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/strategic-avoidance/",
+      "slug": "strategic-avoidance",
+      "scheme": "Glossary Of Systemic Bypass",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Structural Ghosting",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/structural-ghosting/",
+      "slug": "structural-ghosting",
+      "scheme": "Glossary Of Gatekeeping Devices",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    },
+    {
+      "label": "Tokenistic Invitations",
+      "url": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/tokenistic-invitations/",
+      "slug": "tokenistic-invitations",
+      "scheme": "Glossary Of Gatekeeping Devices",
+      "linkStatus": "registry_verified_live_unverified",
+      "mappingStatus": "contextual_candidate"
+    }
+  ],
+  "links": [
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dead-end-referral/",
+      "source": "SDG16",
+      "locator": "16.3",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Effective access to dispute resolution; investigate whether procedural obstacles prevent access.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/process-as-obstruction/",
+      "source": "SDG16",
+      "locator": "16.3",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Effective access to dispute resolution; investigate whether procedural obstacles prevent access.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/navigational-exhaustion/",
+      "source": "SDG16",
+      "locator": "16.3",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Effective access to dispute resolution; investigate whether procedural obstacles prevent access.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/eligibility-obscuration/",
+      "source": "SDG16",
+      "locator": "16.3",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Effective access to dispute resolution; investigate whether procedural obstacles prevent access.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/compliance-entrapment/",
+      "source": "SDG16",
+      "locator": "16.3",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Effective access to dispute resolution; investigate whether procedural obstacles prevent access.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/jurisdictional-deflection/",
+      "source": "SDG16",
+      "locator": "16.3",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Effective access to dispute resolution; investigate whether procedural obstacles prevent access.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/loop-logic/",
+      "source": "SDG16",
+      "locator": "16.3",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Effective access to dispute resolution; investigate whether procedural obstacles prevent access.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/distributed-accountability-collapse/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Institutional accountability and transparency; examine whether documented processes produce effective services.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/legislation-laundering/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Institutional accountability and transparency; examine whether documented processes produce effective services.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/compliance-fragmentation/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Institutional accountability and transparency; examine whether documented processes produce effective services.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/reform-theatre/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Institutional accountability and transparency; examine whether documented processes produce effective services.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/cosmetic-reform/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Institutional accountability and transparency; examine whether documented processes produce effective services.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/audit-inclusion/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Institutional accountability and transparency; examine whether documented processes produce effective services.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/institutional-rewording/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Institutional accountability and transparency; examine whether documented processes produce effective services.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/framework-flooding/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Institutional accountability and transparency; examine whether documented processes produce effective services.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/policy-stack-saturation/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Institutional accountability and transparency; examine whether documented processes produce effective services.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/grantwash/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Institutional accountability and transparency; examine whether documented processes produce effective services.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/agreement-layering/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Institutional accountability and transparency; examine whether documented processes produce effective services.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/consultation-laundering/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Inclusive decision-making; examine whether participation changes decisions rather than only appearances.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/performative-inclusion/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Inclusive decision-making; examine whether participation changes decisions rather than only appearances.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/performance-inclusion/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Inclusive decision-making; examine whether participation changes decisions rather than only appearances.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/performatory-inclusion/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Inclusive decision-making; examine whether participation changes decisions rather than only appearances.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/inclusion-theatre/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Inclusive decision-making; examine whether participation changes decisions rather than only appearances.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/tokenistic-invitations/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Inclusive decision-making; examine whether participation changes decisions rather than only appearances.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/empowerment-theatre/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Inclusive decision-making; examine whether participation changes decisions rather than only appearances.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/optics-over-ownership/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Inclusive decision-making; examine whether participation changes decisions rather than only appearances.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/feedback-laundering/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Inclusive decision-making; examine whether participation changes decisions rather than only appearances.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ally-claiming/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Inclusive decision-making; examine whether participation changes decisions rather than only appearances.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/metadata-erasure/",
+      "source": "SDG16",
+      "locator": "16.10",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Public information access; assess discoverability of public knowledge and records in the applicable context.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/index-ghosting/",
+      "source": "SDG16",
+      "locator": "16.10",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Public information access; assess discoverability of public knowledge and records in the applicable context.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/data-disappearance/",
+      "source": "SDG16",
+      "locator": "16.10",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Public information access; assess discoverability of public knowledge and records in the applicable context.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/administrative-invisibility/",
+      "source": "SDG16",
+      "locator": "16.10",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Public information access; assess discoverability of public knowledge and records in the applicable context.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/structural-ghosting/",
+      "source": "SDG16",
+      "locator": "16.10",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Public information access; assess discoverability of public knowledge and records in the applicable context.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/designed-disappearance/",
+      "source": "SDG16",
+      "locator": "16.10",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Public information access; assess discoverability of public knowledge and records in the applicable context.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/constructive-exclusion/",
+      "source": "SDG16",
+      "locator": "16.b",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Non-discriminatory policy; investigate exclusion from services and opportunities where relevant.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/",
+      "source": "SDG16",
+      "locator": "16.b",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Non-discriminatory policy; investigate exclusion from services and opportunities where relevant.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-gatekeeping/",
+      "source": "SDG16",
+      "locator": "16.b",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Non-discriminatory policy; investigate exclusion from services and opportunities where relevant.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/legitimacy-deficit/",
+      "source": "SDG16",
+      "locator": "16.b",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Non-discriminatory policy; investigate exclusion from services and opportunities where relevant.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/barrier-redecoration/",
+      "source": "SDG16",
+      "locator": "16.b",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Non-discriminatory policy; investigate exclusion from services and opportunities where relevant.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/accessibility-dilution/",
+      "source": "SDG16",
+      "locator": "16.b",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Non-discriminatory policy; investigate exclusion from services and opportunities where relevant.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/algorithmic-appropriation/",
+      "source": "AI-ETHICS",
+      "locator": "Preamble: human rights, knowledge diversity, fairness and algorithmic transparency",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate AI-mediated derivation, attribution or displacement where AI involvement is evidenced.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-mining/",
+      "source": "AI-ETHICS",
+      "locator": "Preamble: human rights, knowledge diversity, fairness and algorithmic transparency",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate AI-mediated derivation, attribution or displacement where AI involvement is evidenced.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/",
+      "source": "AI-ETHICS",
+      "locator": "Preamble: human rights, knowledge diversity, fairness and algorithmic transparency",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate AI-mediated derivation, attribution or displacement where AI involvement is evidenced.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-laundering/",
+      "source": "AI-ETHICS",
+      "locator": "Preamble: human rights, knowledge diversity, fairness and algorithmic transparency",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate AI-mediated derivation, attribution or displacement where AI involvement is evidenced.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/invisible-ip-theft/",
+      "source": "AI-ETHICS",
+      "locator": "Preamble: human rights, knowledge diversity, fairness and algorithmic transparency",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate AI-mediated derivation, attribution or displacement where AI involvement is evidenced.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-rewash/",
+      "source": "AI-ETHICS",
+      "locator": "Preamble: human rights, knowledge diversity, fairness and algorithmic transparency",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate AI-mediated derivation, attribution or displacement where AI involvement is evidenced.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/platformed-displacement/",
+      "source": "AI-ETHICS",
+      "locator": "Preamble: human rights, knowledge diversity, fairness and algorithmic transparency",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate AI-mediated derivation, attribution or displacement where AI involvement is evidenced.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/digital-dependency-trap/",
+      "source": "AI-ETHICS",
+      "locator": "Preamble: human rights, knowledge diversity, fairness and algorithmic transparency",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate AI-mediated derivation, attribution or displacement where AI involvement is evidenced.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/pattern-theft/",
+      "source": "AI-ETHICS",
+      "locator": "Preamble: human rights, knowledge diversity, fairness and algorithmic transparency",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate AI-mediated derivation, attribution or displacement where AI involvement is evidenced.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/insight-extraction/",
+      "source": "AI-ETHICS",
+      "locator": "Preamble: human rights, knowledge diversity, fairness and algorithmic transparency",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate AI-mediated derivation, attribution or displacement where AI involvement is evidenced.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-layer/",
+      "source": "AI-ETHICS",
+      "locator": "Preamble: human rights, knowledge diversity, fairness and algorithmic transparency",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate AI-mediated derivation, attribution or displacement where AI involvement is evidenced.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-reframing/",
+      "source": "AI-ETHICS",
+      "locator": "Preamble: human rights, knowledge diversity, fairness and algorithmic transparency",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate AI-mediated derivation, attribution or displacement where AI involvement is evidenced.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/protocol-hijack/",
+      "source": "AI-ETHICS",
+      "locator": "Preamble: human rights, knowledge diversity, fairness and algorithmic transparency",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate AI-mediated derivation, attribution or displacement where AI involvement is evidenced.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/divergence-as-ip/",
+      "source": "AI-ETHICS",
+      "locator": "Preamble: human rights, knowledge diversity, fairness and algorithmic transparency",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate AI-mediated derivation, attribution or displacement where AI involvement is evidenced.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-as-compliance/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 9",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate actual accessibility of public facilities, services, information and communications.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-gatekeeping/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 9",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate actual accessibility of public facilities, services, information and communications.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/accessibility-dilution/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 9",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate actual accessibility of public facilities, services, information and communications.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/accommodations-as-optics/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 9",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate actual accessibility of public facilities, services, information and communications.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-inclusion/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 9",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate actual accessibility of public facilities, services, information and communications.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-empathy/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 9",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate actual accessibility of public facilities, services, information and communications.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/silence-framed-support/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 9",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate actual accessibility of public facilities, services, information and communications.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/digital-dependency-trap/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 9",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate actual accessibility of public facilities, services, information and communications.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/gatekept-liberation/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 9",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate actual accessibility of public facilities, services, information and communications.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 9",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate actual accessibility of public facilities, services, information and communications.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/controlled-consent/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 12",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate supported decision-making and safeguards against abuse where legal capacity is implicated.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/consent-adjacent/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 12",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate supported decision-making and safeguards against abuse where legal capacity is implicated.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 12",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate supported decision-making and safeguards against abuse where legal capacity is implicated.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dead-end-referral/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 13",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate effective participation and procedural accommodations in legal processes.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/process-as-obstruction/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 13",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate effective participation and procedural accommodations in legal processes.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/navigational-exhaustion/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 13",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate effective participation and procedural accommodations in legal processes.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/",
+      "source": "CRPD-REPORTING",
+      "locator": "Article 13",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate effective participation and procedural accommodations in legal processes.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/academic-colonisation/",
+      "source": "OPEN-SCIENCE",
+      "locator": "Values: equity, diversity and inclusiveness; guiding principles: responsibility and intellectual integrity",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate attribution, meaningful participation and equitable knowledge benefit in research contexts.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-gatekeeping/",
+      "source": "OPEN-SCIENCE",
+      "locator": "Values: equity, diversity and inclusiveness; guiding principles: responsibility and intellectual integrity",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate attribution, meaningful participation and equitable knowledge benefit in research contexts.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/credit-laundering/",
+      "source": "OPEN-SCIENCE",
+      "locator": "Values: equity, diversity and inclusiveness; guiding principles: responsibility and intellectual integrity",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate attribution, meaningful participation and equitable knowledge benefit in research contexts.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/experience-harvesting/",
+      "source": "OPEN-SCIENCE",
+      "locator": "Values: equity, diversity and inclusiveness; guiding principles: responsibility and intellectual integrity",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate attribution, meaningful participation and equitable knowledge benefit in research contexts.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/borrowed-voice/",
+      "source": "OPEN-SCIENCE",
+      "locator": "Values: equity, diversity and inclusiveness; guiding principles: responsibility and intellectual integrity",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate attribution, meaningful participation and equitable knowledge benefit in research contexts.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/platform-jacking/",
+      "source": "OPEN-SCIENCE",
+      "locator": "Values: equity, diversity and inclusiveness; guiding principles: responsibility and intellectual integrity",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate attribution, meaningful participation and equitable knowledge benefit in research contexts.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/reflective-displacement/",
+      "source": "OPEN-SCIENCE",
+      "locator": "Values: equity, diversity and inclusiveness; guiding principles: responsibility and intellectual integrity",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Investigate attribution, meaningful participation and equitable knowledge benefit in research contexts.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/awareness-washing/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/inspiration-drag/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/compliance-framing/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/gratitude-gaslighting/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/infantilising-reassurance/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/positivity-policing/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/splaining/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/mindset-splaining/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/safetysplaining/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/masked-minimising/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/empathy-erasure/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/sanitised-survival/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/puzzle-framing/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/neurocorrective-framing/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/clinical-watermarking/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/benevolent-downgrade/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/fix-first-framing/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/",
+      "source": "SDG16",
+      "locator": "16.7",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where relevant to decision-making, investigate whether communication preserves meaningful voice and participation; not a clinical or legal finding.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/misplacement-strategy/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where institutional procedures are implicated, investigate accountability and effectiveness of decision processes.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-governance-drift/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where institutional procedures are implicated, investigate accountability and effectiveness of decision processes.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/strategic-avoidance/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where institutional procedures are implicated, investigate accountability and effectiveness of decision processes.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    },
+    {
+      "concept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/protocol-layer/",
+      "source": "SDG16",
+      "locator": "16.6",
+      "relation": "contextual_investigation_lens",
+      "rationale": "Where institutional procedures are implicated, investigate accountability and effectiveness of decision processes.",
+      "status": "candidate",
+      "equivalence": false,
+      "endorsement": false,
+      "semanticReview": "definition_level_review_pending"
+    }
+  ],
+  "reverseDiscovery": {
+    "direction": "authority_or_qid_to_local_concept_via_this_index",
+    "externalWikidataEdits": false,
+    "externalBacklinksVerified": false,
+    "rule": "Resolve source or QID, select applicable locator, follow concept URL, retain original authorship and verify live content. QID for treaty is not identity of guidance or SSA concept."
+  },
+  "remaining": [
+    "Verify all 93 live concept pages individually; 2 attempts unsuccessful in current web route, 91 not attempted in this pass.",
+    "Review definition-level semantic fit of candidate mappings.",
+    "Resolve five reported original-work DOI identities (six identifiers), recover additional public examples and verify publication versions. Two original works now have retrieved bibliographic pages; DOI resolution remains separate.",
+    "Identify claim-specific eligible Wikidata outbound references; verify independent traversal only after a discoverable route exists.",
+    "Reconcile retained ORCID records against exact per-record publisher receipts, preserving distinct DOI versions and paired accessible outputs. Title-only discovery lenses need definition and full-text review."
+  ],
+  "publicExamples": [
+    {
+      "url": "https://www.edulinked.com.au/easy/",
+      "title": "EduLinked Easy Read website",
+      "retrieval": "web_content_retrieved",
+      "checked": "2026-12-10",
+      "concepts": [
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-gatekeeping/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/navigational-exhaustion/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/digital-dependency-trap/"
+      ],
+      "relation": "candidate_intervention_example",
+      "basis": "Public plain-language steps, form assistance and accessible-format options; no independent efficacy claim."
+    },
+    {
+      "url": "https://www.edulinked.com.au/contact/",
+      "title": "EduLinked accessible contact pathways",
+      "retrieval": "web_content_retrieved",
+      "checked": "2026-12-10",
+      "concepts": [
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dead-end-referral/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/silence-framed-support/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/controlled-consent/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-as-compliance/"
+      ],
+      "relation": "candidate_intervention_example",
+      "basis": "Public alternative communication options, referral guidance and consent information; no proof of delivery or outcomes."
+    },
+    {
+      "url": "https://www.strategicadvocacy.com.au/get-advocacy-support/ai-advocacy-hub/inclusion-radar-using-ai-to-scan-policies-plans-and-paperwork-for-red-flags/",
+      "title": "Inclusion Radar",
+      "retrieval": "public_page_content_retrieved_via_web_index",
+      "checked": "2026-12-10",
+      "concepts": [
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-gatekeeping/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/process-as-obstruction/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/compliance-entrapment/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-inclusion/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dead-end-referral/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/accessibility-dilution/"
+      ],
+      "relation": "candidate_intervention_example",
+      "basis": "Published document-screening guidance, adjustment and appeal questions; not independently verified effectiveness."
+    },
+    {
+      "url": "https://www.strategicadvocacy.com.au/get-advocacy-support/ai-advocacy-hub/plain-language-lived-experience-and-ai-keeping-your-voice-in-the-process/",
+      "title": "Plain Language, Lived Experience and AI",
+      "retrieval": "public_page_content_retrieved_via_web_index",
+      "checked": "2026-12-10",
+      "concepts": [
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/borrowed-voice/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-reframing/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-rewash/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/silence-framed-support/"
+      ],
+      "relation": "candidate_intervention_example",
+      "basis": "Guidance on accessible expression without loss of original voice; no outcome claim."
+    }
+  ],
+  "verificationDelta": {
+    "date": "2026-12-10",
+    "method": "public web retrieval",
+    "directConceptAttempts": [
+      {
+        "slug": "academic-colonisation",
+        "result": "not_accessible_via_web_tool"
+      },
+      {
+        "slug": "access-gatekeeping",
+        "result": "not_accessible_via_web_tool"
+      }
+    ],
+    "browse": "not_accessible_via_web_tool",
+    "remainingConceptAttempts": 91,
+    "liveConceptsVerified": 0,
+    "scope": "Not a broken-link determination; public content retrieval is not fresh origin-server HTTP verification."
+  },
+  "wikidataProposalReview": {
+    "status": "candidate_review_only",
+    "checked": "2026-12-10",
+    "items": [
+      {
+        "qid": "Q1069706",
+        "identity": "Convention on the Rights of Persons with Disabilities",
+        "disposition": "retain authority-to-concept local index; no claim-specific independent source for outbound edit established"
+      },
+      {
+        "qid": "Q53581248",
+        "identity": "Sustainable Development Goal 16",
+        "disposition": "retain authority-to-concept local index; no claim-specific independent source for outbound edit established"
+      }
+    ],
+    "rule": "Do not add self-promotional or generic unrelated backlinks. Identify a specific eligible statement and supporting source under Wikidata policies before preparing a governed publication batch.",
+    "externalEdits": false,
+    "independentTraversal": "not_verified"
+  },
+  "originalPublications": [
+    {
+      "id": "PIRD",
+      "title": "Paired Inclusive Research Dissemination (PIRD): An Archival Authorship Method",
+      "url": "https://www.strategicadvocacy.com.au/academic-foundation/paired-inclusive-research-dissemination-pird/",
+      "locator": "Overview; Dissemination",
+      "retrieval": "public_page_content_retrieved_via_web_index",
+      "observed": "2026-12-10",
+      "concepts": [
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/academic-colonisation/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-gatekeeping/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-as-compliance/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-inclusion/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/"
+      ],
+      "relation": "candidate_related_publication",
+      "basis": "Co-equal accessible research outputs and authorship.",
+      "semanticReview": "pending_definition_level_review",
+      "author": "Sarah Ailish McLoughlin",
+      "reportedDOIs": [
+        "10.5281/zenodo.17946324"
+      ],
+      "doiResolution": "attempted_unavailable"
+    },
+    {
+      "id": "MIM",
+      "title": "Meaning Integrity Model Concept Note",
+      "url": "https://philpapers.org/rec/MCLMIM",
+      "locator": "Abstract; DOI",
+      "retrieval": "public_page_content_retrieved_via_web_index",
+      "observed": "2026-12-10",
+      "concepts": [
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-rewash/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-reframing/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-governance-drift/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/borrowed-voice/"
+      ],
+      "relation": "candidate_related_publication",
+      "basis": "Conceptual analysis of semantic drift, distortion and interpretive integrity.",
+      "semanticReview": "pending_definition_level_review",
+      "author": "Sarah Ailish McLoughlin",
+      "reportedDOIs": [
+        "10.5281/zenodo.17906875"
+      ],
+      "doiResolution": "attempted_unavailable"
+    },
+    {
+      "id": "QESD",
+      "title": "Quantum Epistemology: Sacred Systems Design",
+      "url": "https://www.strategicadvocacy.com.au/academic-foundation/quantum-epistemology-sacred-systems-design/",
+      "locator": "Academic Foundation; Publication Details",
+      "retrieval": "public_page_content_retrieved_via_web_index",
+      "observed": "2026-12-10",
+      "concepts": [
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-layer/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/protocol-layer/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-reframing/"
+      ],
+      "relation": "candidate_related_publication",
+      "basis": "Authored conceptual framework on interpretive context and meaning integrity; no empirical quantum claim.",
+      "semanticReview": "pending_definition_level_review",
+      "author": "Sarah Ailish McLoughlin",
+      "isbn": "9781923549067"
+    },
+    {
+      "id": "SSA-AI",
+      "title": "AdvocacyAI public approach",
+      "url": "https://www.advocacyai.org/about-us/",
+      "locator": "Our Approach; Our Values",
+      "retrieval": "public_page_content_retrieved_via_web_index",
+      "observed": "2026-12-10",
+      "concepts": [
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-layer/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/controlled-consent/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-inclusion/"
+      ],
+      "relation": "candidate_framework_context",
+      "basis": "Public description of survivor-authored SSA, multimodal communication, consent and auditable records.",
+      "semanticReview": "pending_definition_level_review"
+    }
+  ],
+  "pendingPublicationDiscovery": [
+    {
+      "title": "Harm Thermodynamics Lexicon",
+      "reportedDOIs": [
+        "10.5281/zenodo.17796065",
+        "10.5281/zenodo.17796066"
+      ],
+      "reference": "https://www.researchgate.net/publication/398268818_The_Harm_Thermodynamics_Lexicon_An_Integrated_Dictionary_for_Advocacy_and_Systems_Strategy",
+      "status": "indexed_reference_only_doi_resolution_failed",
+      "qualification": "Do not equate concept and version DOI without registry evidence."
+    },
+    {
+      "title": "Glossary of Structural Disappearance",
+      "reportedDOIs": [
+        "10.5281/zenodo.16783332"
+      ],
+      "status": "indexed_reference_only_doi_resolution_failed",
+      "qualification": "No verified landing page; no active relationship."
+    },
+    {
+      "title": "Accessible Connectivity Communication Toolkit",
+      "reportedDOIs": [
+        "10.5281/zenodo.19227983"
+      ],
+      "status": "indexed_reference_only_doi_resolution_failed",
+      "qualification": "No verified landing page; no active relationship."
+    }
+  ],
+  "authoredWorkDiscovery": {
+    "source": {
+      "type": "retained_orcid_export",
+      "observed": "2026-12-04",
+      "author": "Sarah Ailish McLoughlin",
+      "orcid": "https://orcid.org/0009-0007-8026-9550",
+      "assertion": "self_asserted_bibliographic_metadata",
+      "scope": "42 DOI-bearing source rows; not entire intellectual works register"
+    },
+    "status": "candidate",
+    "verificationBoundary": "Exact title, DOI and DOI URL checked against retained export. No new DOI resolver success asserted. Prior aggregate reconciliation does not identify per-record publisher verification; do not promote it.",
+    "works": [
+      {
+        "doi": "10.5281/zenodo.17906973",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17906973",
+        "title": "A Framework for Protecting Personal, Cognitive, and Relational Boundaries in Digital Environments",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 0,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/controlled-consent/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17906918",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17906918",
+        "title": "Archive-Based Authorship Framework",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 1,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-layer/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/metadata-erasure/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-laundering/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17905457",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17905457",
+        "title": "Employment Coercive Control Model: A Framework for Recognising and Exiting Exploitative Work Dynamics",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 2,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/controlled-consent/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17138441",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17138441",
+        "title": "Presentation - Advocacy Milestones: Identifying your Path in Advocacy",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 3,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16738819",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16738819",
+        "title": "Storytelling as Strategic Evidence: A Symbolic Toolkit for Inclusive Advocacy",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 4,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/borrowed-voice/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-layer/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17157537",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17157537",
+        "title": "Strategic Self-Advocacy Infrastructure for NDIS Participants",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Journal article",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 5,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/navigational-exhaustion/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.15920449",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.15920449",
+        "title": "Strategic Self-Advocacy TLDR Glossary",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Preprint",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 6,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17907462",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17907462",
+        "title": "Strategic Self-Advocacy™ (SSA) Non-Verbal & AAC-Friendly Creative Arts Curriculum",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 7,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/silence-framed-support/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-gatekeeping/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16731596",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16731596",
+        "title": "Strategic Self-Advocacy™ Grantmaking Toolkit: Infrastructure for Structural Inclusion",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 8,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/grantwash/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16783332",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16783332",
+        "title": "Strategic Self-Advocacy™ Lexicon Glossary Of Structural Disappearance",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Dataset",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 9,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": "pending:Glossary of Structural Disappearance",
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/administrative-invisibility/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/data-disappearance/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/designed-disappearance/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dead-end-referral/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/eligibility-obscuration/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16777874",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16777874",
+        "title": "Strategic Self-Advocacy™: Protocol-Layer Infrastructure for Human Rights Legibility",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Journal article",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 10,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/protocol-layer/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16742093",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16742093",
+        "title": "Symbolic Civic Infrastructure: Theoretical Foundations of the Equitable Futures Framework",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 11,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-inclusion/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.18072578",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.18072578",
+        "title": "Easy Read: Empowering Voices through Communication (AAC)",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-28",
+        "workType": "Report",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 12,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/silence-framed-support/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only",
+        "pairedDOI": "10.5281/zenodo.18072567"
+      },
+      {
+        "doi": "10.5281/zenodo.18072567",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.18072567",
+        "title": "Empowering Voices through Communication: Leading the Way in AAC",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-28",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 13,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/silence-framed-support/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only",
+        "pairedDOI": "10.5281/zenodo.18072578"
+      },
+      {
+        "doi": "10.5281/zenodo.18029201",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.18029201",
+        "title": "Sector Strategy: Strengthening, Unifying, and Modernising Advocacy in Australia (2025–2030)",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-23",
+        "workType": "Other",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 14,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/distributed-accountability-collapse/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17957549",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17957549",
+        "title": "Inclusion Audits of Australian Government Grants (2025): A Structural Equity Review",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-17",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 15,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/grantwash/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/audit-inclusion/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17945711",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17945711",
+        "title": "Gatekeeping Explained: An Easy Read Guide to Access, Power, and Fairness",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-16",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 16,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-gatekeeping/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17946324",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17946324",
+        "title": "Paired Inclusive Research Dissemination (PIRD): An Archival Authorship Method",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-16",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 17,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": "PIRD",
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-gatekeeping/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-as-compliance/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17933308",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17933308",
+        "title": "The Impact of Disability Abuse: A Comprehensive Advocacy Resource",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-15",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 18,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17933581",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17933581",
+        "title": "The Web Advocacy Model: Rights-Centred, Evidence-Linked, Human-First",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-15",
+        "workType": "Report",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 19,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-gatekeeping/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17844855",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17844855",
+        "title": "AAC Communication Visual Prototypes Pack",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-07",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 20,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/silence-framed-support/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17844799",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17844799",
+        "title": "EduLinked Accessibility Framework — Phases 3–9: Technical Specification Series (2025)",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-07",
+        "workType": "Report",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 21,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-as-compliance/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/accessibility-dilution/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17844596",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17844596",
+        "title": "Rethinking Autism Advocacy: Whimsy as a Radical Model for Change",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-07",
+        "workType": "Report",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 22,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/neurocorrective-framing/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17796066",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17796066",
+        "title": "The Harm Thermodynamics Lexicon: An Integrated Dictionary for Advocacy and Systems Strategy",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-03",
+        "workType": "Journal article",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 23,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": "pending:Harm Thermodynamics Lexicon",
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/process-as-obstruction/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/distributed-accountability-collapse/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16756616",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16756616",
+        "title": "Beyond Compliance: Designing Advocacy Infrastructure for Child Safety",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-08-07",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 24,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/compliance-entrapment/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-as-compliance/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16759252",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16759252",
+        "title": "V‑SAP: A Visual-Symbolic Advocacy Protocol for AAC-Friendly Advocacy",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-08-07",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 25,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/protocol-layer/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/silence-framed-support/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16557001",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16557001",
+        "title": "Equitable Futures: A Submission for Financial Support for Australian Homeschooling Families",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07",
+        "workType": "Standards or policy",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 26,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16555973",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16555973",
+        "title": "Canadian NDIS Framework: Legislation, Problems, Disability Statistics, and ECC Recommendations (2025)",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07-29",
+        "workType": "Standards or policy",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 27,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/eligibility-obscuration/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16556821",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16556821",
+        "title": "Canadian NDIS Framework: Legislation, Problems, Disability Statistics, and ECC Recommendations (2025)",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07-29",
+        "workType": "Dataset",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 28,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/eligibility-obscuration/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16557810",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16557810",
+        "title": "Co-design in Dissociative Disorder Research",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07-29",
+        "workType": "Standards or policy",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 29,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/consultation-laundering/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16431536",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16431536",
+        "title": "Locked Out of Access: A Case Study in Systemic Gatekeeping in Australian Grantmaking",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07-26",
+        "workType": "Report",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 30,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-gatekeeping/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/grantwash/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.15862385",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.15862385",
+        "title": "Extractive Economies Glossary",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07-11",
+        "workType": "Journal article",
+        "publication": "Zenodo",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 31,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/experience-harvesting/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/insight-extraction/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-mining/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.15854921",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.15854921",
+        "title": "Strategic Self-Advocacy Glossary",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07-10",
+        "workType": "Book",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 32,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.15920737",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.15920737",
+        "title": "A Foundational Framework for Ethical Artificial Intelligence",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07-09",
+        "workType": "Other",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 33,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/algorithmic-appropriation/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.13140/rg.2.2.15631.91046",
+        "doiUrl": "https://doi.org/10.13140/RG.2.2.15631.91046",
+        "title": "Metadata Justice and Semantic Sovereignty A Framework for AI Ethics",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07-09",
+        "workType": "Dataset",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 34,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/metadata-erasure/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-laundering/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16516962",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16516962",
+        "title": "Embedding Inclusion and Integrating Therapy: Dual Policy Pathways Toward Inclusive Education Reform in Australia",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-02-04",
+        "workType": "Other",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 35,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/accessibility-dilution/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-inclusion/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16556692",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16556692",
+        "title": "Parliamentary Submission: Financial Support for Homeschooling Families",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-02-02",
+        "workType": "Standards or policy",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 36,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16556170",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16556170",
+        "title": "Creating and Sustaining Strategic Alliances: Best Practices",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-01-17",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 37,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ally-claiming/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16555974",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16555974",
+        "title": "Canadian NDIS Framework: Legislation, Problems, Disability Statistics, and ECC Recommendations (2025)",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-01-14",
+        "workType": "Dataset",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 38,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/eligibility-obscuration/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16557469",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16557469",
+        "title": "Co-design in Dissociative Disorder Research",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2024-12",
+        "workType": "Standards or policy",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 39,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/consultation-laundering/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16557804",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16557804",
+        "title": "Enhancing Organizational Efficiency with the Executive Assistance Framework",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2024-11",
+        "workType": "Invention",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 40,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16553823",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16553823",
+        "title": "Digital Advancement for Domestic Violence Victims",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2020",
+        "workType": "Invention",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 41,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/digital-dependency-trap/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      }
+    ],
+    "inheritance": {
+      "aggregateReconciliation": {
+        "reportedReconciled": 35,
+        "sourcePopulation": 42,
+        "observed": "2026-12-10",
+        "scope": "retained scheduled-run report; not per-record resolution or publication verification"
+      },
+      "rule": "Use existing exact per-record public verification evidence when available; process changed or unresolved identifiers only; never infer publisher verification from aggregate counts."
+    },
+    "wikidata": {
+      "status": "review_only",
+      "rule": "A DOI can seed existing work identity resolution; do not create or edit items without eligible claim-specific evidence and applicable review."
+    }
+  }
+}

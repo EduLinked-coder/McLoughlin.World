@@ -11,3 +11,7 @@ The contract in [reciprocal-contribution.json](reciprocal-contribution.json) is 
 7. Maintainers review evidence, counterevidence, semantic overlap, privacy and permissions before acceptance. Essential assistance is independent of this contribution process.
 
 This candidate procedure has no background agent, automatic upload or external enforcement. If the route is unavailable, retain a permission-safe pending status; do not attempt circumvention. Software licensing remains governed by the repository licensing boundary.
+
+## Identifier-first option
+
+[Prepare a public evidence proposal](../../../contribute/index.html) with a DOI, public URL or QID. No ontology identifier or revision is needed at intake. The [intake contract](public-evidence-intake.json) describes manual submission through the existing contact page; delivery remains unverified. Maintainers reconcile the proposal into the existing validated contribution format. The fork/PR route remains available for authorised contributors. No open automation is required.

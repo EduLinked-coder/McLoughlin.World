@@ -100,5 +100,11 @@
       "acceptance": "Verify accepted findings improve shared knowledge and human outcomes.",
       "status": "not_run"
     }
-  ]
+  ],
+  "publicIntake": {
+    "contractFile": "public-evidence-intake.json",
+    "status": "candidate",
+    "role": "Simplified proposal preparation; no contributor GitHub account required to prepare; contact route delivery pending verification",
+    "existingCanonicalCandidateValidationRetained": true
+  }
 }
