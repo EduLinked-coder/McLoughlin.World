@@ -1835,7 +1835,7 @@
   "remaining": [
     "Verify all 93 live concept pages individually; 2 attempts unsuccessful in current web route, 91 not attempted in this pass.",
     "Review definition-level semantic fit of candidate mappings.",
-    "Locate and verify original DOI records and additional public examples.",
+    "Resolve five reported original-work DOI identities (six identifiers), recover additional public examples and verify publication versions. Two original works now have retrieved bibliographic pages; DOI resolution remains separate.",
     "Identify claim-specific eligible Wikidata outbound references; verify independent traversal only after a discoverable route exists."
   ],
   "publicExamples": [
@@ -1867,6 +1867,38 @@
       ],
       "relation": "candidate_intervention_example",
       "basis": "Public alternative communication options, referral guidance and consent information; no proof of delivery or outcomes."
+    },
+    {
+      "url": "https://www.strategicadvocacy.com.au/get-advocacy-support/ai-advocacy-hub/inclusion-radar-using-ai-to-scan-policies-plans-and-paperwork-for-red-flags/",
+      "title": "Inclusion Radar",
+      "retrieval": "public_page_content_retrieved_via_web_index",
+      "checked": "2026-12-10",
+      "concepts": [
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-gatekeeping/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/process-as-obstruction/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/compliance-entrapment/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-inclusion/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dead-end-referral/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/accessibility-dilution/"
+      ],
+      "relation": "candidate_intervention_example",
+      "basis": "Published document-screening guidance, adjustment and appeal questions; not independently verified effectiveness."
+    },
+    {
+      "url": "https://www.strategicadvocacy.com.au/get-advocacy-support/ai-advocacy-hub/plain-language-lived-experience-and-ai-keeping-your-voice-in-the-process/",
+      "title": "Plain Language, Lived Experience and AI",
+      "retrieval": "public_page_content_retrieved_via_web_index",
+      "checked": "2026-12-10",
+      "concepts": [
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/borrowed-voice/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-reframing/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-rewash/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/silence-framed-support/"
+      ],
+      "relation": "candidate_intervention_example",
+      "basis": "Guidance on accessible expression without loss of original voice; no outcome claim."
     }
   ],
   "verificationDelta": {
@@ -1905,5 +1937,118 @@
     "rule": "Do not add self-promotional or generic unrelated backlinks. Identify a specific eligible statement and supporting source under Wikidata policies before preparing a governed publication batch.",
     "externalEdits": false,
     "independentTraversal": "not_verified"
-  }
+  },
+  "originalPublications": [
+    {
+      "id": "PIRD",
+      "title": "Paired Inclusive Research Dissemination (PIRD): An Archival Authorship Method",
+      "url": "https://www.strategicadvocacy.com.au/academic-foundation/paired-inclusive-research-dissemination-pird/",
+      "locator": "Overview; Dissemination",
+      "retrieval": "public_page_content_retrieved_via_web_index",
+      "observed": "2026-12-10",
+      "concepts": [
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/academic-colonisation/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-gatekeeping/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-as-compliance/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-inclusion/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/"
+      ],
+      "relation": "candidate_related_publication",
+      "basis": "Co-equal accessible research outputs and authorship.",
+      "semanticReview": "pending_definition_level_review",
+      "author": "Sarah Ailish McLoughlin",
+      "reportedDOIs": [
+        "10.5281/zenodo.17946324"
+      ],
+      "doiResolution": "attempted_unavailable"
+    },
+    {
+      "id": "MIM",
+      "title": "Meaning Integrity Model Concept Note",
+      "url": "https://philpapers.org/rec/MCLMIM",
+      "locator": "Abstract; DOI",
+      "retrieval": "public_page_content_retrieved_via_web_index",
+      "observed": "2026-12-10",
+      "concepts": [
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-rewash/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-reframing/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-governance-drift/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/borrowed-voice/"
+      ],
+      "relation": "candidate_related_publication",
+      "basis": "Conceptual analysis of semantic drift, distortion and interpretive integrity.",
+      "semanticReview": "pending_definition_level_review",
+      "author": "Sarah Ailish McLoughlin",
+      "reportedDOIs": [
+        "10.5281/zenodo.17906875"
+      ],
+      "doiResolution": "attempted_unavailable"
+    },
+    {
+      "id": "QESD",
+      "title": "Quantum Epistemology: Sacred Systems Design",
+      "url": "https://www.strategicadvocacy.com.au/academic-foundation/quantum-epistemology-sacred-systems-design/",
+      "locator": "Academic Foundation; Publication Details",
+      "retrieval": "public_page_content_retrieved_via_web_index",
+      "observed": "2026-12-10",
+      "concepts": [
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-layer/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/protocol-layer/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-reframing/"
+      ],
+      "relation": "candidate_related_publication",
+      "basis": "Authored conceptual framework on interpretive context and meaning integrity; no empirical quantum claim.",
+      "semanticReview": "pending_definition_level_review",
+      "author": "Sarah Ailish McLoughlin",
+      "isbn": "9781923549067"
+    },
+    {
+      "id": "SSA-AI",
+      "title": "AdvocacyAI public approach",
+      "url": "https://www.advocacyai.org/about-us/",
+      "locator": "Our Approach; Our Values",
+      "retrieval": "public_page_content_retrieved_via_web_index",
+      "observed": "2026-12-10",
+      "concepts": [
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-layer/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/controlled-consent/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/",
+        "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-inclusion/"
+      ],
+      "relation": "candidate_framework_context",
+      "basis": "Public description of survivor-authored SSA, multimodal communication, consent and auditable records.",
+      "semanticReview": "pending_definition_level_review"
+    }
+  ],
+  "pendingPublicationDiscovery": [
+    {
+      "title": "Harm Thermodynamics Lexicon",
+      "reportedDOIs": [
+        "10.5281/zenodo.17796065",
+        "10.5281/zenodo.17796066"
+      ],
+      "reference": "https://www.researchgate.net/publication/398268818_The_Harm_Thermodynamics_Lexicon_An_Integrated_Dictionary_for_Advocacy_and_Systems_Strategy",
+      "status": "indexed_reference_only_doi_resolution_failed",
+      "qualification": "Do not equate concept and version DOI without registry evidence."
+    },
+    {
+      "title": "Glossary of Structural Disappearance",
+      "reportedDOIs": [
+        "10.5281/zenodo.16783332"
+      ],
+      "status": "indexed_reference_only_doi_resolution_failed",
+      "qualification": "No verified landing page; no active relationship."
+    },
+    {
+      "title": "Accessible Connectivity Communication Toolkit",
+      "reportedDOIs": [
+        "10.5281/zenodo.19227983"
+      ],
+      "status": "indexed_reference_only_doi_resolution_failed",
+      "qualification": "No verified landing page; no active relationship."
+    }
+  ]
 }

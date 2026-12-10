@@ -314,3 +314,9 @@ assert {r["concept"] for r in concept_index["links"]} == concept_urls
 assert all(set(r["concepts"]) <= concept_urls and r["relation"] == "candidate_intervention_example" for r in concept_index["publicExamples"])
 assert concept_index["wikidataProposalReview"]["externalEdits"] is False
 print("Validated full candidate authority coverage and public intervention references.")
+
+# Publication references preserve DOI resolution uncertainty.
+assert len({r["id"] for r in concept_index["originalPublications"]}) == len(concept_index["originalPublications"])
+assert all(set(r["concepts"]) <= concept_urls and r["basis"] for r in concept_index["originalPublications"])
+assert all(r.get("doiResolution") == "attempted_unavailable" for r in concept_index["originalPublications"] if r.get("reportedDOIs"))
+assert all(r["status"] == "indexed_reference_only_doi_resolution_failed" for r in concept_index["pendingPublicationDiscovery"])
