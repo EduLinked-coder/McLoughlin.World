@@ -1,0 +1,106 @@
+{
+  "status": "candidate",
+  "baseline": "0.1.0",
+  "sourceLevel": "secondary transcription from supplied screenshots; original table not independently verified",
+  "sources": [
+    {
+      "ref": "RPII-1987",
+      "title": "Chernobyl, its Effect on Ireland",
+      "year": 1987,
+      "url": "https://www.epa.ie/publications/compliance--enforcement/radiation/RPII_Report_Chernobyl_Effect_Ireland.pdf",
+      "locator": "Appendix 3, printed page 39 (reported locator)",
+      "verification": "original PDF located; page rendering failed"
+    },
+    {
+      "ref": "EPA-CHERNOBYL",
+      "url": "https://www.epa.ie/our-services/monitoring--assessment/radiation/radiation-monitoring/chernobyl/",
+      "verification": "public source inspected 2026-12-10"
+    }
+  ],
+  "dataset": {
+    "place": "County Offaly, Ireland (reported sample location)",
+    "matrix": "milk",
+    "quantity": "activity concentration",
+    "unit": "Bq/L",
+    "columns": [
+      "date",
+      "iodine-131",
+      "caesium-137"
+    ],
+    "rows": [
+      [
+        "1986-05-06",
+        129,
+        null
+      ],
+      [
+        "1986-05-07",
+        76,
+        203
+      ],
+      [
+        "1986-05-13",
+        24,
+        168
+      ],
+      [
+        "1986-05-18",
+        8,
+        111
+      ]
+    ],
+    "missingValueMeaning": "reported not measured; verify original notation",
+    "visualisation": {
+      "type": "line with observed point markers",
+      "x": "date",
+      "y": "activity concentration",
+      "dateSpacing": "proportional",
+      "missing": "omit; never zero",
+      "interpolation": "straight connecting segments, not measurements"
+    }
+  },
+  "records": [
+    {
+      "reference": "EPA-CHERNOBYL",
+      "period": "1986-05-02",
+      "observation": "Air monitoring in Glasnevin detected the arrival of radioactive fallout in Ireland; rainfall caused geographically uneven deposition.",
+      "evidenceStatus": "official_source_verified",
+      "candidateConcept": null,
+      "mappingStatus": "not_asserted",
+      "qualification": "National evidence; not a Clara-specific measurement."
+    },
+    {
+      "reference": "RPII-1987 Appendix 3 p.39",
+      "period": "1986-05-06/1986-05-18",
+      "observation": "Supplied transcription reports iodine-131 and caesium-137 activity concentrations in Offaly milk.",
+      "evidenceStatus": "secondary_transcription_pending_primary_verification",
+      "candidateConcept": null,
+      "mappingStatus": "not_asserted",
+      "qualification": "Environmental contamination does not establish individual ingestion, dose, illness or institutional wrongdoing."
+    },
+    {
+      "reference": "EPA-CHERNOBYL",
+      "period": "1986",
+      "observation": "Irish authorities undertook food and environmental monitoring and considered domestic food restrictions unnecessary.",
+      "evidenceStatus": "official_source_verified",
+      "candidateConcept": null,
+      "mappingStatus": "not_asserted",
+      "qualification": "Positive institutional response evidence; local communication and distribution records remain to be examined."
+    }
+  ],
+  "researchQuestions": [
+    {
+      "candidateConcept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/distributed-accountability-collapse/",
+      "mappingStatus": "investigation_only",
+      "question": "Were local responsibilities for monitoring, communication and protective measures clearly assigned and carried out?",
+      "requiredEvidence": "Contemporaneous responsibilities, local notices, monitoring decisions and implementation; national monitoring is counterevidence to blanket inaction."
+    },
+    {
+      "candidateConcept": "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/data-disappearance/",
+      "mappingStatus": "investigation_only",
+      "question": "Are local sampling metadata and communication records preserved and accessible?",
+      "requiredEvidence": "Original sample register, archival inventories, retention and access records; absence from a search is not evidence of deletion."
+    }
+  ],
+  "releaseGate": "Verify original table headings, dates, units, locations, radionuclides and missing notation before publication. No individual health or legal findings; no new ontology identifiers or external equivalences asserted."
+}
