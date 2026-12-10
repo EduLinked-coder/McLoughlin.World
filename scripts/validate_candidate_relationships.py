@@ -320,3 +320,10 @@ assert len({r["id"] for r in concept_index["originalPublications"]}) == len(conc
 assert all(set(r["concepts"]) <= concept_urls and r["basis"] for r in concept_index["originalPublications"])
 assert all(r.get("doiResolution") == "attempted_unavailable" for r in concept_index["originalPublications"] if r.get("reportedDOIs"))
 assert all(r["status"] == "indexed_reference_only_doi_resolution_failed" for r in concept_index["pendingPublicationDiscovery"])
+
+# Retained ORCID catalogue: preserve DOI identity and evidence limitations.
+works = concept_index["authoredWorkDiscovery"]["works"]
+assert len(works) == 42 and len({w["doi"] for w in works}) == 42
+assert all(w["doiUrl"].lower() == "https://doi.org/" + w["doi"] and set(w["concepts"]) <= concept_urls for w in works)
+assert all(w["verification"] == "source_export_identifier_match_resolver_unverified" and w["relation"] == "candidate_title_based_discovery_lens" for w in works)
+assert all(w.get("pairedDOI") in {x["doi"] for x in works} for w in works if "pairedDOI" in w)

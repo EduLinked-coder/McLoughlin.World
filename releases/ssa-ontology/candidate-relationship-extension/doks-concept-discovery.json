@@ -1836,7 +1836,8 @@
     "Verify all 93 live concept pages individually; 2 attempts unsuccessful in current web route, 91 not attempted in this pass.",
     "Review definition-level semantic fit of candidate mappings.",
     "Resolve five reported original-work DOI identities (six identifiers), recover additional public examples and verify publication versions. Two original works now have retrieved bibliographic pages; DOI resolution remains separate.",
-    "Identify claim-specific eligible Wikidata outbound references; verify independent traversal only after a discoverable route exists."
+    "Identify claim-specific eligible Wikidata outbound references; verify independent traversal only after a discoverable route exists.",
+    "Reconcile retained ORCID records against exact per-record publisher receipts, preserving distinct DOI versions and paired accessible outputs. Title-only discovery lenses need definition and full-text review."
   ],
   "publicExamples": [
     {
@@ -2050,5 +2051,906 @@
       "status": "indexed_reference_only_doi_resolution_failed",
       "qualification": "No verified landing page; no active relationship."
     }
-  ]
+  ],
+  "authoredWorkDiscovery": {
+    "source": {
+      "type": "retained_orcid_export",
+      "observed": "2026-12-04",
+      "author": "Sarah Ailish McLoughlin",
+      "orcid": "https://orcid.org/0009-0007-8026-9550",
+      "assertion": "self_asserted_bibliographic_metadata",
+      "scope": "42 DOI-bearing source rows; not entire intellectual works register"
+    },
+    "status": "candidate",
+    "verificationBoundary": "Exact title, DOI and DOI URL checked against retained export. No new DOI resolver success asserted. Prior aggregate reconciliation does not identify per-record publisher verification; do not promote it.",
+    "works": [
+      {
+        "doi": "10.5281/zenodo.17906973",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17906973",
+        "title": "A Framework for Protecting Personal, Cognitive, and Relational Boundaries in Digital Environments",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 0,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/controlled-consent/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17906918",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17906918",
+        "title": "Archive-Based Authorship Framework",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 1,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-layer/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/metadata-erasure/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-laundering/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17905457",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17905457",
+        "title": "Employment Coercive Control Model: A Framework for Recognising and Exiting Exploitative Work Dynamics",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 2,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/controlled-consent/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17138441",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17138441",
+        "title": "Presentation - Advocacy Milestones: Identifying your Path in Advocacy",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 3,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16738819",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16738819",
+        "title": "Storytelling as Strategic Evidence: A Symbolic Toolkit for Inclusive Advocacy",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 4,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/borrowed-voice/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-layer/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17157537",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17157537",
+        "title": "Strategic Self-Advocacy Infrastructure for NDIS Participants",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Journal article",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 5,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/navigational-exhaustion/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.15920449",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.15920449",
+        "title": "Strategic Self-Advocacy TLDR Glossary",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Preprint",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 6,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17907462",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17907462",
+        "title": "Strategic Self-Advocacy™ (SSA) Non-Verbal & AAC-Friendly Creative Arts Curriculum",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 7,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/silence-framed-support/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-gatekeeping/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16731596",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16731596",
+        "title": "Strategic Self-Advocacy™ Grantmaking Toolkit: Infrastructure for Structural Inclusion",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 8,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/grantwash/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16783332",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16783332",
+        "title": "Strategic Self-Advocacy™ Lexicon Glossary Of Structural Disappearance",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Dataset",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 9,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": "pending:Glossary of Structural Disappearance",
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/administrative-invisibility/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/data-disappearance/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/designed-disappearance/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dead-end-referral/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/eligibility-obscuration/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16777874",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16777874",
+        "title": "Strategic Self-Advocacy™: Protocol-Layer Infrastructure for Human Rights Legibility",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Journal article",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 10,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/protocol-layer/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16742093",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16742093",
+        "title": "Symbolic Civic Infrastructure: Theoretical Foundations of the Equitable Futures Framework",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 11,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-inclusion/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.18072578",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.18072578",
+        "title": "Easy Read: Empowering Voices through Communication (AAC)",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-28",
+        "workType": "Report",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 12,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/silence-framed-support/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only",
+        "pairedDOI": "10.5281/zenodo.18072567"
+      },
+      {
+        "doi": "10.5281/zenodo.18072567",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.18072567",
+        "title": "Empowering Voices through Communication: Leading the Way in AAC",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-28",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 13,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/silence-framed-support/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only",
+        "pairedDOI": "10.5281/zenodo.18072578"
+      },
+      {
+        "doi": "10.5281/zenodo.18029201",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.18029201",
+        "title": "Sector Strategy: Strengthening, Unifying, and Modernising Advocacy in Australia (2025–2030)",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-23",
+        "workType": "Other",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 14,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/distributed-accountability-collapse/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17957549",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17957549",
+        "title": "Inclusion Audits of Australian Government Grants (2025): A Structural Equity Review",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-17",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 15,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/grantwash/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/audit-inclusion/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17945711",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17945711",
+        "title": "Gatekeeping Explained: An Easy Read Guide to Access, Power, and Fairness",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-16",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 16,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-gatekeeping/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17946324",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17946324",
+        "title": "Paired Inclusive Research Dissemination (PIRD): An Archival Authorship Method",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-16",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 17,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": "PIRD",
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-gatekeeping/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-as-compliance/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17933308",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17933308",
+        "title": "The Impact of Disability Abuse: A Comprehensive Advocacy Resource",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-15",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 18,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17933581",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17933581",
+        "title": "The Web Advocacy Model: Rights-Centred, Evidence-Linked, Human-First",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-15",
+        "workType": "Report",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 19,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-gatekeeping/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17844855",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17844855",
+        "title": "AAC Communication Visual Prototypes Pack",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-07",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 20,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/silence-framed-support/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/formfield-distortion/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17844799",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17844799",
+        "title": "EduLinked Accessibility Framework — Phases 3–9: Technical Specification Series (2025)",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-07",
+        "workType": "Report",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 21,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-as-compliance/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/accessibility-dilution/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17844596",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17844596",
+        "title": "Rethinking Autism Advocacy: Whimsy as a Radical Model for Change",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-07",
+        "workType": "Report",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 22,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/neurocorrective-framing/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.17796066",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.17796066",
+        "title": "The Harm Thermodynamics Lexicon: An Integrated Dictionary for Advocacy and Systems Strategy",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-12-03",
+        "workType": "Journal article",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 23,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": "pending:Harm Thermodynamics Lexicon",
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/process-as-obstruction/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/distributed-accountability-collapse/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16756616",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16756616",
+        "title": "Beyond Compliance: Designing Advocacy Infrastructure for Child Safety",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-08-07",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 24,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/compliance-entrapment/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-as-compliance/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16759252",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16759252",
+        "title": "V‑SAP: A Visual-Symbolic Advocacy Protocol for AAC-Friendly Advocacy",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-08-07",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 25,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/protocol-layer/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/silence-framed-support/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16557001",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16557001",
+        "title": "Equitable Futures: A Submission for Financial Support for Australian Homeschooling Families",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07",
+        "workType": "Standards or policy",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 26,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16555973",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16555973",
+        "title": "Canadian NDIS Framework: Legislation, Problems, Disability Statistics, and ECC Recommendations (2025)",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07-29",
+        "workType": "Standards or policy",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 27,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/eligibility-obscuration/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16556821",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16556821",
+        "title": "Canadian NDIS Framework: Legislation, Problems, Disability Statistics, and ECC Recommendations (2025)",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07-29",
+        "workType": "Dataset",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 28,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/eligibility-obscuration/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16557810",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16557810",
+        "title": "Co-design in Dissociative Disorder Research",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07-29",
+        "workType": "Standards or policy",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 29,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/consultation-laundering/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16431536",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16431536",
+        "title": "Locked Out of Access: A Case Study in Systemic Gatekeeping in Australian Grantmaking",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07-26",
+        "workType": "Report",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 30,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/access-gatekeeping/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/grantwash/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.15862385",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.15862385",
+        "title": "Extractive Economies Glossary",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07-11",
+        "workType": "Journal article",
+        "publication": "Zenodo",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 31,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/experience-harvesting/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/insight-extraction/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-mining/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.15854921",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.15854921",
+        "title": "Strategic Self-Advocacy Glossary",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07-10",
+        "workType": "Book",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 32,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ssa/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.15920737",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.15920737",
+        "title": "A Foundational Framework for Ethical Artificial Intelligence",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07-09",
+        "workType": "Other",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 33,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/algorithmic-appropriation/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.13140/rg.2.2.15631.91046",
+        "doiUrl": "https://doi.org/10.13140/RG.2.2.15631.91046",
+        "title": "Metadata Justice and Semantic Sovereignty A Framework for AI Ethics",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-07-09",
+        "workType": "Dataset",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 34,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/metadata-erasure/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/semantic-sovereignty/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/authorship-laundering/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16516962",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16516962",
+        "title": "Embedding Inclusion and Integrating Therapy: Dual Policy Pathways Toward Inclusive Education Reform in Australia",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-02-04",
+        "workType": "Other",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 35,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/accessibility-dilution/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/paper-based-inclusion/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16556692",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16556692",
+        "title": "Parliamentary Submission: Financial Support for Homeschooling Families",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-02-02",
+        "workType": "Standards or policy",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 36,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/opportunity-lockout/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16556170",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16556170",
+        "title": "Creating and Sustaining Strategic Alliances: Best Practices",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-01-17",
+        "workType": "Other",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 37,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/ally-claiming/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16555974",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16555974",
+        "title": "Canadian NDIS Framework: Legislation, Problems, Disability Statistics, and ECC Recommendations (2025)",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2025-01-14",
+        "workType": "Dataset",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 38,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/eligibility-obscuration/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16557469",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16557469",
+        "title": "Co-design in Dissociative Disorder Research",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2024-12",
+        "workType": "Standards or policy",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 39,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/consultation-laundering/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16557804",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16557804",
+        "title": "Enhancing Organizational Efficiency with the Executive Assistance Framework",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2024-11",
+        "workType": "Invention",
+        "publication": "The Index Line",
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 40,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      },
+      {
+        "doi": "10.5281/zenodo.16553823",
+        "doiUrl": "https://doi.org/10.5281/ZENODO.16553823",
+        "title": "Digital Advancement for Domestic Violence Victims",
+        "author": "Sarah Ailish McLoughlin",
+        "orcid": "0009-0007-8026-9550",
+        "publicationDate": "2020",
+        "workType": "Invention",
+        "publication": null,
+        "sourceAssertion": "Self-asserted",
+        "sourceRow": 41,
+        "verification": "source_export_identifier_match_resolver_unverified",
+        "priorRecord": null,
+        "concepts": [
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/digital-dependency-trap/",
+          "https://www.mcloughlin.world/glossaries/ssa-lexicon/term/dependency-enforcement/"
+        ],
+        "relation": "candidate_title_based_discovery_lens",
+        "semanticReview": "full_text_and_definition_review_pending",
+        "publicDisclosure": "bibliographic_metadata_only"
+      }
+    ],
+    "inheritance": {
+      "aggregateReconciliation": {
+        "reportedReconciled": 35,
+        "sourcePopulation": 42,
+        "observed": "2026-12-10",
+        "scope": "retained scheduled-run report; not per-record resolution or publication verification"
+      },
+      "rule": "Use existing exact per-record public verification evidence when available; process changed or unresolved identifiers only; never infer publisher verification from aggregate counts."
+    },
+    "wikidata": {
+      "status": "review_only",
+      "rule": "A DOI can seed existing work identity resolution; do not create or edit items without eligible claim-specific evidence and applicable review."
+    }
+  }
 }
