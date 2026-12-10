@@ -47,6 +47,14 @@
     {
       "id": "PR-11",
       "text": "SHALL distinguish review rights from interim protection, actual entitlement receipt and residual losses; SHALL NOT treat a pending or favourable review as proof that harm is contained or resolved."
+    },
+    {
+      "id": "PR-12",
+      "text": "SHALL assess actual understanding, completion feasibility, communication and effective chosen support at each applicable procedural stage. SHALL NOT infer comprehension from submission or incapacity, ineligibility or lack of merit from noncompletion."
+    },
+    {
+      "id": "PR-13",
+      "text": "SHALL retain unresolved protection where procedural access is blocked or unknown; offer proportionate accessible explanation, supported completion, correction or viable alternatives with consent and without fabricating answers or overriding human agency."
     }
   ],
   "relationshipRefs": [
@@ -66,7 +74,20 @@
     "ssa:limitsRetrospectiveEntitlementAfter",
     "ssa:providesConditionalInterimProtection",
     "ssa:lacksInterimProtectionDuring",
-    "ssa:correctsDecisionWithoutRestoringLoss"
+    "ssa:correctsDecisionWithoutRestoringLoss",
+    "ssa:requiresProceduralCapability",
+    "ssa:hasUnmetCommunicationSupportNeed",
+    "ssa:providesEffectiveProceduralAdjustment",
+    "ssa:requiresAssistedCompletionOf",
+    "ssa:recordsNoncompletionWithoutExplainingBarrier",
+    "ssa:independentlyVerifiesProceduralAccessibility",
+    "ssa:requiresAccessibleCorrectionOpportunity",
+    "ssa:accumulatesProceduralBurdenAcross",
+    "ssa:requiresInaccessibleEvidenceFor",
+    "ssa:requiresCapabilityThatHarmHasImpaired",
+    "ssa:requiresAccessibleExplanationOf",
+    "ssa:inhibitsEffectiveReviewOf",
+    "ssa:transfersProtectionBurdenToAffectedPerson"
   ],
   "decisionBoundary": {
     "advisoryOnly": true,
@@ -313,5 +334,11 @@
         "scenario": "Back payment delivered after protective window; residual loss unresolved"
       }
     ]
+  },
+  "proceduralAccess": {
+    "contractFile": "procedural-access.json",
+    "requiredForPathwayClosure": true,
+    "advisoryOnly": true,
+    "rule": "Verified procedural access is distinct from actual protective delivery and outcome; both must be independently assessed."
   }
 }

@@ -2220,6 +2220,262 @@
           "relation": "potential_relevance_when_context_matches"
         }
       ]
+    },
+    {
+      "id": "ssa:requiresProceduralCapability",
+      "group": "realisedAccess",
+      "domain": "ProcessStage",
+      "range": "Capability",
+      "definition": "A stage requires a specified practical capability under stated conditions, including available support.",
+      "requiredEvidence": "Task analysis, actual requirements, alternative modes and adjustments.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:hasUnmetCommunicationSupportNeed",
+      "group": "realisedAccess",
+      "domain": "ProcessStage",
+      "range": "SupportNeed",
+      "definition": "A communication or comprehension support need remains unmet at a specified stage.",
+      "requiredEvidence": "Person-reported or observed barrier and support preferences; no inferred diagnosis.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:providesEffectiveProceduralAdjustment",
+      "group": "realisedAccess",
+      "domain": "Adjustment",
+      "range": "ProcessStage",
+      "definition": "An adjustment demonstrably enables meaningful participation at a specified stage.",
+      "requiredEvidence": "Consent, actual use, accessible communication and task outcome; offer alone insufficient.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresAssistedCompletionOf",
+      "group": "realisedAccess",
+      "domain": "SupportNeed",
+      "range": "ProcessStage",
+      "definition": "A person requests or evidence indicates a need for supported completion of a specified task.",
+      "requiredEvidence": "Voluntary preference or task-specific evidence; not an inference of general incapacity.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:recordsNoncompletionWithoutExplainingBarrier",
+      "group": "realisedAccess",
+      "domain": "ProcessRecord",
+      "range": "ProcessStage",
+      "definition": "A stage records noncompletion without establishing why the person could not or did not complete it.",
+      "requiredEvidence": "Status record, missing reason and relevant context; no inference of refusal or incapacity.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:independentlyVerifiesProceduralAccessibility",
+      "group": "realisedAccess",
+      "domain": "Evidence",
+      "range": "ProcessStage",
+      "definition": "Evidence confirms the person could meaningfully understand and complete a stage with chosen supports where needed.",
+      "requiredEvidence": "Person-centred verification, task and context, timeliness, support and outcome evidence; no forced testing.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:requiresAccessibleCorrectionOpportunity",
+      "group": "realisedAccess",
+      "domain": "ProcessStage",
+      "range": "CorrectionPathway",
+      "definition": "A stage requires a meaningful accessible opportunity to correct misunderstandings, errors or incomplete submissions.",
+      "requiredEvidence": "Applicable process, accessible notice, adequate time and actual opportunity.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
+    },
+    {
+      "id": "ssa:accumulatesProceduralBurdenAcross",
+      "group": "realisedAccess",
+      "domain": "ProcessStage",
+      "range": "ProcessStage",
+      "definition": "Successive stages impose documented cumulative time, cost, cognitive or communication burden.",
+      "requiredEvidence": "Stage-specific burdens, sequence, support and cumulative effect; avoid double counting.",
+      "status": "candidate",
+      "inference": "investigate_or_assess_only",
+      "sdgTargets": [
+        {
+          "target": "10.2",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "10.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.3",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.6",
+          "relation": "potential_relevance_when_context_matches"
+        },
+        {
+          "target": "16.7",
+          "relation": "potential_relevance_when_context_matches"
+        }
+      ]
     }
   ],
   "decisionBoundary": {

@@ -31,3 +31,39 @@ def assess_realised_access(record):
     if record["outcomeVerified"] is None:
         return "retain_unresolved_verify_outcome"
     return "record_verified_scoped_outcome"
+
+
+def assess_procedural_access(record):
+    """Pure advisory stage assessment; no diagnosis, eligibility or enforcement."""
+    keys = ("informationAccessible", "understandingSupported", "completionFeasible", "supportEffective", "timely")
+    required = record.get("requiredStages")
+    stages = record.get("stages")
+    unknown = "retain_unresolved_verify_stage"
+    if not isinstance(required, list) or not required or not all(isinstance(x, str) and x for x in required) or len(set(required)) != len(required) or not isinstance(stages, list):
+        return unknown
+    if any(not isinstance(s, dict) or not isinstance(s.get("id"), str) for s in stages):
+        return unknown
+    indexed = {s["id"]: s for s in stages}
+    if len(indexed) != len(stages):
+        return unknown
+    values = []
+    for sid in required:
+        stage = indexed.get(sid, {})
+        for key in keys:
+            value = stage.get(key)
+            if value is not None and type(value) is not bool:
+                return unknown
+            values.append(value)
+    if any(v is False for v in values):
+        return "retain_unresolved_assess_support"
+    if any(v is None for v in values):
+        return unknown
+    return "record_verified_scoped_procedural_access"
+
+
+def assess_pathway_outcome(record):
+    """A verified service outcome cannot silently close an inaccessible procedure."""
+    stage_result = assess_procedural_access(record.get("procedure", {}))
+    if stage_result != "record_verified_scoped_procedural_access":
+        return stage_result
+    return assess_realised_access(record.get("outcome", {}))

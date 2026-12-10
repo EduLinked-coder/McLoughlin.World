@@ -224,3 +224,20 @@ assert all((base / r["file"]).is_file() for r in centre["comparisons"])
 assert len({r["id"] for r in centre["futureChecks"]}) == len(centre["futureChecks"])
 assert centre["decisionBoundary"]["noAutomaticEligibilityDetermination"] is True
 print("Validated Centrelink candidate case references.")
+
+# Procedural accessibility: separate stage completion, comprehension and support.
+from assess_candidate_protective_response import assess_procedural_access, assess_pathway_outcome
+proc = json.loads((base / "procedural-access.json").read_text(encoding="utf-8"))
+assert proc["status"] == "candidate" and proc["baseline"] == harm["baseline"]
+assert set(proc["relationshipRefs"]) <= ids
+assert len({s["id"] for s in proc["stages"]}) == len(proc["stages"])
+assert all(set(s["requiredDimensions"]) == set(proc["dimensions"]) for s in proc["stages"])
+for binding in proc["caseBindings"]:
+    case = json.loads((base / binding["file"]).read_text(encoding="utf-8"))
+    assert set(binding["observations"]) <= {o["id"] for o in case.get("observations", case.get("cases", []))}
+for fixture in proc["examples"]:
+    assert assess_procedural_access(fixture["input"]) == fixture["expected"], fixture["id"]
+assert assess_procedural_access({}) == "retain_unresolved_verify_stage"
+assert assess_pathway_outcome({"procedure": proc["examples"][0]["input"], "outcome": {"deliveryVerified": True, "timely": True, "accessible": True, "outcomeVerified": True}}) == "retain_unresolved_assess_support"
+assert assess_pathway_outcome({"procedure": proc["examples"][3]["input"], "outcome": {"deliveryVerified": True, "timely": True, "accessible": True, "outcomeVerified": True}}) == "record_verified_scoped_outcome"
+print("Validated procedural access references and advisory fixtures.")

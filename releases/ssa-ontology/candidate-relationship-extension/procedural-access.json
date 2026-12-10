@@ -1,0 +1,416 @@
+{
+  "id": "SSA-PROCEDURAL-ACCESS-001",
+  "baseline": "0.1.0",
+  "status": "candidate",
+  "scope": "Task-specific accessibility assessment; not diagnosis, capacity determination or eligibility decision.",
+  "caseBindings": [
+    {
+      "file": "centrelink-realised-protection-case.json",
+      "observations": [
+        "CL-01",
+        "CL-03",
+        "CL-04",
+        "CL-11",
+        "CL-12",
+        "CL-16"
+      ],
+      "relation": "investigation_lens",
+      "qualification": "Published requirements motivate stage-level checks; no empirical individual access finding."
+    },
+    {
+      "file": "legal-aid-realised-access-case.json",
+      "observations": [
+        "LA-Q1",
+        "LA-Q3",
+        "LA-N1"
+      ],
+      "relation": "investigation_lens",
+      "qualification": "Refusal and review data do not establish individual comprehension or support needs."
+    }
+  ],
+  "stages": [
+    {
+      "id": "discover",
+      "label": "Find relevant entitlement or review information",
+      "applicability": "assess_for_actual_pathway",
+      "requiredDimensions": [
+        "informationAccessible",
+        "understandingSupported",
+        "completionFeasible",
+        "supportEffective",
+        "timely"
+      ]
+    },
+    {
+      "id": "understand",
+      "label": "Understand eligibility, choices and consequences",
+      "applicability": "assess_for_actual_pathway",
+      "requiredDimensions": [
+        "informationAccessible",
+        "understandingSupported",
+        "completionFeasible",
+        "supportEffective",
+        "timely"
+      ]
+    },
+    {
+      "id": "obtain_forms",
+      "label": "Obtain and use accessible paperwork",
+      "applicability": "assess_for_actual_pathway",
+      "requiredDimensions": [
+        "informationAccessible",
+        "understandingSupported",
+        "completionFeasible",
+        "supportEffective",
+        "timely"
+      ]
+    },
+    {
+      "id": "interpret_questions",
+      "label": "Understand each question and required evidence",
+      "applicability": "assess_for_actual_pathway",
+      "requiredDimensions": [
+        "informationAccessible",
+        "understandingSupported",
+        "completionFeasible",
+        "supportEffective",
+        "timely"
+      ]
+    },
+    {
+      "id": "complete_forms",
+      "label": "Communicate accurate answers with chosen support",
+      "applicability": "assess_for_actual_pathway",
+      "requiredDimensions": [
+        "informationAccessible",
+        "understandingSupported",
+        "completionFeasible",
+        "supportEffective",
+        "timely"
+      ]
+    },
+    {
+      "id": "obtain_evidence",
+      "label": "Obtain affordable accessible supporting evidence",
+      "applicability": "assess_for_actual_pathway",
+      "requiredDimensions": [
+        "informationAccessible",
+        "understandingSupported",
+        "completionFeasible",
+        "supportEffective",
+        "timely"
+      ]
+    },
+    {
+      "id": "submit",
+      "label": "Submit through a usable channel and receive confirmation",
+      "applicability": "assess_for_actual_pathway",
+      "requiredDimensions": [
+        "informationAccessible",
+        "understandingSupported",
+        "completionFeasible",
+        "supportEffective",
+        "timely"
+      ]
+    },
+    {
+      "id": "receive_decision",
+      "label": "Receive and understand reasons, deadlines and next steps",
+      "applicability": "assess_for_actual_pathway",
+      "requiredDimensions": [
+        "informationAccessible",
+        "understandingSupported",
+        "completionFeasible",
+        "supportEffective",
+        "timely"
+      ]
+    },
+    {
+      "id": "request_review",
+      "label": "Exercise review rights and correct errors",
+      "applicability": "assess_for_actual_pathway",
+      "requiredDimensions": [
+        "informationAccessible",
+        "understandingSupported",
+        "completionFeasible",
+        "supportEffective",
+        "timely"
+      ]
+    },
+    {
+      "id": "participate",
+      "label": "Participate meaningfully in any hearing or review",
+      "applicability": "assess_for_actual_pathway",
+      "requiredDimensions": [
+        "informationAccessible",
+        "understandingSupported",
+        "completionFeasible",
+        "supportEffective",
+        "timely"
+      ]
+    },
+    {
+      "id": "receive_remedy",
+      "label": "Receive and use the actual remedy",
+      "applicability": "assess_for_actual_pathway",
+      "requiredDimensions": [
+        "informationAccessible",
+        "understandingSupported",
+        "completionFeasible",
+        "supportEffective",
+        "timely"
+      ]
+    }
+  ],
+  "dimensions": [
+    "informationAccessible",
+    "understandingSupported",
+    "completionFeasible",
+    "supportEffective",
+    "timely"
+  ],
+  "allowedStates": [
+    true,
+    false,
+    null
+  ],
+  "assessmentRules": [
+    "Record each applicable stage separately; do not infer one stage from another.",
+    "A person may complete a stage independently or with freely chosen human or technical support; both count equally.",
+    "A support offer, accessible PDF, completed form or submitted application alone is not proof of understanding or meaningful participation.",
+    "Accept voluntary self-report and appropriate task evidence; never require a person to prove comprehension by compulsory testing.",
+    "Distinguish unknown, inaccessible, not applicable, declined by informed choice, and completed with or without support; never infer a general incapacity or lack of merit from noncompletion.",
+    "Preserve privacy, consent, supported decision-making, accessible correction and alternatives; no impersonation, unauthorised submission or invented answers.",
+    "Assess cumulative burden and protective deadlines; assist safely within capability rather than repeatedly redirecting to an inaccessible process."
+  ],
+  "relationshipRefs": [
+    "ssa:requiresProceduralCapability",
+    "ssa:hasUnmetCommunicationSupportNeed",
+    "ssa:providesEffectiveProceduralAdjustment",
+    "ssa:requiresAssistedCompletionOf",
+    "ssa:recordsNoncompletionWithoutExplainingBarrier",
+    "ssa:independentlyVerifiesProceduralAccessibility",
+    "ssa:requiresAccessibleCorrectionOpportunity",
+    "ssa:accumulatesProceduralBurdenAcross",
+    "ssa:requiresInaccessibleEvidenceFor",
+    "ssa:requiresCapabilityThatHarmHasImpaired",
+    "ssa:requiresAccessibleExplanationOf",
+    "ssa:inhibitsEffectiveReviewOf",
+    "ssa:transfersProtectionBurdenToAffectedPerson"
+  ],
+  "futureChecks": [
+    {
+      "id": "PA-FC-01",
+      "acceptance": "Map actual forms, notices, channels, deadlines and stage prerequisites for Centrelink and legal aid.",
+      "status": "not_run"
+    },
+    {
+      "id": "PA-FC-02",
+      "acceptance": "Test plain language, Easy Read, screen reader, keyboard, AAC, interpreting and non-digital options with consenting users.",
+      "status": "not_run"
+    },
+    {
+      "id": "PA-FC-03",
+      "acceptance": "Verify availability, affordability, timeliness and effectiveness of human assistance and adjustments; distinguish offered from received.",
+      "status": "not_run"
+    },
+    {
+      "id": "PA-FC-04",
+      "acceptance": "Measure abandonment, correction requests, repeated submissions and inaccessible notice or evidence requirements without equating noncompletion with refusal.",
+      "status": "not_run"
+    },
+    {
+      "id": "PA-FC-05",
+      "acceptance": "Measure cumulative time, cost, cognitive and communication burden, including hardship-related barriers and unequal outcomes.",
+      "status": "not_run"
+    },
+    {
+      "id": "PA-FC-06",
+      "acceptance": "Verify alternative pathways and accessible review without forced disclosure, capacity testing or loss of agency.",
+      "status": "not_run"
+    },
+    {
+      "id": "PA-FC-07",
+      "acceptance": "Independently test stage-level assessment and downstream outcome closure; include counterexamples and unknown states.",
+      "status": "not_run"
+    }
+  ],
+  "examples": [
+    {
+      "id": "PA-T01",
+      "input": {
+        "requiredStages": [
+          "obtain_forms",
+          "interpret_questions"
+        ],
+        "stages": [
+          {
+            "id": "obtain_forms",
+            "informationAccessible": true,
+            "understandingSupported": true,
+            "completionFeasible": true,
+            "supportEffective": true,
+            "timely": true
+          },
+          {
+            "id": "interpret_questions",
+            "informationAccessible": true,
+            "understandingSupported": false,
+            "completionFeasible": true,
+            "supportEffective": true,
+            "timely": true
+          }
+        ]
+      },
+      "expected": "retain_unresolved_assess_support",
+      "scenario": "Accessible form but questions not understood"
+    },
+    {
+      "id": "PA-T02",
+      "input": {
+        "requiredStages": [
+          "complete_forms"
+        ],
+        "stages": [
+          {
+            "id": "complete_forms",
+            "informationAccessible": true,
+            "understandingSupported": true,
+            "completionFeasible": true,
+            "supportEffective": false,
+            "timely": true
+          }
+        ]
+      },
+      "expected": "retain_unresolved_assess_support",
+      "scenario": "Assistance offered but ineffective"
+    },
+    {
+      "id": "PA-T03",
+      "input": {
+        "requiredStages": [
+          "submit",
+          "receive_decision"
+        ],
+        "stages": [
+          {
+            "id": "submit",
+            "informationAccessible": true,
+            "understandingSupported": true,
+            "completionFeasible": true,
+            "supportEffective": true,
+            "timely": true
+          }
+        ]
+      },
+      "expected": "retain_unresolved_verify_stage",
+      "scenario": "Application submitted but decision understanding unknown"
+    },
+    {
+      "id": "PA-T04",
+      "input": {
+        "requiredStages": [
+          "complete_forms",
+          "submit"
+        ],
+        "stages": [
+          {
+            "id": "complete_forms",
+            "informationAccessible": true,
+            "understandingSupported": true,
+            "completionFeasible": true,
+            "supportEffective": true,
+            "timely": true
+          },
+          {
+            "id": "submit",
+            "informationAccessible": true,
+            "understandingSupported": true,
+            "completionFeasible": true,
+            "supportEffective": true,
+            "timely": true
+          }
+        ]
+      },
+      "expected": "record_verified_scoped_procedural_access",
+      "scenario": "Chosen support enables successful completion"
+    },
+    {
+      "id": "PA-T05",
+      "input": {
+        "requiredStages": [
+          "request_review"
+        ],
+        "stages": [
+          {
+            "id": "request_review",
+            "informationAccessible": true,
+            "understandingSupported": true,
+            "completionFeasible": true,
+            "supportEffective": true,
+            "timely": false
+          }
+        ]
+      },
+      "expected": "retain_unresolved_assess_support",
+      "scenario": "Support arrives after review deadline"
+    },
+    {
+      "id": "PA-T06",
+      "input": {
+        "requiredStages": [
+          "obtain_evidence"
+        ],
+        "stages": [
+          {
+            "id": "obtain_evidence",
+            "informationAccessible": true,
+            "understandingSupported": true,
+            "completionFeasible": null,
+            "supportEffective": true,
+            "timely": true
+          }
+        ]
+      },
+      "expected": "retain_unresolved_verify_stage",
+      "scenario": "Evidence accessibility unknown"
+    },
+    {
+      "id": "PA-T07",
+      "input": {
+        "requiredStages": [],
+        "stages": []
+      },
+      "expected": "retain_unresolved_verify_stage",
+      "scenario": "No pathway stages specified"
+    },
+    {
+      "id": "PA-T08",
+      "input": {
+        "requiredStages": [
+          "participate"
+        ],
+        "stages": [
+          {
+            "id": "participate",
+            "informationAccessible": true,
+            "understandingSupported": true,
+            "completionFeasible": true,
+            "supportEffective": true,
+            "timely": true
+          },
+          {
+            "id": "participate",
+            "informationAccessible": true,
+            "understandingSupported": true,
+            "completionFeasible": true,
+            "supportEffective": false,
+            "timely": true
+          }
+        ]
+      },
+      "expected": "retain_unresolved_verify_stage",
+      "scenario": "Conflicting duplicate stage record"
+    }
+  ]
+}
