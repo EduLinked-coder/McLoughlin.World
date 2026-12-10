@@ -310,3 +310,57 @@ assert assess_pathway_outcome({"procedure": {}, "outcome": complete}) == "retain
 assert assess_procedural_access({"requiredStages": ["a", "a"], "stages": []}) == "retain_unresolved_verify_stage"
 assert assess_procedural_access({"requiredStages": ["a"], "stages": [{"id": "a"}, {"id": "a"}]}) == "retain_unresolved_verify_stage"
 print(f"Validated {len(type_ids)} local type definitions, {len(pairs)} non-entailment declarations and negative advisory fixtures; no formal inference authorised.")
+
+
+# Compositional interoperability: reuse the existing evaluators across case domains.
+from assess_candidate_protective_response import assess_composed_access
+from copy import deepcopy
+heritage = json.loads((base / "heritage-realised-access-case.json").read_text(encoding="utf-8"))
+assert heritage["status"] == "candidate" and set(heritage["relationshipRefs"]) <= ids
+assert all((base / f).is_file() for f in heritage["inherits"])
+assert len(set(heritage["journeyStages"])) == len(heritage["journeyStages"])
+assert len({c["id"] for c in heritage["futureChecks"]}) == len(heritage["futureChecks"])
+assert all(c["acceptance"] and c["status"] in {"not_run", "pass", "fail", "unknown"} for c in heritage["futureChecks"])
+
+def synthetic_composition(stage_ids):
+    return {"scopeMatched": True, "access": {
+        "procedure": {"requiredStages": stage_ids, "stages": [
+            dict(id=s, informationAccessible=True, understandingSupported=True,
+                 completionFeasible=True, supportEffective=True, timely=True) for s in stage_ids]},
+        "outcome": dict(deliveryVerified=True, timely=True, accessible=True, outcomeVerified=True)},
+        "protection": dict(evidenceState="established_contribution", ongoing=False, serious=True,
+            safeScopedRestriction=True, applicableAuthority=True, essentialServicesPreserved=True,
+            independentRemediation=True, restorationAuthority=True)}
+
+# Synthetic adapter consumption, not actual visitor or client outcomes.
+for stages in (heritage["journeyStages"], [s["id"] for s in proc["stages"]]):
+    record = synthetic_composition(stages)
+    result = assess_composed_access(record)
+    assert result["status"] == "recommend_scoped_closure_review"
+    assert result["predicateAssertions"] == [] and result["externalActionAuthority"] is False
+    bad = deepcopy(record)
+    bad["access"]["procedure"]["stages"][-1]["completionFeasible"] = False
+    assert assess_composed_access(bad)["status"] == "retain_unresolved"
+    bad = deepcopy(record)
+    bad["protection"]["ongoing"] = True
+    result = assess_composed_access(bad)
+    assert result["status"] == "retain_protective_review"
+    assert result["protection"] == "recommend_cease_implicated_operation"
+    bad = deepcopy(record)
+    bad["protection"]["independentRemediation"] = False
+    assert assess_composed_access(bad)["status"] == "retain_protective_review"
+    bad = deepcopy(record)
+    bad["scopeMatched"] = None
+    assert assess_composed_access(bad)["status"] == "retain_unresolved_verify_scope"
+    bad = deepcopy(record)
+    bad["access"]["outcome"]["outcomeVerified"] = None
+    assert assess_composed_access(bad)["status"] == "retain_unresolved"
+    bad = deepcopy(record)
+    bad["protection"] = None
+    assert assess_composed_access(bad)["status"] == "retain_protective_review"
+assert assess_composed_access(None)["status"] == "retain_unresolved_verify_scope"
+assert assess(None) == "review_incomplete_evidence"
+assert assess_realised_access([]) == "retain_unresolved_verify_access"
+assert assess_procedural_access(None) == "retain_unresolved_verify_stage"
+assert assess_pathway_outcome(None) == "retain_unresolved_verify_stage"
+print("Validated synthetic heritage and procedural composition, malformed inputs and unresolved protective concerns; no actual outcome or adoption claimed.")
