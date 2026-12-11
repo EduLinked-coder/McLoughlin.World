@@ -97,3 +97,62 @@ def assess_composed_access(record):
             status = "retain_protective_review"
     return {"status": status, "pathway": pathway, "protection": protection,
             "predicateAssertions": [], "externalActionAuthority": False}
+
+
+def assess_institutional_exchange(record):
+    """Advisory reasoning over supplied, scoped evidence flags, not raw text.
+    Unknown is distinct from false; no predicate, intent or legal finding.
+    """
+    result = {"findings": [], "recommendations": [], "closure": "retain_unresolved",
+              "predicateAssertions": [], "externalActionAuthority": False}
+    keys = ("assignment", "backgroundProtected", "necessityVerified",
+            "compensationVerified", "lessRestrictiveAlternative",
+            "cumulativeBurdenVerified", "evaluationBarrierVerified",
+            "answerComplete", "answerAccessible", "answerVerified",
+            "contradictionUnresolved", "referralUnresolved", "reasonedLimitation",
+            "accountableDelay", "continuingObligations", "releaseVerified",
+            "remedyDelivered", "remedyIndependentlyVerified", "residualNeedResolved")
+    if not isinstance(record, dict) or record.get("scopeMatched") is not True or any(
+        k in record and record[k] is not None and type(record[k]) is not bool for k in keys
+    ):
+        result["findings"].append("verify_scope_and_evidence")
+        return result
+    def add(finding, recommendation):
+        result["findings"].append(finding)
+        result["recommendations"].append(recommendation)
+    g = record.get
+    if g("assignment") is True:
+        if g("backgroundProtected") is not True:
+            add("background_scope_unresolved", "clarify_background_rights")
+        if g("necessityVerified") is not True or g("compensationVerified") is not True or g("lessRestrictiveAlternative") is True:
+            add("rights_proportionality_review", "compare_purpose_limited_licence_and_fair_payment")
+    if g("cumulativeBurdenVerified") is True:
+        add("documented_cumulative_burden", "assess_full_cost_and_fund_compliance")
+    if g("evaluationBarrierVerified") is True:
+        add("documented_evaluation_barrier", "offer_accessible_proportionate_alternative")
+    if g("answerComplete") is False:
+        if g("reasonedLimitation") is True or g("accountableDelay") is True:
+            add("reasoned_limitation_or_pending_answer", "verify_review_route_or_follow_up")
+        else:
+            add("substantive_nonresponse", "retain_question_and_request_direct_answer")
+    if g("answerAccessible") is False:
+        add("communication_barrier", "provide_accessible_explanation")
+    if g("contradictionUnresolved") is True:
+        add("unreconciled_contradiction", "reconcile_source_statements")
+    if g("referralUnresolved") is True:
+        add("unresolved_referral", "identify_accountable_owner")
+    if g("continuingObligations") is True and g("releaseVerified") is not True:
+        add("exit_scope_unresolved", "clarify_release_and_surviving_obligations")
+    if g("remedyDelivered") is True and g("remedyIndependentlyVerified") is True:
+        result["findings"].append("verified_scoped_remedy")
+    if (not result["recommendations"] and all(g(k) is True for k in
+        ("answerComplete", "answerAccessible", "answerVerified", "residualNeedResolved"))
+        and g("contradictionUnresolved") is False and g("referralUnresolved") is False
+        and g("evaluationBarrierVerified") is False and g("cumulativeBurdenVerified") is False
+        and (g("assignment") is False or (g("assignment") is True and
+             all(g(k) is True for k in ("backgroundProtected", "necessityVerified", "compensationVerified"))
+             and g("lessRestrictiveAlternative") is False))
+        and (g("continuingObligations") is False or g("releaseVerified") is True)
+        and g("remedyDelivered") is True and g("remedyIndependentlyVerified") is True):
+        result["closure"] = "recommend_scoped_closure_review"
+    return result
