@@ -393,5 +393,207 @@
     "file": "reciprocal-contribution.json",
     "status": "candidate",
     "adoptionRequired": true
+  },
+  "institutionalExchangeRecognition": {
+    "status": "candidate",
+    "scope": "Generic cross-sector semantic bindings; no real case evidence or actor classification.",
+    "fixtureFile": "examples.json",
+    "bindings": [
+      {
+        "label": "Conditional rights acquisition",
+        "definition": "Access to a benefit is contingent on assignment of specified rights; distinct from permission to use.",
+        "conceptRefs": [
+          "ssa:authorship-layer",
+          "ssa:consent-adjacent"
+        ],
+        "relationshipRefs": [
+          "ssa:hadApplicableResponsibilityFor"
+        ],
+        "fixtureRefs": [
+          "C07",
+          "C08",
+          "C09",
+          "C17"
+        ],
+        "mappingStatus": "candidate_analytical_lens_not_equivalence"
+      },
+      {
+        "label": "Scope ambiguity and capability capture",
+        "definition": "Unresolved boundaries of acquired rights or evidenced acquisition of reusable capability; distinguish ambiguity from actual acquisition.",
+        "conceptRefs": [
+          "ssa:authorship-layer",
+          "ssa:insight-extraction"
+        ],
+        "relationshipRefs": [
+          "ssa:requiresReassessmentOf"
+        ],
+        "fixtureRefs": [
+          "C07",
+          "C17"
+        ],
+        "mappingStatus": "candidate_analytical_lens_not_equivalence"
+      },
+      {
+        "label": "Cumulative contractual burden",
+        "definition": "Documented obligations combine across time, effort, cost or risk; unknown cost is not zero.",
+        "conceptRefs": [
+          "ssa:compliance-fragmentation",
+          "ssa:compliance-entrapment"
+        ],
+        "relationshipRefs": [
+          "ssa:accumulatesWith",
+          "ssa:transfersBurdenTo",
+          "ssa:accumulatesProceduralBurdenAcross"
+        ],
+        "fixtureRefs": [
+          "C11",
+          "C21"
+        ],
+        "mappingStatus": "candidate_analytical_lens_not_equivalence"
+      },
+      {
+        "label": "Evaluation-induced exclusion",
+        "definition": "Evaluation requirements impede meaningful participation; distinguish potential barrier from verified exclusion.",
+        "conceptRefs": [
+          "ssa:paper-based-inclusion",
+          "ssa:eligibility-obscuration"
+        ],
+        "relationshipRefs": [
+          "ssa:requiresProceduralCapability",
+          "ssa:hasUnmetCommunicationSupportNeed"
+        ],
+        "fixtureRefs": [
+          "C10",
+          "C22"
+        ],
+        "mappingStatus": "candidate_analytical_lens_not_equivalence"
+      },
+      {
+        "label": "Institutional value divergence",
+        "definition": "Comparable evidence shows institutional gains without corresponding contributor gains; missing outcomes alone are insufficient.",
+        "conceptRefs": [
+          "ssa:optics-over-ownership",
+          "ssa:insight-extraction"
+        ],
+        "relationshipRefs": [
+          "ssa:substitutesMetricForOutcome"
+        ],
+        "fixtureRefs": [
+          "C13"
+        ],
+        "mappingStatus": "candidate_analytical_lens_not_equivalence"
+      },
+      {
+        "label": "Exit and remedial asymmetry",
+        "definition": "Continuing obligations or unequal remedy access materially constrain withdrawal or correction; termination alone does not establish release.",
+        "conceptRefs": [
+          "ssa:consent-adjacent",
+          "ssa:jurisdictional-deflection"
+        ],
+        "relationshipRefs": [
+          "ssa:inhibitsEffectiveReviewOf",
+          "ssa:preventsAccessToRemedy",
+          "ssa:independentlyVerifiesRemediation"
+        ],
+        "fixtureRefs": [
+          "C12",
+          "C14"
+        ],
+        "mappingStatus": "candidate_analytical_lens_not_equivalence"
+      },
+      {
+        "label": "Substantive nonresponse",
+        "definition": "A material question remains unanswered despite a response; does not establish intentional avoidance.",
+        "conceptRefs": [
+          "ssa:strategic-avoidance",
+          "ssa:process-as-obstruction"
+        ],
+        "relationshipRefs": [
+          "ssa:requiresAccessibleExplanationOf",
+          "ssa:requiresReassessmentOf"
+        ],
+        "fixtureRefs": [
+          "C15",
+          "C17",
+          "C18",
+          "C19",
+          "C23"
+        ],
+        "mappingStatus": "candidate_analytical_lens_not_equivalence"
+      },
+      {
+        "label": "Accountability displacement",
+        "definition": "Documented referral or responsibility shifts leave the substantive issue unresolved; legitimate referral with effective resolution is a counterexample.",
+        "conceptRefs": [
+          "ssa:jurisdictional-deflection",
+          "ssa:strategic-avoidance"
+        ],
+        "relationshipRefs": [
+          "ssa:transfersResponsibilityTo",
+          "ssa:requiresResponsibilityReconciliation"
+        ],
+        "fixtureRefs": [
+          "C16",
+          "C19"
+        ],
+        "mappingStatus": "candidate_analytical_lens_not_equivalence"
+      },
+      {
+        "label": "Unreconciled contradiction",
+        "definition": "Comparable statements materially conflict without an evidenced explanation; distinguish changed circumstances and corrections.",
+        "conceptRefs": [
+          "ssa:compliance-entrapment",
+          "ssa:strategic-avoidance"
+        ],
+        "relationshipRefs": [
+          "ssa:requiresReassessmentOf"
+        ],
+        "fixtureRefs": [
+          "C20"
+        ],
+        "mappingStatus": "candidate_analytical_lens_not_equivalence"
+      },
+      {
+        "label": "Protective exchange and realised remedy",
+        "definition": "Scoped licensing, fair compensation, accessible answers or verified restoration may protect sovereignty; verify implementation separately.",
+        "conceptRefs": [
+          "ssa:authorship-layer",
+          "ssa:controlled-consent"
+        ],
+        "relationshipRefs": [
+          "ssa:independentlyVerifiesRemediation",
+          "ssa:providesCounterexampleTo"
+        ],
+        "fixtureRefs": [
+          "C08",
+          "C09",
+          "C14",
+          "C18",
+          "C19",
+          "C23"
+        ],
+        "mappingStatus": "candidate_analytical_lens_not_equivalence"
+      }
+    ],
+    "semanticPolicy": "Reuse registered concept and predicate identities without changing definitions. Labels are assessment dimensions, not registered concepts. Apply predicates only when their own evidence conditions hold. No equivalence, motive, legal or causal inference from a fixture.",
+    "externalAlignment": {
+      "status": "not_verified",
+      "crosswalkFile": "wikidata-crosswalk.json",
+      "rule": "No external identifiers asserted until live identity, constraints and semantic suitability are reviewed."
+    },
+    "evidenceStates": [
+      "unknown",
+      "documented_condition",
+      "credible_signal",
+      "substantiated_risk",
+      "established_contribution",
+      "verified_scoped_remedy"
+    ],
+    "reviewRequirements": [
+      "Preserve counterexamples, legitimate confidentiality and proportionate accountability.",
+      "Distinguish assignment, licence, background rights, actual reuse and compensation.",
+      "Distinguish acknowledgement, substantive answer, factual verification and realised resolution.",
+      "No public private evidence, third-party identities or enforcement authority."
+    ]
   }
 }
