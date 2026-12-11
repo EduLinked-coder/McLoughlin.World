@@ -17,6 +17,20 @@
       "source": "https://www.wikidata.org/wiki/Property:P10081",
       "status": "retrieved",
       "constraint": "External identifier; coverage incomplete; verify against source registry"
+    },
+    {
+      "id": "P921",
+      "label": "main subject",
+      "source": "https://www.wikidata.org/wiki/Property:P921",
+      "status": "retrieved",
+      "constraint": "Item-valued topic relation; not causation or equivalence"
+    },
+    {
+      "id": "P854",
+      "label": "reference URL",
+      "source": "https://www.wikidata.org/wiki/Property:P854",
+      "status": "retrieved",
+      "constraint": "URL reference scope; preserve actual supporting source, not entity identity URL"
     }
   ],
   "bindings": [
@@ -118,7 +132,160 @@
     "nameSimilarityMeansIdentity": false,
     "relatedEntityMeansEquivalence": false,
     "privateDataExcluded": true,
-    "publicationAuthorityGranted": false
+    "publicationAuthorityGranted": false,
+    "repositoryCoverage": {
+      "source": "releases/ssa-ontology/candidate-relationship-extension/doks-concept-discovery.json",
+      "conceptCount": 93,
+      "schemeCount": 17,
+      "schemes": {
+        "Glossary Of Narrative Laundering": [
+          "academic-colonisation",
+          "awareness-washing",
+          "borrowed-voice",
+          "inspiration-drag",
+          "sanitised-survival"
+        ],
+        "Glossary Of Weaponised Access": [
+          "access-as-compliance",
+          "accommodations-as-optics",
+          "controlled-consent",
+          "digital-dependency-trap",
+          "gatekept-liberation",
+          "paper-based-inclusion"
+        ],
+        "Glossary of Accessibility Abuse": [
+          "access-gatekeeping",
+          "empowerment-theatre",
+          "paper-based-empathy",
+          "performative-inclusion",
+          "silence-framed-support"
+        ],
+        "Glossary of Legislation Laundering": [
+          "accessibility-dilution",
+          "agreement-layering",
+          "compliance-fragmentation",
+          "distributed-accountability-collapse",
+          "framework-flooding",
+          "jurisdictional-deflection",
+          "legislation-laundering",
+          "navigational-exhaustion",
+          "policy-stack-saturation",
+          "reform-theatre",
+          "semantic-governance-drift"
+        ],
+        "Glossary Of Structural Disappearance": [
+          "administrative-invisibility",
+          "data-disappearance",
+          "dead-end-referral",
+          "designed-disappearance",
+          "eligibility-obscuration"
+        ],
+        "Glossary Of Digital Sovereignty": [
+          "algorithmic-appropriation",
+          "authorship-laundering",
+          "index-ghosting",
+          "metadata-erasure",
+          "semantic-rewash"
+        ],
+        "Glossary Of Extractive Allyship": [
+          "ally-claiming",
+          "credit-laundering",
+          "experience-harvesting",
+          "platform-jacking",
+          "reflective-displacement"
+        ],
+        "Glossary Of Institutional Mimicry": [
+          "audit-inclusion",
+          "barrier-redecoration",
+          "grantwash",
+          "performatory-inclusion"
+        ],
+        "Glossary Of Coercive Collaboration": [
+          "authorship-gatekeeping",
+          "consent-adjacent",
+          "consultation-laundering",
+          "inclusion-theatre",
+          "optics-over-ownership"
+        ],
+        "Strategic Self-Advocacy™ Lexicon": [
+          "authorship-layer",
+          "pattern-theft",
+          "protocol-layer",
+          "semantic-sovereignty",
+          "ssa"
+        ],
+        "Glossary of System-Led Distortion": [
+          "benevolent-downgrade",
+          "compliance-entrapment",
+          "fix-first-framing",
+          "formfield-distortion",
+          "loop-logic"
+        ],
+        "Glossary Of Neurodivergent Pattern Theft": [
+          "clinical-watermarking",
+          "divergence-as-ip",
+          "empathy-erasure",
+          "protocol-hijack",
+          "semantic-reframing"
+        ],
+        "Glossary of Weaponised Positivity": [
+          "compliance-framing",
+          "gratitude-gaslighting",
+          "infantilising-reassurance",
+          "masked-minimising",
+          "positivity-policing"
+        ],
+        "Glossary Of Systemic Bypass": [
+          "constructive-exclusion",
+          "misplacement-strategy",
+          "performance-inclusion",
+          "process-as-obstruction",
+          "strategic-avoidance"
+        ],
+        "Glossary of Co-opted Patterns": [
+          "cosmetic-reform",
+          "institutional-rewording",
+          "mindset-splaining",
+          "neurocorrective-framing",
+          "safetysplaining",
+          "splaining"
+        ],
+        "Glossary Of Gatekeeping Devices": [
+          "dependency-enforcement",
+          "legitimacy-deficit",
+          "opportunity-lockout",
+          "puzzle-framing",
+          "structural-ghosting",
+          "tokenistic-invitations"
+        ],
+        "Glossary Of Digital Extraction": [
+          "feedback-laundering",
+          "insight-extraction",
+          "invisible-ip-theft",
+          "platformed-displacement",
+          "semantic-mining"
+        ]
+      },
+      "status": "inventory_reconciled_external_traversal_partial",
+      "additionalSurfaces": [
+        "glossaries/glossary-of-human-trafficking/",
+        "glossaries/glossary-of-coercive-control/",
+        "glossaries/README.md"
+      ],
+      "additionalSurfaceInventoryStatus": "pending"
+    },
+    "mode": "concept_first_recursive",
+    "aliases": [
+      "BULK_RECOVER_WIKIDATA",
+      "INSPECT_WIKIDATA"
+    ],
+    "alternativeRoutes": [
+      "entity JSON/RDF",
+      "SPARQL",
+      "indexed search",
+      "sitelinks",
+      "revision history"
+    ]
   },
   "futureChecks": [
     {
@@ -170,6 +337,11 @@
       "id": "WD-FC-10",
       "acceptance": "Verify downstream discoverability separately from actual adoption or harm prevention.",
       "status": "not_run"
+    },
+    {
+      "id": "WD-FC-11",
+      "acceptance": "For public data reparations records verify each claim against a public authoritative reference URL and precise locator; retain statement GUID, qualifiers and revision where available. Recover contributor provenance independently; unresolved contributor identity does not block verified external mappings. Exclude private survivor information; do not infer causation, liability or equivalence. Reuse existing atlas and research datasets; verify downstream MR3 binding and accessible public exports before release.",
+      "status": "not_run"
     }
   ],
   "institutionalExchangeAlignment": {
@@ -215,5 +387,69 @@
     ],
     "automaticEquivalence": false,
     "externalWriteAuthority": false
+  },
+  "conceptRecovery": {
+    "status": "candidate_external_observations",
+    "entities": [
+      {
+        "qid": "Q1192251",
+        "label": "ableism",
+        "source": "https://www.wikidata.org/w/index.php?title=Q1192251&oldid=2500171218",
+        "revision": 2500171218,
+        "aliases": [
+          "disability discrimination",
+          "disablism"
+        ],
+        "observedStatements": [
+          {
+            "predicate": "P279",
+            "objectLabel": "health-based discrimination",
+            "referenceStatus": "unreferenced"
+          }
+        ],
+        "externalIdentifiers": {
+          "MeSH": "D000096222",
+          "EuroVoc": "6254",
+          "AustralianEducationalVocabulary": "scot/5151",
+          "AustralianThesaurus": "1479"
+        },
+        "mappingStatus": "not_equated"
+      },
+      {
+        "qid": "Q48970669",
+        "label": "epistemic injustice",
+        "source": "https://www.wikidata.org/w/index.php?title=Q48970669&oldid=2442499349",
+        "revision": 2442499349,
+        "observedStatements": [
+          {
+            "predicate": "P279",
+            "objectLabel": "injustice",
+            "referenceStatus": "unreferenced"
+          },
+          {
+            "predicate": "P461",
+            "objectLabel": "epistemic justice",
+            "referenceUrl": "https://doi.org/10.1080/02691728.2011.652211",
+            "referenceStatus": "present_not_independently_reviewed"
+          }
+        ],
+        "mappingStatus": "not_equated"
+      }
+    ],
+    "unresolved": [
+      {
+        "candidateQid": "Q16000123",
+        "label": "institutional abuse",
+        "source": "https://www.wikidata.org/wiki/Q16000123",
+        "status": "direct_retrieval_failed"
+      },
+      {
+        "candidateQid": "Q1390935",
+        "label": "structural violence",
+        "source": "https://www.wikidata.org/wiki/Q1390935",
+        "status": "direct_retrieval_failed"
+      }
+    ],
+    "statementGuidsStatus": "not_recovered"
   }
 }

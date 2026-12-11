@@ -182,6 +182,16 @@ Machine-readable artefacts should preserve, where applicable:
 - explicit prohibited automated actions;
 - human review requirements for consequential action.
 
+## Repository-wide semantic recovery and interoperability
+
+`BULK_RECOVER_WIKIDATA` and `INSPECT_WIKIDATA` resolve to concept-first recursive discovery across every glossary, concept scheme, ontology, dataset, research publication and candidate extension in this repository. Reuse the [existing machine-readable crosswalk](releases/ssa-ontology/candidate-relationship-extension/wikidata-crosswalk.json) and authority-to-concept discovery index rather than create parallel registries.
+
+Before proposing new concepts or relationships, inventory existing canonical identifiers and definitions; resolve external QIDs and PIDs; traverse incoming and outgoing statements, inverse links, subclass and instance hierarchies, aliases, multilingual labels and external vocabulary identifiers. Use bounded recursive traversal with visited identifiers and explicit residual queues. Try alternative read-only routes (entity JSON/RDF, SPARQL, search, sitelinks and revision history) when a route fails. Preserve statement GUIDs, qualifiers, ranks, reference URLs, source locators, revisions and original authorship where available; record missing evidence explicitly. A missing result is not evidence of nonexistence.
+
+Reconcile recovered concepts against local definitions and distinguish exact, close, broad, narrow and related mappings only where justified. Preserve original definitions and historical releases. Do not infer equivalence, causation or liability from labels, affiliations or graph proximity. Separate observed external statements from independently supported claims. Require authoritative record-level reference URLs for public claims; unresolved contributor identity does not block independently verified mappings. Exclude private identifying evidence and preserve case-specific disclosure restrictions.
+
+Discover, recover, reconcile, reuse and bind before extending verified gaps. Consolidate candidate changes through existing review and release controls. External Wikidata mutations and public release require separate authority. This policy applies repository-wide; it does not assert that a complete inventory or graph traversal has already been executed.
+
 ## Open-source status and attribution
 
 McLoughlin.World is published as an **open-source project**.
