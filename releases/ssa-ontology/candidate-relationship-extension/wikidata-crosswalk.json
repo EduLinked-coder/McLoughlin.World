@@ -171,5 +171,49 @@
       "acceptance": "Verify downstream discoverability separately from actual adoption or harm prevention.",
       "status": "not_run"
     }
-  ]
+  ],
+  "institutionalExchangeAlignment": {
+    "status": "candidate_partial_constraint_review",
+    "observed": "2026-12-11",
+    "scope": "Generic rights and institutional exchange modelling; no actor assertions.",
+    "properties": [
+      {
+        "id": "P127",
+        "label": "owned by",
+        "datatype": "Wikibase item",
+        "source": "https://www.wikidata.org/wiki/Property_talk:P127",
+        "review": "Value type and contemporary constraints; temporal and part qualifiers. Not proof of copyright assignment.",
+        "status": "documentation_reviewed"
+      },
+      {
+        "id": "P275",
+        "label": "copyright license",
+        "datatype": "Wikibase item",
+        "source": "https://www.wikidata.org/wiki/Property:P275",
+        "review": "Main value or qualifier; subject and value type constraints; copyright status dependency; jurisdiction, part and temporal qualifiers; not ownership or business model.",
+        "status": "constraint_page_reviewed"
+      },
+      {
+        "id": "P3931",
+        "label": "copyright holder",
+        "source": "https://www.wikidata.org/wiki/Help:Copyrights",
+        "review": "Distinguish rights holder and representative; verify actual rights and scope.",
+        "status": "guidance_reviewed"
+      }
+    ],
+    "excludedMappings": [
+      {
+        "id": "Q603959",
+        "reason": "Retrieved description and class statements concern legal proportionality including punishment; not accepted as equivalent to general institutional exchange proportionality.",
+        "source": "https://www.wikidata.org/wiki/Q603959"
+      }
+    ],
+    "unresolved": [
+      "Institutional evasiveness conceptual entity discovery",
+      "Raw P2302 qualifier and datatype verification for remaining properties",
+      "Full semantic suitability and graph review"
+    ],
+    "automaticEquivalence": false,
+    "externalWriteAuthority": false
+  }
 }

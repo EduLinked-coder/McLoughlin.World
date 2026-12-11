@@ -443,3 +443,24 @@ assert assess_realised_access([]) == "retain_unresolved_verify_access"
 assert assess_procedural_access(None) == "retain_unresolved_verify_stage"
 assert assess_pathway_outcome(None) == "retain_unresolved_verify_stage"
 print("Validated synthetic heritage and procedural composition, malformed inputs and unresolved protective concerns; no actual outcome or adoption claimed.")
+
+
+# Institutional exchange: evidence-qualified recognition and remedy regression.
+from assess_candidate_protective_response import assess_institutional_exchange
+exchange = protect["institutionalExchangeRecognition"]
+fixture_ids = {c["id"] for c in examples["cases"]}
+for fixture in exchange["evaluator"]["examples"]:
+    assert fixture["fixtureRef"] in fixture_ids
+    result = assess_institutional_exchange(fixture["input"])
+    assert result["predicateAssertions"] == [] and result["externalActionAuthority"] is False
+    if "finding" in fixture:
+        assert fixture["finding"] in result["findings"], fixture
+    if "absentFinding" in fixture:
+        assert fixture["absentFinding"] not in result["findings"], fixture
+    if "closure" in fixture:
+        assert result["closure"] == fixture["closure"], fixture
+assert assess_institutional_exchange({})["closure"] == "retain_unresolved"
+assert assess_institutional_exchange({"scopeMatched": True, "answerComplete": "true"})["closure"] == "retain_unresolved"
+assert assess_institutional_exchange({"scopeMatched": True, "remedyDelivered": True})["closure"] == "retain_unresolved"
+assert "substantive_nonresponse" not in assess_institutional_exchange({"scopeMatched": True})["findings"]
+print("Validated institutional exchange advisory fixtures; no factual or legal inference.")

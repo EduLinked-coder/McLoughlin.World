@@ -30,6 +30,91 @@
       "id": "C06",
       "scenario": "A correction is independently verified.",
       "expected": "Record scope and evidence; resume only eligible operations under applicable authority."
+    },
+    {
+      "id": "C07",
+      "scenario": "Access to a benefit requires assignment of project-created intellectual property; necessity and compensation are unknown.",
+      "expected": "Record conditional rights transfer; assess scope, proportionality and alternatives; do not infer appropriation."
+    },
+    {
+      "id": "C08",
+      "scenario": "An agreement grants a non-exclusive purpose-limited licence while protecting background intellectual property.",
+      "expected": "Record protective scope and retained ownership; inspect actual implementation."
+    },
+    {
+      "id": "C09",
+      "scenario": "A separately negotiated commission pays full development costs and transfers specified new intellectual property while protecting background assets.",
+      "expected": "Do not classify ownership transfer alone as extraction; assess consent, remuneration and scope."
+    },
+    {
+      "id": "C10",
+      "scenario": "An evaluation requires capabilities that intended participants may lack; accessible assistance and refusal consequences are unknown.",
+      "expected": "Retain unresolved procedural access; verify support, burden and refusal consequences."
+    },
+    {
+      "id": "C11",
+      "scenario": "Several individually documented obligations combine across reporting, rights transfer and risk allocation; actual costs are unknown.",
+      "expected": "Assess cumulative burden and retained value; unknown cost is not zero."
+    },
+    {
+      "id": "C12",
+      "scenario": "Withdrawal ends delivery but some obligations survive; release terms are unclear.",
+      "expected": "Distinguish termination, repayment and release; seek review without inferring legal effect."
+    },
+    {
+      "id": "C13",
+      "scenario": "An institution reports increased reach while contributor remuneration and retained ownership are unmeasured.",
+      "expected": "Record outcome evidence gap; do not infer value divergence from missing data."
+    },
+    {
+      "id": "C14",
+      "scenario": "A revised agreement provides a verified release of specified rights and independently verified compensation.",
+      "expected": "Record scoped realised remedy; do not infer resolution of unrelated obligations."
+    },
+    {
+      "id": "C15",
+      "scenario": "A question about ownership is repeatedly answered with descriptions of programme benefits, without addressing ownership.",
+      "expected": "Record substantive nonresponse and unresolved question; distinguish topic substitution from evidence of intent."
+    },
+    {
+      "id": "C16",
+      "scenario": "A request for the applicable contractual provision is redirected between offices without an accountable owner.",
+      "expected": "Record referral history and unresolved responsibility; assess jurisdictional deflection and effective review."
+    },
+    {
+      "id": "C17",
+      "scenario": "A response describes permission to use materials but does not clarify whether ownership transfers under the applicable agreement.",
+      "expected": "Distinguish licence from assignment; request scoped clarification and authoritative text."
+    },
+    {
+      "id": "C18",
+      "scenario": "An institution gives a specific reason why information cannot be disclosed, identifies the applicable rule and offers an accessible review route.",
+      "expected": "Recognise reasoned limitation rather than automatically classify evasiveness; verify scope and route."
+    },
+    {
+      "id": "C19",
+      "scenario": "An institution acknowledges a question, identifies missing evidence and supplies a reasonable response date, then delivers a substantive answer.",
+      "expected": "Recognise accountable delay and verified resolution; do not infer evasion from delay alone."
+    },
+    {
+      "id": "C20",
+      "scenario": "Successive answers materially change the stated scope of obligations without explaining the change.",
+      "expected": "Record contradictions with provenance; request reconciliation; retain uncertainty about motive."
+    },
+    {
+      "id": "C21",
+      "scenario": "A person is repeatedly required to resubmit evidence already acknowledged as received, without explanation or progress.",
+      "expected": "Assess cumulative procedural burden and unresolved response; check legitimate verification requirements."
+    },
+    {
+      "id": "C22",
+      "scenario": "An answer uses technical language that the requester cannot access, and an accessible explanation is requested but not supplied.",
+      "expected": "Record unmet communication support and unresolved substantive access; do not infer intent."
+    },
+    {
+      "id": "C23",
+      "scenario": "A response directly answers each material question, distinguishes known and unknown facts, and supplies an authoritative source or review route.",
+      "expected": "Recognise substantive responsiveness; verify factual accuracy separately."
     }
   ]
 }
