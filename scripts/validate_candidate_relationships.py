@@ -167,11 +167,32 @@ print("Validated Australian grant access candidate references.")
 wd = json.loads((base / "wikidata-crosswalk.json").read_text(encoding="utf-8"))
 assert wd["baseline"] == harm["baseline"] and wd["status"] == "candidate"
 assert len({b["qid"] for b in wd["bindings"]}) == len(wd["bindings"])
+def valid_wikidata_case_reference(binding, case):
+    """Resolve a typed local reference, not an external identity assertion."""
+    local_ref = binding.get("localRef")
+    role = binding.get("localRefRole")
+    relation = binding.get("relation")
+    if role == "successor_institution":
+        return relation == "institution_identity_candidate" and any(
+            event.get("id") == local_ref and event.get("successorLabel") == binding.get("label")
+            for event in case.get("identityEvents", [])
+        )
+    if role == "case_subject":
+        return relation in {
+            "event_identity_candidate", "related_legal_case_not_event",
+            "related_report_not_event", "related_article_not_event",
+        } and (case.get("id") == local_ref or any(
+            row.get("id") == local_ref for row in case.get("cases", [])
+        ))
+    return False
+
 for b in wd["bindings"]:
     assert re.fullmatch(r"Q[1-9][0-9]*", b["qid"])
     assert b["source"] == "https://www.wikidata.org/wiki/" + b["qid"]
     assert b["mappingStatus"] == "candidate" and b["retrievalStatus"] == "retrieved"
     assert (base / b["caseFile"]).is_file() and b["localRef"] and b["relation"]
+    case = json.loads((base / b["caseFile"]).read_text(encoding="utf-8"))
+    assert valid_wikidata_case_reference(b, case), (b["qid"], b["localRef"], b.get("localRefRole"))
 assert all(re.fullmatch(r"P[1-9][0-9]*", p["id"]) for p in wd["properties"])
 assert wd["discoveryProtocol"]["missingResultMeansNonexistence"] is False
 assert wd["discoveryProtocol"]["publicationAuthorityGranted"] is False
