@@ -1,0 +1,129 @@
+@prefix ssa: <https://github.com/EduLinked-coder/McLoughlin.World/blob/main/releases/ssa-ontology/candidate-relationship-extension/rdf-profile.md#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ssa:RelationshipProposalShape a sh:NodeShape ;
+    sh:targetClass ssa:RelationshipProposal, rdf:Statement ;
+    sh:targetSubjectsOf rdf:subject, rdf:predicate, rdf:object ;
+    sh:closed true ;
+    sh:property [
+        sh:path rdf:type ; sh:minCount 3 ; sh:maxCount 3 ;
+        sh:in ( ssa:RelationshipProposal rdf:Statement prov:Entity )
+    ] ;
+    sh:property [
+        sh:path rdf:subject ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:node ssa:CanonicalTerm ; sh:disjoint rdf:object
+    ] ;
+    sh:property [
+        sh:path rdf:object ; sh:minCount 1 ; sh:maxCount 1 ; sh:node ssa:CanonicalTerm
+    ] ;
+    sh:property [
+        sh:path rdf:predicate ; sh:minCount 1 ; sh:maxCount 1 ; sh:hasValue skos:related
+    ] ;
+    sh:property [
+        sh:path dct:description ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype xsd:string ; sh:pattern "\\S"
+    ] ;
+    sh:property [
+        sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:pattern "^https://github[.]com/EduLinked-coder/McLoughlin[.]World/blob/[a-f0-9]{40}/releases/ssa-ontology/candidate-relationship-extension/relationships[.]json$"
+    ] ;
+    sh:property [
+        sh:path ssa:reviewState ; sh:maxCount 1 ; sh:hasValue ssa:Proposed
+    ] .
+
+ssa:CanonicalTerm a sh:NodeShape ;
+    sh:nodeKind sh:IRI ;
+    sh:pattern "^https://www[.]mcloughlin[.]world/glossaries/ssa-lexicon/term/[a-z0-9-]+/$" .
+
+# A proposal can describe a predicate without asserting a direct graph edge.
+ssa:NoDirectAssertions a sh:NodeShape ;
+    sh:targetSubjectsOf skos:related, skos:exactMatch, skos:closeMatch, skos:broader,
+        skos:narrower, skos:mappingRelation, skos:broadMatch, skos:narrowMatch,
+        skos:relatedMatch, owl:sameAs, owl:equivalentClass, owl:equivalentProperty,
+        owl:imports, ssa:causes, ssa:empiricallyValidated ;
+    sh:message "Candidate graphs cannot assert direct SKOS links, OWL equivalence, imports, causation or validation." ;
+    sh:in () .
+
+# This shape checks review records. The projection does not emit evidence or cases.
+ssa:ReviewRecordShape a sh:NodeShape ;
+    sh:targetClass ssa:ReviewRecord ;
+    sh:closed true ;
+    sh:property [
+        sh:path rdf:type ; sh:minCount 2 ; sh:maxCount 2 ;
+        sh:in ( ssa:ReviewRecord prov:Entity )
+    ] ;
+    sh:property [
+        sh:path ssa:claimKind ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:in ( ssa:Observation ssa:Evidence ssa:Interpretation ssa:StructuralMechanism
+                ssa:Consequence ssa:IntentAttribution ssa:LegalConclusion )
+    ] ;
+    sh:property [
+        sh:path ssa:findingStatus ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:in ( ssa:Unresolved ssa:Counterexample ssa:CompetingExplanation
+                ssa:Disagreement ssa:NullFinding ssa:AdverseFinding )
+    ] ;
+    sh:property [
+        sh:path ssa:reviewState ; sh:maxCount 1 ; sh:hasValue ssa:Proposed
+    ] ;
+    sh:property [
+        sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:nodeKind sh:IRI
+    ] ;
+    sh:property [
+        sh:path prov:wasAttributedTo ; sh:minCount 1 ; sh:nodeKind sh:IRI
+    ] ;
+    sh:property [
+        sh:path prov:wasGeneratedBy ; sh:maxCount 1 ; sh:node ssa:TransformationShape
+    ] ;
+    sh:property [
+        sh:path ssa:sourceKind ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:in ( ssa:LivedExperience ssa:Documentary ssa:Synthetic )
+    ] ;
+    sh:property [
+        sh:path ssa:disclosure ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:in ( ssa:Synthetic ssa:ReviewRequired )
+    ] ;
+    sh:property [
+        sh:path ssa:consentState ; sh:maxCount 1 ;
+        sh:in ( ssa:Unknown ssa:Withheld ssa:Withdrawn ssa:DocumentedForScope )
+    ] ;
+    sh:property [
+        sh:path ssa:consentScope ; sh:maxCount 1 ; sh:nodeKind sh:IRI
+    ] ;
+    sh:property [
+        sh:path ssa:restitutionReview ; sh:maxCount 1 ; sh:nodeKind sh:IRI
+    ] ;
+    sh:or (
+        [ sh:property [ sh:path ssa:sourceKind ; sh:in ( ssa:Documentary ssa:Synthetic ) ] ]
+        [ sh:property [ sh:path ssa:consentState ; sh:minCount 1 ] ]
+    ) ;
+    sh:or (
+        [ sh:property [ sh:path ssa:consentState ; sh:in ( ssa:Unknown ssa:Withheld ssa:Withdrawn ) ] ;
+          sh:property [ sh:path ssa:consentScope ; sh:maxCount 0 ] ]
+        [ sh:property [ sh:path ssa:consentState ; sh:hasValue ssa:DocumentedForScope ] ;
+          sh:property [ sh:path ssa:consentScope ; sh:minCount 1 ] ]
+    ) ;
+    sh:or (
+        [ sh:property [ sh:path ssa:sourceKind ; sh:hasValue ssa:Synthetic ] ;
+          sh:property [ sh:path ssa:disclosure ; sh:hasValue ssa:Synthetic ] ]
+        [ sh:property [ sh:path ssa:sourceKind ; sh:in ( ssa:Documentary ssa:LivedExperience ) ] ;
+          sh:property [ sh:path ssa:disclosure ; sh:hasValue ssa:ReviewRequired ] ]
+    ) .
+
+ssa:TransformationShape a sh:NodeShape ;
+    sh:closed true ;
+    sh:property [
+        sh:path rdf:type ; sh:maxCount 1 ; sh:hasValue prov:Activity
+    ] ;
+    sh:property [
+        sh:path prov:used ; sh:minCount 1 ; sh:nodeKind sh:IRI
+    ] ;
+    sh:property [
+        sh:path prov:wasAssociatedWith ; sh:minCount 1 ; sh:nodeKind sh:IRI
+    ] .
