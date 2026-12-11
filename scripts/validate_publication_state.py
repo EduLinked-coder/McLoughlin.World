@@ -41,6 +41,20 @@ def read_json(path: Path) -> dict:
         fail(f"cannot read valid JSON from {path.relative_to(ROOT)}: {exc}")
 
 
+def has_self_version_reference(node: dict) -> bool:
+    """Check the compact and expanded predicates used by this export."""
+    identifier = node.get("@id")
+    if not identifier:
+        return False
+    for predicate in ("dcterms:isVersionOf", "http://purl.org/dc/terms/isVersionOf"):
+        references = node.get(predicate, [])
+        if not isinstance(references, list):
+            references = [references]
+        if any(isinstance(ref, dict) and ref.get("@id") == identifier for ref in references):
+            return True
+    return False
+
+
 def main() -> None:
     manifest_path = ROOT / "releases/ssa-ontology/v0.1.0/release-manifest.json"
     root_export_manifest_path = ROOT / "release-manifest.json"
@@ -110,6 +124,10 @@ def main() -> None:
     root_jsonld = read_json(root_jsonld_path)
     graph = root_jsonld.get("@graph", [])
     require(isinstance(graph, list), "root JSON-LD @graph must be an array")
+    require(
+        not any(has_self_version_reference(node) for node in graph),
+        "root JSON-LD must not assert that a resource is a version of itself",
+    )
     dataset_nodes = [node for node in graph if node.get("@id") == f"{CANONICAL_ONTOLOGY}#dataset"]
     require(len(dataset_nodes) == 1, "root JSON-LD must contain exactly one canonical dataset node")
     require(dataset_nodes[0].get("schema:version") == "0.2.0", "root JSON-LD dataset must preserve the site-export version")
