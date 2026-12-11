@@ -30,6 +30,46 @@
       "id": "C06",
       "scenario": "A correction is independently verified.",
       "expected": "Record scope and evidence; resume only eligible operations under applicable authority."
+    },
+    {
+      "id": "C07",
+      "scenario": "Access to a benefit requires assignment of project-created intellectual property; necessity and compensation are unknown.",
+      "expected": "Record conditional rights transfer; assess scope, proportionality and alternatives; do not infer appropriation."
+    },
+    {
+      "id": "C08",
+      "scenario": "An agreement grants a non-exclusive purpose-limited licence while protecting background intellectual property.",
+      "expected": "Record protective scope and retained ownership; inspect actual implementation."
+    },
+    {
+      "id": "C09",
+      "scenario": "A separately negotiated commission pays full development costs and transfers specified new intellectual property while protecting background assets.",
+      "expected": "Do not classify ownership transfer alone as extraction; assess consent, remuneration and scope."
+    },
+    {
+      "id": "C10",
+      "scenario": "An evaluation requires capabilities that intended participants may lack; accessible assistance and refusal consequences are unknown.",
+      "expected": "Retain unresolved procedural access; verify support, burden and refusal consequences."
+    },
+    {
+      "id": "C11",
+      "scenario": "Several individually documented obligations combine across reporting, rights transfer and risk allocation; actual costs are unknown.",
+      "expected": "Assess cumulative burden and retained value; unknown cost is not zero."
+    },
+    {
+      "id": "C12",
+      "scenario": "Withdrawal ends delivery but some obligations survive; release terms are unclear.",
+      "expected": "Distinguish termination, repayment and release; seek review without inferring legal effect."
+    },
+    {
+      "id": "C13",
+      "scenario": "An institution reports increased reach while contributor remuneration and retained ownership are unmeasured.",
+      "expected": "Record outcome evidence gap; do not infer value divergence from missing data."
+    },
+    {
+      "id": "C14",
+      "scenario": "A revised agreement provides a verified release of specified rights and independently verified compensation.",
+      "expected": "Record scoped realised remedy; do not infer resolution of unrelated obligations."
     }
   ]
 }
