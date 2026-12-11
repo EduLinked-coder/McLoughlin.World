@@ -102,6 +102,14 @@
     {
       "path": "scripts/validate_candidate_relationships.py",
       "role": "existing_candidate_validation"
+    },
+    {
+      "path": "releases/ssa-ontology/candidate-relationship-extension/rdf-profile.shacl.ttl",
+      "role": "candidate_rdf_constraints"
+    },
+    {
+      "path": "scripts/validate_candidate_rdf.py",
+      "role": "offline_candidate_rdf_projection_and_validation"
     }
   ],
   "admission": {

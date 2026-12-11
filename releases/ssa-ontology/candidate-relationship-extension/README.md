@@ -67,3 +67,9 @@ Run `python scripts/validate_candidate_relationships.py` for structural and refe
 ### Cultural heritage and realised accessibility
 
 [Candidate heritage access case](heritage-realised-access-case.json) reuses ten existing predicates, the procedural accessibility contract, four canonical concept lenses and existing reciprocal contribution controls. It distinguishes designation, institutional assertions, observed conditions, experienced access, remediation and verified outcomes across visitor journeys. Nine external semantic/data resources are candidate crosswalks; four case leads require original-source verification. Five synthetic scenarios and six future checks preserve uncertainty, conservation constraints, community knowledge authority and privacy. No new predicates, canonical release changes or external write authority are introduced.
+
+## Candidate RDF conformance
+
+The [offline RDF profile](rdf-profile.md) projects the existing SKOS proposal
+register for interoperability review. It preserves source revision and
+authorship, and supplies SHACL constraints for proposal and review records.
