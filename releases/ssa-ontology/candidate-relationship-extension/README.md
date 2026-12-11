@@ -32,6 +32,17 @@ Run `python scripts/validate_candidate_relationships.py` for structural and refe
 
 [Redcliffe comparative case](redcliffe-institutional-identity-case.json) records the documented 1995 amalgamation, historical redress directory entries, secondary reporting of adjudicated historical abuse, counterevidence and twelve contributor checks. It connects Offaly safeguarding through comparative investigation only. The Great Australian Rebrand lens is retained as an unresolved research question, not an established motive. No private evidence or legal succession inference is included.
 
+### Public institutional source attribution
+
+For named institutions, cite the public document that explicitly identifies the institution and the precise proposition supported. Distinguish official findings, reported allegations, institutional self-report, directory entries and candidate SSA interpretations. A public name alone does not establish wrongdoing. Do not publish private correspondence or unpublished identifying evidence. Preserve existing case-specific disclosure restrictions.
+
+- Redcliffe institutional identity: [Queensland Parliament, Hansard, 14 September 1993, printed p. 4259](https://documents.parliament.qld.gov.au/events/han/1993/930914ha.pdf#page=69) explicitly identifies the historical institutions and records the stated economic and educational rationale for amalgamation. The [college's anniversary account](https://www.sccc.qld.edu.au/about/our-college/celebrating25years) corroborates the seven-school amalgamation in 1995; it is institutional self-report, not independent safeguarding evidence.
+- Historical directory identities: [National Redress Scheme record 1](https://www.nationalredress.gov.au/institutions/our-lady-help-christians-redcliffe) and [record 2](https://www.nationalredress.gov.au/institutions/de-la-salle-college-scarborough) explicitly identify the respective historical institutions and directory coverage. Listing does not establish abuse or liability.
+- Offaly inquiry context: [Irish Government, Report of the Scoping Inquiry, including Volume 5 appendices](https://www.gov.ie/en/education-scoping-inquiry/publications/scoping-inquiry-into-historical-sexual-abuse-in-schools-run-by-religious-orders/) is the official publication route. The current public projection remains minimised; institution-level table verification and disclosure review remain separate.
+- Secondary court reporting in the Redcliffe case is not a substitute for a primary judgment; the existing primary-record verification check remains open.
+
+Before adding or retaining other named institutional claims, verify the exact name, source locator, claim scope and publication authority. Do not infer concealment, current risk, shared culpability or legal succession from historical identity links.
+
 ### Australian public funding access
 
 [Grant access and affiliation case](australian-grant-access-case.json) records a bounded sample of six opportunities/programs, nine award records, five organisational classifications and ten future checks. Affiliation is a descriptive governance characteristic, not evidence of wrongdoing or grounds for exclusion. Unknowns, mixed selection processes, approval/payment distinctions and comparable counterexamples are retained. No national religious funding share is inferred.
