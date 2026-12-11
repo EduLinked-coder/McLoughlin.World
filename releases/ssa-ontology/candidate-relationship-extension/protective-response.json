@@ -594,6 +594,105 @@
       "Distinguish assignment, licence, background rights, actual reuse and compensation.",
       "Distinguish acknowledgement, substantive answer, factual verification and realised resolution.",
       "No public private evidence, third-party identities or enforcement authority."
-    ]
+    ],
+    "evaluator": {
+      "file": "scripts/assess_candidate_protective_response.py",
+      "function": "assess_institutional_exchange",
+      "inputPolicy": "Supplied scoped evidence flags; null or missing is unknown; no raw text interpretation or automatic factual assertion.",
+      "closurePolicy": "Recommend scoped closure review only after verified answer, resolved residual need, independent remedy and explicit clearance of relevant burdens, contradictions, referral and rights/exit concerns.",
+      "examples": [
+        {
+          "fixtureRef": "C07",
+          "input": {
+            "scopeMatched": true,
+            "assignment": true
+          },
+          "finding": "rights_proportionality_review"
+        },
+        {
+          "fixtureRef": "C15",
+          "input": {
+            "scopeMatched": true,
+            "answerComplete": false
+          },
+          "finding": "substantive_nonresponse"
+        },
+        {
+          "fixtureRef": "C18",
+          "input": {
+            "scopeMatched": true,
+            "answerComplete": false,
+            "reasonedLimitation": true
+          },
+          "finding": "reasoned_limitation_or_pending_answer"
+        },
+        {
+          "fixtureRef": "C20",
+          "input": {
+            "scopeMatched": true,
+            "contradictionUnresolved": true
+          },
+          "finding": "unreconciled_contradiction"
+        },
+        {
+          "fixtureRef": "C12",
+          "input": {
+            "scopeMatched": true,
+            "continuingObligations": true
+          },
+          "finding": "exit_scope_unresolved"
+        },
+        {
+          "fixtureRef": "C14",
+          "input": {
+            "scopeMatched": true,
+            "assignment": false,
+            "cumulativeBurdenVerified": false,
+            "evaluationBarrierVerified": false,
+            "answerComplete": true,
+            "answerAccessible": true,
+            "answerVerified": true,
+            "contradictionUnresolved": false,
+            "referralUnresolved": false,
+            "continuingObligations": false,
+            "remedyDelivered": true,
+            "remedyIndependentlyVerified": true,
+            "residualNeedResolved": true
+          },
+          "closure": "recommend_scoped_closure_review"
+        },
+        {
+          "fixtureRef": "C14",
+          "input": {
+            "scopeMatched": true,
+            "assignment": false,
+            "cumulativeBurdenVerified": false,
+            "evaluationBarrierVerified": false,
+            "answerComplete": true,
+            "answerAccessible": true,
+            "answerVerified": true,
+            "contradictionUnresolved": false,
+            "referralUnresolved": false,
+            "continuingObligations": false,
+            "remedyDelivered": true,
+            "remedyIndependentlyVerified": false,
+            "residualNeedResolved": true
+          },
+          "closure": "retain_unresolved"
+        },
+        {
+          "fixtureRef": "C09",
+          "input": {
+            "scopeMatched": true,
+            "assignment": true,
+            "backgroundProtected": true,
+            "necessityVerified": true,
+            "compensationVerified": true,
+            "lessRestrictiveAlternative": false
+          },
+          "absentFinding": "rights_proportionality_review"
+        }
+      ]
+    }
   }
 }
