@@ -104,20 +104,39 @@ assert water["decisionBoundary"]["noExternalEnforcementAuthority"] is True
 assert water["decisionBoundary"]["noInferredIndividualExposure"] is True
 print(f"Validated {len(observations)} candidate water observations and {len(water['comparisons'])} comparative links.")
 
-# Offaly safeguarding case: institutional aggregates, not person-level findings.
+# Public Offaly projection: validation checks structure, not disclosure clearance.
+def validate_offaly_public_projection(case):
+    assert set(case) == {
+        "id", "baseline", "status", "jurisdiction", "sources", "publicProjection",
+        "observations", "sdgTargets", "futureChecks", "contributorProtocol",
+        "decisionBoundary", "verificationNote",
+    }
+    allowed_sources = {"national": "COI", "diocese": "MEATH"}
+    assert case["publicProjection"] == {
+        "institutionLevelAllegationDetail": "withheld",
+        "permittedObservationScopes": list(allowed_sources),
+        "restrictedEvidenceReview": "authorised_source_system_only",
+    }
+    source_ids = {source["id"] for source in case["sources"]}
+    assert len(source_ids) == len(case["sources"])
+    assert source_ids == {"SCOPING", "COI", "MEATH", "UN"}
+    assert all(set(source) == {
+        "id", "url", "authority", "locator", "scope", "reviewStatus",
+    } for source in case["sources"])
+    for row in case["observations"]:
+        assert set(row) == {
+            "id", "source", "scope", "fact", "predicates", "question",
+            "competingExplanations", "requiredEvidence", "mappingStatus",
+        }
+        assert row["source"] == allowed_sources.get(row["scope"])
+        assert set(row["predicates"]) <= ids
+        assert row["mappingStatus"] == "candidate" and row["requiredEvidence"] and row["competingExplanations"]
+
+
 safe = json.loads((base / "offaly-safeguarding-case.json").read_text(encoding="utf-8"))
 assert safe["baseline"] == harm["baseline"] and safe["status"] == "candidate"
-safe_sources = {s["id"] for s in safe["sources"]}
-assert len(safe_sources) == len(safe["sources"])
 assert set(safe["sdgTargets"]) <= set(targets)
-assert len({r["id"] for r in safe["schoolRows"]}) == len(safe["schoolRows"])
-for row in safe["schoolRows"]:
-    assert row["source"] in safe_sources and set(row["predicates"]) <= ids
-    assert row["status"] == "reported_allegations_not_adjudicated"
-    assert row["allegations"] >= 0 and row["allegedAbusers"] >= 0
-for row in safe["observations"]:
-    assert row["source"] in safe_sources and set(row["predicates"]) <= ids
-    assert row["mappingStatus"] == "candidate" and row["scope"] and row["requiredEvidence"] and row["competingExplanations"]
+validate_offaly_public_projection(safe)
 assert len({c["id"] for c in safe["futureChecks"]}) == len(safe["futureChecks"])
 assert all(c["acceptance"] and c["status"] in {"not_run", "pass", "fail", "unknown"} for c in safe["futureChecks"])
 assert safe["decisionBoundary"]["noAutomaticVictimOrOffenderDetermination"] is True
