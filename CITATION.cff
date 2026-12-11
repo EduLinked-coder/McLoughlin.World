@@ -7,6 +7,7 @@ authors:
     given-names: "Sarah Ailish"
 repository-code: "https://github.com/EduLinked-coder/McLoughlin.World"
 url: "https://www.mcloughlin.world/"
+abstract: "McLoughlin.World publishes accessible, structured knowledge for strategic self-advocacy. Its Strategic Self-Advocacy Ontology provides a controlled vocabulary and linked representations that people and software can use to describe advocacy concepts."
 keywords:
   - public knowledge infrastructure
   - controlled vocabularies
