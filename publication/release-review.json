@@ -1,0 +1,23 @@
+{
+  "work": "McLoughlin.World",
+  "repository": "https://github.com/EduLinked-coder/McLoughlin.World",
+  "source_commit": "b170af5388d30fc33832b91d342e824e5ec1d773",
+  "state": "draft_review",
+  "release_approved": false,
+  "source_references": [
+    {
+      "label": "Public SSA glossary",
+      "path": "https://www.mcloughlin.world/glossaries/ssa-lexicon/"
+    },
+    {
+      "label": "Canonical ontology release manifest",
+      "path": "releases/ssa-ontology/v0.1.0/release-manifest.json"
+    },
+    {
+      "label": "Historical site-export manifest",
+      "path": "release-manifest.json"
+    }
+  ],
+  "rights_scope": "CC BY 4.0 applies to the identified ontology release. Rights for other site content and software require separate evidence.",
+  "release_conditions": "Package only the canonical ontology artefacts. Verify the hosted files and their fixity before proposing an archive."
+}

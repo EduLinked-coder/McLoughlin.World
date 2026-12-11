@@ -1,0 +1,20 @@
+{
+  "title": "Strategic Self-Advocacy Ontology",
+  "description": "Version 0.1.0 of the Strategic Self-Advocacy Ontology, a controlled vocabulary for strategic self-advocacy with human-readable definitions and linked machine-readable representations.",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "McLoughlin, Sarah Ailish"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "version": "0.1.0",
+  "publication_date": "2026-07-29",
+  "related_identifiers": [
+    {
+      "identifier": "https://www.mcloughlin.world/glossaries/ssa-lexicon/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
