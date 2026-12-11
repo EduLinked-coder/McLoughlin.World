@@ -17,6 +17,20 @@
       "source": "https://www.wikidata.org/wiki/Property:P10081",
       "status": "retrieved",
       "constraint": "External identifier; coverage incomplete; verify against source registry"
+    },
+    {
+      "id": "P921",
+      "label": "main subject",
+      "source": "https://www.wikidata.org/wiki/Property:P921",
+      "status": "retrieved",
+      "constraint": "Item-valued topic relation; not causation or equivalence"
+    },
+    {
+      "id": "P854",
+      "label": "reference URL",
+      "source": "https://www.wikidata.org/wiki/Property:P854",
+      "status": "retrieved",
+      "constraint": "URL reference scope; preserve actual supporting source, not entity identity URL"
     }
   ],
   "bindings": [
@@ -169,6 +183,11 @@
     {
       "id": "WD-FC-10",
       "acceptance": "Verify downstream discoverability separately from actual adoption or harm prevention.",
+      "status": "not_run"
+    },
+    {
+      "id": "WD-FC-11",
+      "acceptance": "For public data reparations records verify each claim against a public authoritative reference URL and precise locator; retain statement GUID, qualifiers and revision where available. Recover contributor provenance independently; unresolved contributor identity does not block verified external mappings. Exclude private survivor information; do not infer causation, liability or equivalence. Reuse existing atlas and research datasets; verify downstream MR3 binding and accessible public exports before release.",
       "status": "not_run"
     }
   ],
