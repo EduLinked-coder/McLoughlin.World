@@ -26,7 +26,7 @@ Run `python scripts/validate_candidate_relationships.py` for structural and refe
 
 ### Institutional safeguarding: Offaly
 
-[Offaly safeguarding case and contributor checks](offaly-safeguarding-case.json) records five institutional aggregate rows, four scoped observations, and twelve open checks. It adds SDG 16.2 to the candidate register. Contributors may fork and propose public-source evidence against check IDs using the embedded protocol. Do not submit private testimony, identifying details, confidential files or unsupported allegations. This is not an adjudication or reporting channel for abuse. Source text inspection is not full visual or semantic validation.
+[Offaly safeguarding methods and contributor checks](offaly-safeguarding-case.json) retains national and diocesan scope observations, evidence gaps and twelve open checks. Institution-level allegation records and their exact locators belong in authorised source systems. Use the existing contribution route for cleared methods, aggregate findings and counterevidence.
 
 ### Institutional identity continuity: Redcliffe
 

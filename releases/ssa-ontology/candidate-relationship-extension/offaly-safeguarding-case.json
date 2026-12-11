@@ -13,22 +13,6 @@
       "reviewStatus": "text_inspected_visual_pending"
     },
     {
-      "id": "APP",
-      "url": "https://spiritan.ie/wp-content/uploads/2024/09/Appendices-to-the-Report-of-the-Scoping-Inquiry-released-in-September-2024.pdf",
-      "authority": "Education Scoping Inquiry (copy hosted by Spiritans)",
-      "locator": "School counts table, printed pp. 6, 9, 11, 12; Appendix 6 definitions; Appendix 10 survivor engagement",
-      "scope": "Religious-order reported aggregates; separate survivor dataset",
-      "reviewStatus": "text_inspected_visual_pending"
-    },
-    {
-      "id": "OSF",
-      "url": "https://www.safeguarding.ie/images/Pdfs/Congregations/Franciscan%20Brothers%20.pdf",
-      "authority": "National Board for Safeguarding Children in the Catholic Church in Ireland",
-      "locator": "Review of Third Order of St Francis of Assisi, pp. 3, 7, 20",
-      "scope": "Church-commissioned congregation-level review, not school-specific",
-      "reviewStatus": "text_inspected_visual_pending"
-    },
-    {
       "id": "MEATH",
       "url": "https://www.meathsafeguarding.ie/reports",
       "authority": "Diocese of Meath",
@@ -53,120 +37,8 @@
       "reviewStatus": "text_inspected_visual_pending"
     }
   ],
-  "schoolRows": [
-    {
-      "id": "CLARA",
-      "school": "St Anthony's College, Clara",
-      "order": "Franciscan Brothers (OSF)",
-      "allegations": 11,
-      "allegedAbusers": 7,
-      "printedPage": 9,
-      "source": "APP",
-      "status": "reported_allegations_not_adjudicated",
-      "predicates": [
-        "ssa:signalsPotentialHarm",
-        "ssa:requiresReassessmentOf"
-      ]
-    },
-    {
-      "id": "FERBANE",
-      "school": "Scoil Mhuire Primary School, Ferbane",
-      "order": "Sisters of St Joseph of Cluny",
-      "allegations": 3,
-      "allegedAbusers": 3,
-      "printedPage": 12,
-      "source": "APP",
-      "status": "reported_allegations_not_adjudicated",
-      "predicates": [
-        "ssa:signalsPotentialHarm",
-        "ssa:requiresReassessmentOf"
-      ]
-    },
-    {
-      "id": "BIRR",
-      "school": "St Brendan's NS, Birr",
-      "order": "Presentation Brothers",
-      "allegations": 3,
-      "allegedAbusers": 3,
-      "printedPage": 11,
-      "source": "APP",
-      "status": "reported_allegations_not_adjudicated",
-      "predicates": [
-        "ssa:signalsPotentialHarm",
-        "ssa:requiresReassessmentOf"
-      ]
-    },
-    {
-      "id": "TULLAMORE-S",
-      "school": "Tullamore CBS Secondary",
-      "order": "Christian Brothers",
-      "allegations": 1,
-      "allegedAbusers": 1,
-      "printedPage": 6,
-      "source": "APP",
-      "status": "reported_allegations_not_adjudicated",
-      "predicates": [
-        "ssa:signalsPotentialHarm",
-        "ssa:requiresReassessmentOf"
-      ]
-    },
-    {
-      "id": "TULLAMORE-P",
-      "school": "Tullamore CBS Junior",
-      "order": "Christian Brothers",
-      "allegations": 1,
-      "allegedAbusers": 1,
-      "printedPage": 6,
-      "source": "APP",
-      "status": "reported_allegations_not_adjudicated",
-      "predicates": [
-        "ssa:signalsPotentialHarm",
-        "ssa:requiresReassessmentOf"
-      ]
-    }
-  ],
+  "publicProjection": {"institutionLevelAllegationDetail": "withheld", "permittedObservationScopes": ["national", "diocese"], "restrictedEvidenceReview": "authorised_source_system_only"},
   "observations": [
-    {
-      "id": "OSF-01",
-      "source": "OSF",
-      "scope": "congregation_not_school",
-      "fact": "Review identified historically inconsistent notifications to civil authorities and reported significant improvement since 2010.",
-      "predicates": [
-        "ssa:hadDocumentedKnowledgeOf",
-        "ssa:remainedUnaddressedAfter",
-        "ssa:requiresNonrecurrenceEvidence"
-      ],
-      "question": "What dated reporting records establish the scope of deficiencies and subsequent improvements?",
-      "competingExplanations": [
-        "Different records or reporting duties across periods",
-        "Effective subsequent reforms"
-      ],
-      "requiredEvidence": [
-        "Public authoritative findings",
-        "Dated reporting and independent follow-up"
-      ],
-      "mappingStatus": "candidate"
-    },
-    {
-      "id": "OSF-02",
-      "source": "OSF",
-      "scope": "congregation_not_school",
-      "fact": "Review recorded historical transfers of members after allegations; the location and circumstances of each are not inferred here.",
-      "predicates": [
-        "ssa:requiresProtectiveRestriction",
-        "ssa:requiresIndependentAuditOf",
-        "ssa:leavesResidualRiskOf"
-      ],
-      "question": "Were risk assessments and protective restrictions adequate and independently reviewed?",
-      "competingExplanations": [
-        "Transfer to restricted adult setting",
-        "Other protective measures"
-      ],
-      "requiredEvidence": [
-        "Public aggregate findings on restrictions and follow-up"
-      ],
-      "mappingStatus": "candidate"
-    },
     {
       "id": "COI-01",
       "source": "COI",
@@ -217,12 +89,12 @@
   "futureChecks": [
     {
       "id": "S-FC-01",
-      "acceptance": "Verify official government Volume 5 against the hosted copy, visually check exact printed pages and table definitions.",
+      "acceptance": "Verify the official Volume 5 edition and methodology. Keep institution-level tables in authorised review.",
       "status": "not_run"
     },
     {
       "id": "S-FC-02",
-      "acceptance": "Resolve historical school names, operating dates, patronage and religious-order versus diocesan responsibilities; do not infer personal culpability.",
+      "acceptance": "Review exact historical identity, dates, patronage and responsibility periods in an authorised source system.",
       "status": "not_run"
     },
     {
@@ -232,12 +104,12 @@
     },
     {
       "id": "S-FC-04",
-      "acceptance": "Retrieve Franciscan Brothers safeguarding review and subsequent independent follow-up; distinguish congregation-level findings from Clara-specific findings.",
+      "acceptance": "Review independent safeguarding follow-up in the authorised source system and preserve jurisdiction and scope.",
       "status": "not_run"
     },
     {
       "id": "S-FC-05",
-      "acceptance": "Review publicly available safeguarding audits for other listed religious orders; trace aggregate reporting chronology and relevant historic obligations.",
+      "acceptance": "Review dated safeguarding audit evidence in the authorised source system without publishing institution-level allegations.",
       "status": "not_run"
     },
     {
@@ -277,9 +149,10 @@
     }
   ],
   "contributorProtocol": {
-    "scope": "Public institutional records only; no personal dossiers",
-    "submission": "Fork repository and submit a pull request referencing check ID, public source URL, exact locator, date, scope, evidence status, counterevidence, proposed relationship and limitations. Do not include confidential material or survivor-identifying details in commits, issues or PRs.",
+    "scope": "Public methodological and aggregate evidence compatible with the disclosed observation scopes.",
+    "submission": "Use the existing contribution route for cleared methods, counterevidence and aggregate findings. Keep institution-level allegations, row locators, confidential sources and identifying material in authorised source systems.",
     "safeguards": [
+      "No publication of identifiable institutional allegations or row-level evidence locators",
       "No unsolicited survivor interviews or identification",
       "No naming unadjudicated individuals",
       "No inferred guilt by affiliation",
@@ -295,5 +168,5 @@
     "noExternalEnforcementAuthority": true,
     "noIndividualExposureOrHealthInference": true
   },
-  "verificationNote": "Source text inspected; PDF visual screenshot failed. National/diocesan and school scopes separate. Date discrepancy for Meath review unresolved. No private chat details incorporated."
+  "verificationNote": "Historical source text inspection is retained as a limited observation. Visual review and the diocesan index date discrepancy remain unresolved."
 }
